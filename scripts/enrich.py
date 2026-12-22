@@ -127,7 +127,7 @@ def kids_in_mind(film):
             return json.load(f)
     q = urllib.parse.urlencode({"fwp_keyword": film["title"]})
     req = urllib.request.Request(f"https://kids-in-mind.com/search-desktop.htm?{q}",
-                                 headers={"User-Agent": "film-salvati/0.1 (personal catalogue; alemarti.2001@gmail.com)"})
+                                 headers={"User-Agent": "film-catalogue/0.1 (personal catalogue)"})
     with urllib.request.urlopen(req, timeout=30) as r:
         html = r.read().decode("utf-8", "replace")
     time.sleep(1)  # ponytail: una richiesta al secondo, ~8 minuti per 450 titoli; poi tutto da cache
@@ -179,7 +179,7 @@ def add_awards(lib):
           SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}"""
         url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": query})
         req = urllib.request.Request(url, headers={"Accept": "application/sparql-results+json",
-                                                   "User-Agent": "film-salvati/0.1 (alemarti.2001@gmail.com)"})
+                                                   "User-Agent": "film-catalogue/0.1 (personal catalogue)"})
         with urllib.request.urlopen(req, timeout=60) as r:
             rows = json.load(r)["results"]["bindings"]
         for row in rows:

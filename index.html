@@ -5,19 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saved Films</title>
   <meta name="description" content="Alessio's library of films and series: watched, to watch, and where to stream them.">
-  <link rel="stylesheet" href="style.css?v=6">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('film-salvati.theme') || ''; } catch { /* storage off */ }</script>
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="top">
     <h1>Saved Films</h1>
     <p class="count" id="count"></p>
     <span class="save-info" id="save-info" role="status"></span>
+    <button class="theme-btn" id="theme" type="button">Theme</button>
     <button class="edit" id="edit" type="button">Edit</button>
   </header>
 
   <form class="filters" id="filters" onsubmit="return false">
     <input type="search" name="q" placeholder="Search title, actor, director…" aria-label="Search">
-    <select name="status" aria-label="Status"><option value="">Any status</option></select>
+    <fieldset class="statuses" aria-label="Status">
+      <label><input type="checkbox" name="status" value="to watch" checked>To watch</label>
+      <label><input type="checkbox" name="status" value="maybe watched" checked>Maybe</label>
+      <label><input type="checkbox" name="status" value="watched" checked>Watched</label>
+    </fieldset>
     <select name="type" aria-label="Type">
       <option value="">Films and series</option><option value="movie">Films</option><option value="tv">Series</option>
     </select>
@@ -60,6 +66,6 @@
   </footer>
 
   <script src="js/notes-widget.js?v=4" data-site="film-salvati"></script>
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>

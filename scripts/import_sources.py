@@ -207,8 +207,8 @@ def main():
         for one in m or []:
             add(titles, one, status)
 
-    lb = letterboxd_titles(sorted(glob.glob(os.path.join(DATI, "letterboxd-*.zip")))[-1])
-    pv = prime_titles(os.path.join(DATI, "amazon", "All Data Categories.zip"))
+    lb = letterboxd_titles(sorted(glob.glob(os.path.join(DATI, "letterboxd", "*_letterboxd.zip")))[-1])
+    pv = prime_titles(sorted(glob.glob(os.path.join(DATI, "amazon", "*_all-data-categories.zip")))[-1])
     for one in lb + pv:
         m = matches.get(f'{one["type"]}:{one["title"].lower()}', [one])  # correzioni come per Keep
         for fixed in m or []:
