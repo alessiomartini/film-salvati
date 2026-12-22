@@ -1,4 +1,7 @@
 [
  {"title": "Her", "year": 2013, "type": "movie", "status": "to watch"},
- {"title": "Perfect Days", "year": 2023, "type": "movie", "status": "to watch"}
+ {"title": "Perfect Days", "year": 2023, "type": "movie", "status": "to watch"},
+ {"title": "Sliding Doors", "year": 1998, "type": "movie", "status": "to watch"},
+ {"title": "Inside Out 2", "year": 2024, "type": "movie", "status": "watched"},
+ {"title": "Roofman", "year": 2025, "type": "movie", "status": "watched"}
 ]

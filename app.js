@@ -62,10 +62,11 @@ function services(t, country) {
 
 function filtered() {
   const f = Object.fromEntries(new FormData(form));
+  const statuses = new FormData(form).getAll('status'); // caselle combinabili; nessuna = tutte
   const q = f.q.trim().toLowerCase();
   const list = all.filter((t) =>
     (!q || [t.title, t.original_title, ...t.cast, ...t.directors].join(' ').toLowerCase().includes(q)) &&
-    (!f.status || t.status === f.status) &&
+    (!statuses.length || statuses.includes(t.status)) &&
     (!f.type || t.type === f.type) &&
     (!f.genre || t.genres.includes(f.genre)) &&
     (!f.service || services(t, f.country).includes(f.service)) &&
@@ -262,6 +263,7 @@ function route() {
 // Allegato automatico al Feedback (js/notes-widget.js, SiteNotes.setContext).
 window.SiteNotes.setContext(() => {
   const f = Object.fromEntries([...new FormData(form)].filter(([, v]) => v));
+  f.status = new FormData(form).getAll('status').join(', ');
   const id = location.hash.match(/^#\/t\/(.+)/)?.[1];
   return { filters: f, title: id && name(all.find((x) => x.id === decodeURIComponent(id)) || {}) };
 });
@@ -270,6 +272,22 @@ document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-set]');
   if (b) setStatus(b.dataset.id, b.dataset.set);
 });
+// Tema: segue il sistema finché non si sceglie (localStorage; applicato in index.html prima del CSS).
+const root = document.documentElement;
+const sysDark = matchMedia('(prefers-color-scheme: dark)');
+const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : sysDark.matches);
+function themeLabel() {
+  $('#theme').textContent = isDark() ? '☀ Light' : '☾ Dark';
+  $('#theme').setAttribute('aria-label', isDark() ? 'Switch to light mode' : 'Switch to dark mode');
+}
+$('#theme').addEventListener('click', () => {
+  root.dataset.theme = isDark() ? 'light' : 'dark';
+  store.set('film-salvati.theme', root.dataset.theme);
+  themeLabel();
+});
+sysDark.addEventListener('change', themeLabel);
+themeLabel();
+
 $('#edit').addEventListener('click', () => {
   if (token) {
     if (!confirm('Stop editing on this browser? The GitHub token will be removed from it.')) return;
@@ -299,7 +317,6 @@ window.addEventListener('hashchange', route);
 
 load().then((data) => {
   all = data;
-  fillSelect('status', all.map((t) => t.status), (s) => s[0].toUpperCase() + s.slice(1));
   fillSelect('genre', all.flatMap((t) => t.genres));
   fillSelect('service', all.flatMap((t) => services(t, form.elements.country.value)));
   fillSelect('decade', all.map((t) => t.year && Math.floor(t.year / 10) * 10), (d) => `${d}s`);

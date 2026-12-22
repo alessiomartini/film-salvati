@@ -44,15 +44,16 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [ ] Data di visione
 
 ## Personalizzazione
-- [ ] Filtro dello stato: poter combinare liberamente le tre opzioni (tutte le combinazioni possibili) (nota dal sito, 2026-11-13)
+- [x] Filtro dello stato: poter combinare liberamente le tre opzioni (tutte le combinazioni possibili) (nota dal sito, 2026-11-13)
 - [x] Stato visibile su ogni copertina (Watched verde, Maybe watched arancione)
 - [x] Cambiare lo stato dal sito (pulsante Edit, solo con il token di Alessio)
 - [ ] I miei abbonamenti evidenziati e filtro "solo i miei servizi"
 - [ ] Filtro "stasera": da vedere + durata + disponibile sui miei servizi
 - [ ] Statistiche: ore viste, generi, decenni, registi
-- [ ] Filtro: bottone per escludere i film già visti, mantenendo quelli "forse" e "non visti" (da Google Tasks, 2026-11-04)
+- [x] Filtro: bottone per escludere i film già visti, mantenendo quelli "forse" e "non visti" (da Google Tasks, 2026-11-04)
 
 ## Aggiornamento automatico
+- [ ] Aggiungere un titolo dal sito quando la ricerca non trova nulla (3 delle 5 note arrivate finora sono «aggiungi X» o «ho visto X»): scrive in `data/manual.json`, poi una Action lancia `enrich.py`
 - [ ] GitHub Action settimanale: riaggiorna disponibilità streaming e voti (chiavi come secrets)
 
 ## Idee
@@ -110,6 +111,7 @@ Pages servito direttamente dal branch main, senza workflow: non c'è build.
 
 ## Log
 
+- 2026-12-22: note dal sito: aggiunti Sliding Doors (da vedere), Inside Out 2 e Roofman (visti). Filtro di stato a tre caselle combinabili, tema chiaro/scuro con pulsante. `import_sources.py` legge gli export nelle nuove sottocartelle di Dati-personali; tolta la mail dallo User-Agent di `enrich.py`.
 - 2026-11-14: note dal sito portate nel ROADMAP
 - 2026-11-07: aggiunte a mano Her (2013) e Perfect Days (2023) da Google Tasks; nuova sorgente `data/manual.json` letta da import_sources.py.
 - 2026-11-06: widget note v2 canonico (site-notes/widget) al posto del vecchio Feedback; contesto via SiteNotes.setContext; CSS vecchia rimossa. widget note allineato alla versione finale (migrazione key#field, dedupe), ?v=3.

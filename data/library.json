@@ -5169,10 +5169,12 @@
    "year": 2007
   },
   "awards": [
-   "Academy Award for Best Original Score"
+   "Academy Award for Best Original Score",
+   "BAFTA Award for Best Film"
   ],
   "major_awards": {
-   "Oscar": 1
+   "Oscar": 1,
+   "BAFTA": 1
   }
  },
  {
@@ -6160,7 +6162,7 @@
    "Golden Raspberry Award for Worst Prequel, Remake, Rip-off or Sequel",
    "Golden Raspberry Award for Worst Screen Couple/Ensemble",
    "Golden Raspberry Award for Worst Screenplay",
-   "Golden Raspberry Award for Worst Supporting Actor - Razzie Award",
+   "Golden Raspberry Award for Worst Supporting Actor",
    "Golden Trailer Awards"
   ],
   "major_awards": {}
@@ -19006,11 +19008,14 @@
    "Academy Award for Best Visual Effects",
    "Academy Award for Best Writing, Adapted Screenplay",
    "Amanda Award for Best Foreign Feature Film",
+   "Golden Globe Award for Best Director",
+   "Golden Globe Award for Best Motion Picture – Drama",
    "National Board of Review Award for Best Film",
    "National Board of Review: Top Ten Films"
   ],
   "major_awards": {
-   "Oscar": 6
+   "Oscar": 6,
+   "Golden Globe": 2
   }
  },
  {
@@ -23651,7 +23656,7 @@
   },
   "awards": [
    "Academy Award for Best Writing, Original Screenplay",
-   "Critics' Choice Movie Award for Best Original and Adapted Screenplay",
+   "Critics' Choice Movie Award for Best Original Screenplay",
    "Golden Globe Award for Best Screenplay",
    "National Board of Review Award for Best Film",
    "National Board of Review: Top Ten Films",
@@ -26886,6 +26891,205 @@
   }
  },
  {
+  "id": "movie-1022789",
+  "tmdb_id": 1022789,
+  "type": "movie",
+  "title": "Inside Out 2",
+  "original_title": "Inside Out 2",
+  "year": 2024,
+  "runtime": 97,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "directors": [
+   "Kelsey Mann"
+  ],
+  "cast": [
+   "Amy Poehler",
+   "Maya Hawke",
+   "Kensington Tallman",
+   "Liza Lapira",
+   "Tony Hale",
+   "Lewis Black",
+   "Phyllis Smith",
+   "Ayo Edebiri"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Teenager Riley's mind headquarters is undergoing a sudden demolition to make room for something entirely unexpected: new Emotions! Joy, Sadness, Anger, Fear and Disgust, who’ve long been running a successful operation by all accounts, aren’t sure how to feel when Anxiety shows up. And it looks like she’s not alone.",
+  "poster": "https://image.tmdb.org/t/p/w342/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
+  "trailer": "https://www.youtube.com/watch?v=u69y5Ie519M",
+  "certification": {
+   "NL": "AL",
+   "IT": "6+"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/1022789-inside-out-2/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Disney Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/1022789-inside-out-2/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Disney Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "sadness",
+   "disgust",
+   "sequel",
+   "computer animation",
+   "teenage girl",
+   "fear",
+   "anger",
+   "envy",
+   "aftercreditsstinger",
+   "duringcreditsstinger",
+   "emotions",
+   "embarrasment"
+  ],
+  "content": {
+   "sex": 1,
+   "violence": 2,
+   "language": 1,
+   "url": "https://kids-in-mind.com/i/inside-out-2-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": false,
+   "violence_flag": false
+  },
+  "similar": [
+   "The Croods: A New Age",
+   "Elio",
+   "Tom & Jerry",
+   "Puss in Boots: The Last Wish",
+   "Ralph Breaks the Internet",
+   "Happy Feet Two"
+  ],
+  "collection": "Inside Out Collection",
+  "ratings": {
+   "tmdb": 7.5
+  },
+  "imdb_id": "tt22022452",
+  "wikidata_id": "Q113877606",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/1022789",
+   "imdb": "https://www.imdb.com/title/tt22022452/",
+   "letterboxd": "https://letterboxd.com/tmdb/1022789/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Inside_Out_2"
+  },
+  "status": "watched",
+  "instagram": [],
+  "query": {
+   "title": "Inside Out 2",
+   "year": 2024
+  },
+  "awards": [
+   "Kids' Choice Award for Favorite Animated Movie"
+  ],
+  "major_awards": {}
+ },
+ {
   "id": "movie-262500",
   "tmdb_id": 262500,
   "type": "movie",
@@ -29015,10 +29219,12 @@
   "awards": [
    "Academy Award for Best Actor",
    "Academy Award for Best Original Score",
+   "Golden Lion",
    "Robert Award for Best English Language Film"
   ],
   "major_awards": {
-   "Oscar": 2
+   "Oscar": 2,
+   "Golden Lion": 1
   }
  },
  {
@@ -31686,6 +31892,7 @@
    "Academy Award for Best Original Score",
    "Academy Award for Best Original Song",
    "Academy Award for Best Production Design",
+   "BAFTA Award for Best Film",
    "Golden Globe Award for Best Actor – Motion Picture Musical or Comedy",
    "Golden Globe Award for Best Actress in a Motion Picture – Musical or Comedy",
    "Golden Globe Award for Best Director",
@@ -31696,6 +31903,7 @@
   ],
   "major_awards": {
    "Oscar": 6,
+   "BAFTA": 1,
    "Golden Globe": 7
   }
  },
@@ -33448,12 +33656,14 @@
   "awards": [
    "Academy Award for Best Actor",
    "Academy Award for Best Production Design",
+   "BAFTA Award for Best Actor in a Leading Role",
    "Dallas-Fort Worth Film Critics Association Award for Best Film",
    "National Board of Review: Top Ten Films",
    "Satellite Award for Best Film"
   ],
   "major_awards": {
-   "Oscar": 2
+   "Oscar": 2,
+   "BAFTA": 1
   }
  },
  {
@@ -44749,6 +44959,186 @@
   "major_awards": {}
  },
  {
+  "id": "movie-1242419",
+  "tmdb_id": 1242419,
+  "type": "movie",
+  "title": "Roofman",
+  "original_title": "Roofman",
+  "year": 2025,
+  "runtime": 126,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Crime",
+   "Comedy",
+   "Drama"
+  ],
+  "directors": [
+   "Derek Cianfrance"
+  ],
+  "cast": [
+   "Channing Tatum",
+   "Kirsten Dunst",
+   "Ben Mendelsohn",
+   "Peter Dinklage",
+   "LaKeith Stanfield",
+   "Juno Temple",
+   "Melonie Díaz",
+   "Uzo Aduba"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "A former Army Ranger and struggling father turns to robbing McDonald’s restaurants by cutting holes in their roofs, earning him the nickname \"Roofman.\" After escaping prison, he secretly lives inside a Toys “R” Us for six months, surviving undetected while planning his next move. But when he falls for a divorced mom drawn to his undeniable charm, his double life begins to unravel, setting off a compelling and suspenseful game of cat and mouse as his past closes in.",
+  "poster": "https://image.tmdb.org/t/p/w342/wXDFtcnYtevleGzCmAD2ReQnJ4l.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/E7hhuSZ1U5xymN2Olg2EOr4N4P.jpg",
+  "trailer": "https://www.youtube.com/watch?v=IHikM7vFXsA",
+  "certification": {
+   "NL": "12",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/1242419-roofman/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Picl",
+      "logo": "https://image.tmdb.org/t/p/w92/m62nVQ48DNMgeeHRz3p2iZPFT9q.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/1242419-roofman/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "based on true story",
+   "fugitive",
+   "toy store",
+   "escaped prisoner",
+   "armed robbery",
+   "hiding out",
+   "ex-elite soldier",
+   "former soldier",
+   "mcdonald's",
+   "charlotte, north carolina",
+   "escape from prison",
+   "u.s. army ranger"
+  ],
+  "content": {
+   "sex": 6,
+   "violence": 5,
+   "language": 6,
+   "url": "https://kids-in-mind.com/r/roofman-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "A Perfect World",
+   "The Asphalt Jungle",
+   "White Heat",
+   "The Sugarland Express",
+   "Naked Gun 33⅓: The Final Insult",
+   "Bandits"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.0
+  },
+  "imdb_id": "tt4627382",
+  "wikidata_id": "Q130742503",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/1242419",
+   "imdb": "https://www.imdb.com/title/tt4627382/",
+   "letterboxd": "https://letterboxd.com/tmdb/1242419/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Roofman"
+  },
+  "status": "watched",
+  "instagram": [],
+  "query": {
+   "title": "Roofman",
+   "year": 2025
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-264644",
   "tmdb_id": 264644,
   "type": "movie",
@@ -46539,6 +46929,118 @@
    "year": 2016
   },
   "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-10215",
+  "tmdb_id": 10215,
+  "type": "movie",
+  "title": "Sliding Doors",
+  "original_title": "Sliding Doors",
+  "year": 1998,
+  "runtime": 99,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "directors": [
+   "Peter Howitt"
+  ],
+  "cast": [
+   "Gwyneth Paltrow",
+   "John Hannah",
+   "John Lynch",
+   "Jeanne Tripplehorn",
+   "Zara Turner",
+   "Douglas McFerran",
+   "Paul Brightwell",
+   "Nina Young"
+  ],
+  "original_language": "en",
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "overview": "Helen, a London ad executive, is fired from her job and rushes out to catch a train, but, as she runs down, her life suddenly splits off. In one version she catches the train; in the second, she misses it. Her whole life changes in that one second, and the rest of the film depicts what happens in each scenario.",
+  "poster": "https://image.tmdb.org/t/p/w342/s8VOVTywXZIIHqdEjkCZziH0ebq.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/1dApwEEMrk7QnUb1EpyYWrG6nRh.jpg",
+  "trailer": "https://www.youtube.com/watch?v=Da-Mizk86AE",
+  "certification": {
+   "NL": null,
+   "IT": "T"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/10215-sliding-doors/watch?locale=NL",
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "london, england",
+   "ex-girlfriend",
+   "dark comedy",
+   "in flagranti",
+   "fate",
+   "tube",
+   "fired from the job",
+   "boyfriend girlfriend relationship",
+   "parallel lives",
+   "parallel story",
+   "alternate timeline",
+   "what if"
+  ],
+  "content": {
+   "sex": 4,
+   "violence": 2,
+   "language": 6,
+   "url": "https://kids-in-mind.com/s/sliding_doors_1998__426.htm",
+   "source": "kim",
+   "sex_flag": false,
+   "violence_flag": false
+  },
+  "similar": [
+   "One Day",
+   "Catch and Release",
+   "The Wrong Paris",
+   "Dot the I",
+   "Which Brings Me to You",
+   "Relationship Goals"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.5
+  },
+  "imdb_id": "tt0120148",
+  "wikidata_id": "Q470624",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/10215",
+   "imdb": "https://www.imdb.com/title/tt0120148/",
+   "letterboxd": "https://letterboxd.com/tmdb/10215/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sliding_Doors"
+  },
+  "status": "to watch",
+  "instagram": [],
+  "query": {
+   "title": "Sliding Doors",
+   "year": 1998
+  },
+  "awards": [
+   "European Film Award for Best Screenwriter"
+  ],
   "major_awards": {}
  },
  {
@@ -51746,10 +52248,12 @@
    "Academy Award for Best Film Editing",
    "Academy Award for Best Production Design",
    "Academy Award for Best Supporting Actress",
+   "BAFTA Award for Best Film",
    "National Board of Review: Top Ten Films"
   ],
   "major_awards": {
-   "Oscar": 5
+   "Oscar": 5,
+   "BAFTA": 1
   }
  },
  {
