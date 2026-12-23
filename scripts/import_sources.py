@@ -185,7 +185,11 @@ def main():
         matches = json.load(f)
 
     titles, missing, unknown, skipped = {}, [], [], 0
+    skip = set(os.environ.get("IG_SKIP", "").split("|"))  # post privati e non film: solo in .env
     for p in posts:
+        if p["url"] in skip:
+            skipped += 1
+            continue
         if p["url"] not in matches:
             missing.append(p["url"])
             continue
@@ -198,6 +202,12 @@ def main():
             continue
         for one in m:
             add(titles, one, "to watch", p["url"])
+    # Un post tolto dai salvati non toglie il titolo dal catalogo: per toglierlo, null in matches.json.
+    saved = {p["url"] for p in posts}
+    for url, m in matches.items():
+        if url.startswith("http") and url not in saved and isinstance(m, list):
+            for one in m:
+                add(titles, one, "to watch", url)
     n_ig = len(titles)
 
     # Keep: senza correzione in matches.json ("keep:<riga>") la riga è cercata così com'è su TMDB.
