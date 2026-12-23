@@ -34,7 +34,7 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 
 ## Import personali
 - [x] Google Keep: liste "Films" (2014-2017 + "Films Online 1" + 4 recensioni), stato "maybe watched"
-- [ ] Watchlist di Google (Google Play Movies & TV, nel Takeout del 2026-10-18)
+- [x] Watchlist di Google (3 titoli, da Google Play Movies & TV, nel Takeout del 2026-10-18)
 - [x] Letterboxd (Settings → Data → Export): visti, voti, watchlist, like
 - [ ] IMDb (voti e watchlist, Export CSV)
 - [ ] Netflix (netflix.com/viewingactivity → scarica tutto; episodi raggruppati in serie)
@@ -53,7 +53,8 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [x] Filtro: bottone per escludere i film già visti, mantenendo quelli "forse" e "non visti" (da Google Tasks, 2026-11-04)
 
 ## Aggiornamento automatico
-- [ ] Aggiungere un titolo dal sito quando la ricerca non trova nulla (3 delle 5 note arrivate finora sono «aggiungi X» o «ho visto X»): scrive in `data/manual.json`, poi una Action lancia `enrich.py`
+- [x] Aggiungere un titolo dal sito (pulsante "+ Add title", solo con il token di Alessio): scrive in `data/added.json`
+- [ ] Action che lancia `enrich.py` da sola dopo un'aggiunta (serve la chiave TMDB come secret); per ora la scheda si completa al prossimo import
 - [ ] GitHub Action settimanale: riaggiorna disponibilità streaming e voti (chiavi come secrets)
 
 ## Idee
@@ -114,7 +115,8 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
-- 2026-12-23: nuovo export Instagram: 329 post nuovi letti, circa 200 titoli in più; un post tolto dai salvati non toglie più il titolo; aggiunto a mano From Mao to Mozart.
+- 2026-12-23: nuovo export Instagram: 329 post nuovi letti, circa 200 titoli in più; un post tolto dai salvati non toglie più il titolo; aggiunti a mano From Mao to Mozart e, dalla watchlist di Google, Tin Star e Treasure Island with Bear Grylls.
+- 2026-12-23: aggiunta di titoli dal sito, riservata a chi ha il token (GitHub rifiuta le scritture degli altri).
 - 2026-12-22: note dal sito: aggiunti Sliding Doors (da vedere), Inside Out 2 e Roofman (visti). Filtro di stato a tre caselle combinabili, tema chiaro/scuro con pulsante. `import_sources.py` legge gli export nelle nuove sottocartelle di Dati-personali; tolta la mail dallo User-Agent di `enrich.py`.
 - 2026-11-14: note dal sito portate nel ROADMAP
 - 2026-11-07: aggiunte a mano Her (2013) e Perfect Days (2023) da Google Tasks; nuova sorgente `data/manual.json` letta da import_sources.py.

@@ -17,7 +17,8 @@ let all = [];
 // Stato modificabile da Alessio: data/overrides.json ({id: stato}) nel repo, scritto con l'API GitHub
 // e un token fine-grained (solo Contents di questo repo) salvato nel suo browser. Nessun backend:
 // chi non ha il token vede gli stati ma non i pulsanti. Le modifiche non ancora salvate restano nel browser.
-const REPO_API = 'https://api.github.com/repos/alessiomartini/film-salvati/contents/data/overrides.json';
+// Allo stesso modo i titoli aggiunti dal sito vanno in data/added.json; import_sources.py li sposta in manual.json.
+const REPO_API = 'https://api.github.com/repos/alessiomartini/film-salvati/contents/data/';
 const STATUSES = [['to watch', 'To watch'], ['maybe watched', 'Maybe'], ['watched', 'Watched']];
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
@@ -25,6 +26,7 @@ const store = {
 };
 let token = store.get('film-salvati.token');
 let pending = JSON.parse(store.get('film-salvati.pending') || '{}');
+let adding = JSON.parse(store.get('film-salvati.adding') || '[]'); // titoli aggiunti, non ancora salvati
 let saveTimer;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -38,7 +40,9 @@ async function load() {
       const data = await r.json();
       const ov = await fetch('data/overrides.json', { cache: 'no-cache' }).then((x) => (x.ok ? x.json() : {})).catch(() => ({}));
       Object.assign(ov, pending);
-      return data.map((t, i) => {
+      const added = await fetch('data/added.json', { cache: 'no-cache' }).then((x) => (x.ok ? x.json() : [])).catch(() => []);
+      const news = mergeAdded(added, adding).filter((t) => !findTitle(data, t));
+      return [...data, ...news.map(asAdded)].map((t, i) => {
         const x = { id: t.id || `t${i}`, genres: [], cast: [], directors: [], providers: {}, links: {}, ratings: {}, ...t };
         if (ov[x.id]) x.status = ov[x.id];
         return x;
@@ -47,6 +51,14 @@ async function load() {
   }
   return [];
 }
+
+// Titoli aggiunti dal sito: {title, year?, type, status}. Senza copertina finché non passa enrich.py.
+const norm = (s) => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const addedId = (t) => `added-${t.type}-${norm(t.title).replace(/ /g, '-')}-${t.year || ''}`;
+const asAdded = (t) => ({ ...t, id: addedId(t), added: true });
+const mergeAdded = (a, b) => [...new Map([...a, ...b].map((t) => [addedId(t), t])).values()];
+const findTitle = (list, t) => list.find((x) => x.type === t.type && (!t.year || !x.year || x.year === t.year) &&
+  [x.title, x.original_title].some((n) => norm(n) === norm(t.title)));
 
 function fillSelect(name, values, label = (v) => v) {
   const sel = form.elements[name];
@@ -98,40 +110,79 @@ function setStatus(id, status) {
   if (sheet.open) openSheet(t);
 }
 
+function addTitle(t) {
+  const known = findTitle(all, t);
+  if (known) {
+    saveInfo('Already in the library');
+    location.hash = `#/t/${encodeURIComponent(known.id)}`;
+    return;
+  }
+  adding.push(t);
+  store.set('film-salvati.adding', JSON.stringify(adding));
+  all.push({ genres: [], cast: [], directors: [], providers: {}, links: {}, ratings: {}, ...asAdded(t) });
+  render();
+  clearTimeout(saveTimer);
+  flush();
+}
+
 function saveInfo(text) { $('#save-info').textContent = text; }
 
 const b64 = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const unb64 = (s) => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
 
+// Rilegge il file dal repo, applica change(dati) e lo riscrive con un commit.
+async function commit(name, message, change) {
+  const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
+  const cur = await fetch(`${REPO_API}${name}?ref=main`, { headers, cache: 'no-store' });
+  if (!cur.ok) throw new Error(`GitHub ${cur.status}`);
+  const file = await cur.json();
+  const put = await fetch(REPO_API + name, {
+    method: 'PUT', headers,
+    body: JSON.stringify({ message, content: b64(JSON.stringify(change(JSON.parse(unb64(file.content))), null, 1) + '\n'), sha: file.sha, branch: 'main' }),
+  });
+  if (!put.ok) throw new Error(`GitHub ${put.status}`);
+}
+
+let saving = false;
 async function flush() {
+  if (saving) { // un salvataggio alla volta
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(flush, 1000);
+    return;
+  }
   const batch = { ...pending };
   const n = Object.keys(batch).length;
-  if (!n || !token) return;
-  const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
+  const news = [...adding];
+  if (!(n || news.length) || !token) return;
+  saving = true;
   saveInfo('Saving…');
   try {
-    const cur = await fetch(REPO_API + '?ref=main', { headers, cache: 'no-store' });
-    if (!cur.ok) throw new Error(`GitHub ${cur.status}`);
-    const file = await cur.json();
-    const data = { ...JSON.parse(unb64(file.content)), ...batch };
-    const sorted = Object.fromEntries(Object.keys(data).sort().map((k) => [k, data[k]]));
-    const put = await fetch(REPO_API, {
-      method: 'PUT', headers,
-      body: JSON.stringify({ message: `Stato di ${n} titoli dal sito`, content: b64(JSON.stringify(sorted, null, 1) + '\n'), sha: file.sha, branch: 'main' }),
-    });
-    if (!put.ok) throw new Error(`GitHub ${put.status}`);
-    for (const k in batch) if (pending[k] === batch[k]) delete pending[k];
-    store.set('film-salvati.pending', JSON.stringify(pending));
-    const left = Object.keys(pending).length;
+    if (news.length) {
+      await commit('added.json', `${news.length} titoli aggiunti dal sito`, (data) => mergeAdded(data, news));
+      adding = adding.filter((t) => !news.includes(t));
+      store.set('film-salvati.adding', adding.length ? JSON.stringify(adding) : null);
+    }
+    if (n) {
+      await commit('overrides.json', `Stato di ${n} titoli dal sito`, (old) => {
+        const data = { ...old, ...batch };
+        return Object.fromEntries(Object.keys(data).sort().map((k) => [k, data[k]]));
+      });
+      for (const k in batch) if (pending[k] === batch[k]) delete pending[k];
+      store.set('film-salvati.pending', JSON.stringify(pending));
+    }
+    const left = Object.keys(pending).length + adding.length;
     saveInfo(left ? `${left} unsaved…` : 'Saved');
     if (left) saveTimer = setTimeout(flush, 2500);
   } catch (err) {
     // mai perdere un clic: restano nel browser e si riprova al prossimo cambio o ricaricamento
     saveInfo(`Not saved (${err.message}), kept in this browser`);
+  } finally {
+    saving = false;
   }
 }
 
 function statusButtons(t) {
+  if (t.added) return ''; // id provvisorio: lo stato si cambia dopo l'arricchimento
   return `<div class="status-row">${STATUSES.map(([s, label]) =>
     `<button type="button" data-set="${s}" data-id="${esc(t.id)}" class="${t.status === s ? 'on' : ''}">${label}</button>`).join('')}</div>`;
 }
@@ -232,6 +283,7 @@ function openSheet(t) {
         ${t.trailer ? `<a class="btn" href="${esc(t.trailer)}" target="_blank" rel="noopener">▶ Trailer</a>` : ''}
         <p><strong>Status:</strong> ${esc(t.status[0].toUpperCase() + t.status.slice(1))}</p>
         ${token ? statusButtons(t) : ''}
+        ${t.added ? '<p class="muted">Just added: cover and details arrive with the next update.</p>' : ''}
         ${t.check ? '<p class="muted">Title guessed from the saved post: to be confirmed.</p>' : ''}
       </div>
     </div>
@@ -288,6 +340,10 @@ $('#theme').addEventListener('click', () => {
 sysDark.addEventListener('change', themeLabel);
 themeLabel();
 
+function editLabel() {
+  $('#edit').textContent = token ? 'Stop editing' : 'Edit';
+  $('#add').hidden = !token;
+}
 $('#edit').addEventListener('click', () => {
   if (token) {
     if (!confirm('Stop editing on this browser? The GitHub token will be removed from it.')) return;
@@ -296,9 +352,19 @@ $('#edit').addEventListener('click', () => {
     token = (prompt('GitHub token (fine-grained, Contents read/write on film-salvati only):') || '').trim() || null;
   }
   store.set('film-salvati.token', token);
-  $('#edit').textContent = token ? 'Stop editing' : 'Edit';
+  editLabel();
   render();
   if (token) flush();
+});
+
+const addForm = $('#add-form');
+$('#add').addEventListener('click', () => { addForm.reset(); $('#add-sheet').showModal(); });
+$('#add-cancel').addEventListener('click', () => $('#add-sheet').close());
+addForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(addForm));
+  $('#add-sheet').close();
+  addTitle({ title: f.title.trim(), ...(f.year && { year: +f.year }), type: f.type, status: f.status });
 });
 
 grid.addEventListener('click', (e) => {
@@ -321,7 +387,7 @@ load().then((data) => {
   fillSelect('service', all.flatMap((t) => services(t, form.elements.country.value)));
   fillSelect('decade', all.map((t) => t.year && Math.floor(t.year / 10) * 10), (d) => `${d}s`);
   fillSelect('lang', all.map((t) => t.original_language), lang);
-  $('#edit').textContent = token ? 'Stop editing' : 'Edit';
+  editLabel();
   if (Object.keys(pending).length) saveInfo(`${Object.keys(pending).length} unsaved…`);
   render();
   route();
