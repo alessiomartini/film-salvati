@@ -6,7 +6,7 @@
   <title>Saved Films</title>
   <meta name="description" content="Alessio's library of films and series: watched, to watch, and where to stream them.">
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('film-salvati.theme') || ''; } catch { /* storage off */ }</script>
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <header class="top">
@@ -14,6 +14,7 @@
     <p class="count" id="count"></p>
     <span class="save-info" id="save-info" role="status"></span>
     <button class="theme-btn" id="theme" type="button">Theme</button>
+    <button class="edit" id="add" type="button" hidden>+ Add title</button>
     <button class="edit" id="edit" type="button">Edit</button>
   </header>
 
@@ -55,6 +56,17 @@
 
   <dialog class="sheet" id="sheet"><div id="sheet-body"></div></dialog>
 
+  <dialog class="add-sheet" id="add-sheet" aria-labelledby="add-h">
+    <form id="add-form">
+      <h2 id="add-h">Add a title</h2>
+      <label>Title <input name="title" required pattern=".*\S.*" autocomplete="off"></label>
+      <label>Year (optional) <input name="year" type="number" min="1880" max="2100" inputmode="numeric"></label>
+      <label>Type <select name="type"><option value="movie">Film</option><option value="tv">Series</option></select></label>
+      <label>Status <select name="status"><option value="to watch">To watch</option><option value="maybe watched">Maybe watched</option><option value="watched">Watched</option></select></label>
+      <div class="add-actions"><button type="button" id="add-cancel">Cancel</button><button class="btn" type="submit">Add</button></div>
+    </form>
+  </dialog>
+
   <footer class="foot">
     Film and series data from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>,
     awards from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>,
@@ -66,6 +78,6 @@
   </footer>
 
   <script src="js/notes-widget.js?v=5" data-site="film-salvati"></script>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
