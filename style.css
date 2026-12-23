@@ -91,6 +91,16 @@ a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   font: inherit; font-size: 13px; cursor: pointer;
   border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; background: var(--card); color: var(--text);
 }
+[hidden] { display: none !important; }
+.add-sheet { width: min(360px, 92vw); border: 0; border-radius: 12px; padding: 20px; background: var(--card); color: var(--text); }
+.add-sheet::backdrop { background: rgb(0 0 0 / 0.6); }
+.add-sheet form { display: grid; gap: 12px; }
+.add-sheet h2 { margin: 0; font-size: 20px; }
+.add-sheet label { display: grid; gap: 4px; font-size: 14px; }
+.add-sheet input, .add-sheet select, .add-actions button { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--text); }
+.add-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.add-actions button { cursor: pointer; }
+.add-actions .btn { background: var(--accent); border-color: var(--accent); color: #fff; }
 .save-info { color: var(--muted); font-size: 13px; }
 .flags { position: absolute; top: 6px; left: 6px; z-index: 1; display: flex; gap: 3px; flex-wrap: wrap; }
 .flag {

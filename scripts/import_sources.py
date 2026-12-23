@@ -171,6 +171,19 @@ def add(titles, one, status, url=None):
         t["instagram"].append(url)
 
 
+def take_added(folder):
+    """Titoli aggiunti dal sito (added.json): passano in manual.json e added.json si svuota."""
+    paths = [os.path.join(folder, n) for n in ("manual.json", "added.json")]
+    manual, added = (json.load(open(p, encoding="utf-8")) for p in paths)
+    if added:
+        manual += [t for t in added if t not in manual]
+        with open(paths[0], "w", encoding="utf-8") as f:
+            f.write("[\n" + ",\n".join(" " + json.dumps(t, ensure_ascii=False) for t in manual) + "\n]\n")
+        with open(paths[1], "w", encoding="utf-8") as f:
+            f.write("[]\n")
+    return manual
+
+
 def main():
     load_env()
     if not IG_COLLECTIONS:
@@ -215,9 +228,9 @@ def main():
             add(titles, {**one, **fixed}, one["status"])
 
     # Aggiunte a mano (da Google Tasks o chat): data/manual.json, {title, year, type, status}.
-    with open(os.path.join(ROOT, "data", "manual.json"), encoding="utf-8") as f:
-        for one in json.load(f):
-            add(titles, one, one["status"])
+    manual = take_added(os.path.join(ROOT, "data"))
+    for one in manual:
+        add(titles, one, one["status"])
 
     with open(os.path.join(ROOT, "data", "my-list.json"), "w", encoding="utf-8") as f:
         json.dump(sorted(titles.values(), key=lambda t: t["title"]), f, ensure_ascii=False, indent=1)

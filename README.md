@@ -42,6 +42,9 @@ Sul sito, pulsante **Edit** e poi il token GitHub (fine-grained, solo repo `film
 permesso Contents: read and write). Compaiono i pulsanti To watch / Maybe / Watched su ogni titolo;
 le scelte vanno in `data/overrides.json`, che vince sugli stati degli script.
 
+Con lo stesso token compare **+ Add title**: il titolo va in `data/added.json` e si vede subito, senza
+copertina. Al prossimo `import_sources.py` passa in `data/manual.json` ed `enrich.py` completa la scheda.
+
 ## Privacy
 
 Gli export grezzi restano in `E:\Alessio\Dati-personali` e non entrano mai nel repo: qui vanno
