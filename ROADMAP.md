@@ -116,6 +116,7 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
+- 2026-12-24: titoli dubbi da Instagram controllati nei commenti: 8 confermati, The Secret Path corretto (è il film del 1999); 2 post non esistono più (The Hummingbird Project, Over Your Dead Body).
 - 2026-12-24: 28 dei 29 post senza titolo riconosciuti da commenti e fotogrammi del video; corretti Blindspotting (è la serie) e F1 (era Rush); 672 titoli.
 - 2026-12-24: su telefono i menu dei filtri stanno dietro il pulsante "Filters", che mostra quanti sono attivi; widget note 2.1: sulla pagina resta solo il pulsante Feedback, i link al sito personale stanno nel pannello
 - 2026-12-23: nuovo export Instagram: 329 post nuovi letti, circa 200 titoli in più; un post tolto dai salvati non toglie più il titolo; aggiunti a mano From Mao to Mozart e, dalla watchlist di Google, Tin Star e Treasure Island with Bear Grylls.
