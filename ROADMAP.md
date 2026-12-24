@@ -34,7 +34,7 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 
 ## Import personali
 - [x] Google Keep: liste "Films" (2014-2017 + "Films Online 1" + 4 recensioni), stato "maybe watched"
-- [x] Watchlist di Google (3 titoli, da Google Play Movies & TV, nel Takeout del 2026-10-18)
+- [x] Watchlist di Google (3 titoli, da Google Play Movies & TV, nel Takeout del 2026-12-22)
 - [x] Letterboxd (Settings → Data → Export): visti, voti, watchlist, like
 - [ ] IMDb (voti e watchlist, Export CSV)
 - [ ] Netflix (netflix.com/viewingactivity → scarica tutto; episodi raggruppati in serie)
