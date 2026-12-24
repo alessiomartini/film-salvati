@@ -6,7 +6,7 @@
   <title>Saved Films</title>
   <meta name="description" content="Alessio's library of films and series: watched, to watch, and where to stream them.">
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('film-salvati.theme') || ''; } catch { /* storage off */ }</script>
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <header class="top">
@@ -20,6 +20,7 @@
 
   <form class="filters" id="filters" onsubmit="return false">
     <input type="search" name="q" placeholder="Search title, actor, director…" aria-label="Search">
+    <button class="more" id="more" type="button" aria-expanded="false" aria-controls="filters">Filters</button>
     <fieldset class="statuses" aria-label="Status">
       <label><input type="checkbox" name="status" value="to watch" checked>To watch</label>
       <label><input type="checkbox" name="status" value="maybe watched" checked>Maybe</label>
@@ -77,7 +78,7 @@
     This product uses the TMDB API but is not endorsed or certified by TMDB.
   </footer>
 
-  <script src="js/notes-widget.js?v=5" data-site="film-salvati"></script>
-  <script src="app.js?v=9"></script>
+  <script src="js/notes-widget.js?v=7" data-site="film-salvati"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

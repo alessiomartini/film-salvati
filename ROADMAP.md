@@ -115,6 +115,7 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
+- 2026-12-24: su telefono i menu dei filtri stanno dietro il pulsante "Filters", che mostra quanti sono attivi; widget note 2.1: sulla pagina resta solo il pulsante Feedback, i link al sito personale stanno nel pannello
 - 2026-12-23: nuovo export Instagram: 329 post nuovi letti, circa 200 titoli in più; un post tolto dai salvati non toglie più il titolo; aggiunti a mano From Mao to Mozart e, dalla watchlist di Google, Tin Star e Treasure Island with Bear Grylls.
 - 2026-12-23: aggiunta di titoli dal sito, riservata a chi ha il token (GitHub rifiuta le scritture degli altri).
 - 2026-12-22: note dal sito: aggiunti Sliding Doors (da vedere), Inside Out 2 e Roofman (visti). Filtro di stato a tre caselle combinabili, tema chiaro/scuro con pulsante. `import_sources.py` legge gli export nelle nuove sottocartelle di Dati-personali; tolta la mail dallo User-Agent di `enrich.py`.
