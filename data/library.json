@@ -2182,6 +2182,135 @@
   "major_awards": {}
  },
  {
+  "id": "movie-252171",
+  "tmdb_id": 252171,
+  "type": "movie",
+  "title": "A Girl Walks Home Alone at Night",
+  "original_title": "A Girl Walks Home Alone at Night",
+  "year": 2014,
+  "runtime": 101,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Horror",
+   "Romance"
+  ],
+  "directors": [
+   "Ana Lily Amirpour"
+  ],
+  "cast": [
+   "Sheila Vand",
+   "Arash Marandi",
+   "Marshall Manesh",
+   "Mozhan Navabi",
+   "Dominic Rains",
+   "Rome Shadanloo",
+   "Milad Eghbali",
+   "Reza Sixo Safai"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "In the Iranian ghost-town Bad City, a place that reeks of death and loneliness, the townspeople are unaware they are being stalked by a lonesome vampire.",
+  "poster": "https://image.tmdb.org/t/p/w342/cd2rCE1nun7CESjBI8PGNEof1tb.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/5mUTmmBFbsXlJE66XOumJSzYK7M.jpg",
+  "trailer": "https://www.youtube.com/watch?v=2zyGQuEkDT8",
+  "certification": {
+   "NL": "16",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/252171-a-girl-walks-home-alone-at-night/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "FEAR Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/fxK1BOygqXrmmgZdcseRRTIoHLL.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/252171-a-girl-walks-home-alone-at-night/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "vampire",
+   "loneliness",
+   "black and white",
+   "prostitution",
+   "drugs",
+   "woman director",
+   "vampiress (female vampire)",
+   "critical",
+   "depressing",
+   "powerful"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Martin",
+   "The Stakelander",
+   "Mandy",
+   "Strange Darling",
+   "Wishmaster",
+   "Blood Punch"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.8
+  },
+  "imdb_id": "tt2326554",
+  "wikidata_id": "Q17061299",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/252171",
+   "imdb": "https://www.imdb.com/title/tt2326554/",
+   "letterboxd": "https://letterboxd.com/tmdb/252171/",
+   "wikipedia": "https://en.wikipedia.org/wiki/A_Girl_Walks_Home_Alone_at_Night"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ],
+  "query": {
+   "title": "A Girl Walks Home Alone at Night",
+   "year": 2014
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-8194",
   "tmdb_id": 8194,
   "type": "movie",
@@ -3615,6 +3744,82 @@
    "César": 1,
    "Golden Globe": 1
   }
+ },
+ {
+  "id": "movie-67235",
+  "tmdb_id": 67235,
+  "type": "movie",
+  "title": "Ambiguous",
+  "original_title": "猥褻ネット集団 いかせて！！",
+  "year": 2003,
+  "runtime": 63,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama"
+  ],
+  "directors": [
+   "Toshiya Ueno"
+  ],
+  "cast": [
+   "Hidehisa Ebata",
+   "Noriko Murayama",
+   "Nikki Sasaki",
+   "Minami Aoyama",
+   "Akio Kurauchi",
+   "Yohta Kawase",
+   "Suzuka Takaki",
+   "Mika Ogawa"
+  ],
+  "original_language": "ja",
+  "countries": [
+   "JP"
+  ],
+  "overview": "Five suicidal people meet on the Internet and form a 'suicide group'. They arrange to meet at one of the member's homes to spend their last hours together.",
+  "poster": "https://image.tmdb.org/t/p/w342/kL29Xp2vRdViu6vsqVbBevSxRAY.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/m0pZoMry3DtX7XBw2iivUqQzNkk.jpg",
+  "trailer": null,
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {},
+  "keywords": [],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Passion",
+   "Lorelei",
+   "A Question of Faith",
+   "Disconnect",
+   "Utamaro and His Five Women",
+   "Blackbird"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 5.1
+  },
+  "imdb_id": "tt1929181",
+  "wikidata_id": "Q4741451",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/67235",
+   "imdb": "https://www.imdb.com/title/tt1929181/",
+   "letterboxd": "https://letterboxd.com/tmdb/67235/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ambiguous_(film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Ambiguous",
+   "year": 2003
+  },
+  "awards": [],
+  "major_awards": {}
  },
  {
   "id": "tv-64513",
@@ -7776,7 +7981,8 @@
   },
   "status": "to watch",
   "instagram": [
-   "https://www.instagram.com/reel/Dc5dpodCFW4/"
+   "https://www.instagram.com/reel/Dc5dpodCFW4/",
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
   ],
   "query": {
    "title": "Basic Instinct",
@@ -10633,117 +10839,97 @@
   "major_awards": {}
  },
  {
-  "id": "movie-489930",
-  "tmdb_id": 489930,
-  "type": "movie",
+  "id": "tv-109373",
+  "tmdb_id": 109373,
+  "type": "tv",
   "title": "Blindspotting",
   "original_title": "Blindspotting",
-  "year": 2018,
-  "runtime": 95,
-  "seasons": null,
-  "episodes": null,
+  "year": 2021,
+  "runtime": 30,
+  "seasons": 2,
+  "episodes": 16,
   "genres": [
    "Comedy",
-   "Crime",
    "Drama"
   ],
   "directors": [
-   "Carlos López Estrada"
+   "Daveed Diggs",
+   "Rafael Casal"
   ],
   "cast": [
-   "Daveed Diggs",
-   "Rafael Casal",
-   "Janina Gavankar",
    "Jasmine Cephas Jones",
-   "Ethan Embry",
-   "Tisha Campbell",
-   "Utkarsh Ambudkar",
-   "Kevin Carroll"
+   "Benjamin Earl Turner",
+   "Candace Nicholas-Lippman",
+   "Jaylen Barron",
+   "Atticus Woodward",
+   "Helen Hunt",
+   "Rafael Casal",
+   "Margo Hall"
   ],
   "original_language": "en",
   "countries": [
    "US"
   ],
-  "overview": "Collin must make it through his final three days of probation for a chance at a new beginning. He and his troublemaking childhood best friend, Miles, work as movers, and when Collin witnesses a police shooting, the two men’s friendship is tested as they grapple with identity and their changed realities in the rapidly-gentrifying neighborhood they grew up in.",
-  "poster": "https://image.tmdb.org/t/p/w342/x4DRZfTqOlmzNWAvy4vcKWkgEGL.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w780/d3m59GlnJQdb4taaHYTGVT7c3RJ.jpg",
-  "trailer": "https://www.youtube.com/watch?v=-9-HBqVbtTo",
+  "overview": "Ashley was nipping at the heels of a middle class life in Oakland until Miles, her partner of 12 years and father of their son, is suddenly incarcerated, leaving her to navigate a chaotic and humorous existential crisis when she’s forced to move in with Miles’ mother and half-sister.",
+  "poster": "https://image.tmdb.org/t/p/w342/igf2O23e4Jbc9QzI6vIPnxLhvvQ.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/dPvtJIKG9AeNcm0V2mJn8SEPyh.jpg",
+  "trailer": null,
   "certification": {
    "NL": null,
    "IT": null
   },
   "providers": {
    "NL": {
-    "link": "https://www.themoviedb.org/movie/489930-blindspotting/watch?locale=NL",
-    "rent": [
+    "link": "https://www.themoviedb.org/tv/109373-blindspotting/watch?locale=NL",
+    "flatrate": [
      {
-      "name": "Pathé Thuis",
-      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
-     },
-     {
-      "name": "Apple TV Store",
-      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Pathé Thuis",
-      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
-     },
-     {
-      "name": "Apple TV Store",
-      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+      "name": "Lionsgate+ Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/1356slxu4QrHOMrEVDKHJXRo5sW.png"
      }
     ]
    },
    "IT": {
-    "link": "https://www.themoviedb.org/movie/489930-blindspotting/watch?locale=IT",
-    "rent": [
+    "link": "https://www.themoviedb.org/tv/109373-blindspotting/watch?locale=IT",
+    "flatrate": [
      {
-      "name": "Apple TV Store",
-      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Apple TV Store",
-      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+      "name": "Lionsgate+ Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/1356slxu4QrHOMrEVDKHJXRo5sW.png"
      }
     ]
    }
   },
   "keywords": [
-   "cheerful",
-   "sincere"
+   "hip-hop",
+   "urban life",
+   "oakland, california",
+   "based on movie",
+   "musical acts",
+   "marriage in jail"
   ],
   "content": {
-   "sex": 2,
-   "violence": 5,
-   "language": 10,
-   "url": "https://kids-in-mind.com/b/blindspotting.htm",
-   "source": "kim",
    "sex_flag": false,
-   "violence_flag": true
+   "violence_flag": false,
+   "source": "tmdb"
   },
   "similar": [
-   "Intermission",
-   "Thick as Thieves",
-   "Small Apartments",
-   "Reckless",
-   "Siberian Education",
-   "Breaking News in Yuba County"
+   "Good Trouble",
+   "Atlanta",
+   "The Drop: A Snowfall Saga",
+   "Tyler Perry's For Better or Worse",
+   "The Studio",
+   "Based on a True Story"
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 6.9
   },
-  "imdb_id": "tt7242142",
-  "wikidata_id": "Q47064265",
+  "imdb_id": "tt11097374",
+  "wikidata_id": "Q106816260",
   "links": {
-   "tmdb": "https://www.themoviedb.org/movie/489930",
-   "imdb": "https://www.imdb.com/title/tt7242142/",
-   "letterboxd": "https://letterboxd.com/tmdb/489930/",
-   "wikipedia": "https://en.wikipedia.org/wiki/Blindspotting"
+   "tmdb": "https://www.themoviedb.org/tv/109373",
+   "imdb": "https://www.imdb.com/title/tt11097374/",
+   "letterboxd": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Blindspotting_(TV_series)"
   },
   "status": "to watch",
   "instagram": [
@@ -10751,11 +10937,202 @@
   ],
   "query": {
    "title": "Blindspotting",
-   "year": 2018
+   "year": 2021
   },
-  "check": true,
   "awards": [],
   "major_awards": {}
+ },
+ {
+  "id": "movie-152584",
+  "tmdb_id": 152584,
+  "type": "movie",
+  "title": "Blue Is the Warmest Color",
+  "original_title": "La Vie d'Adèle - Chapitres 1 et 2",
+  "year": 2013,
+  "runtime": 180,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "directors": [
+   "Abdellatif Kechiche"
+  ],
+  "cast": [
+   "Léa Seydoux",
+   "Adèle Exarchopoulos",
+   "Salim Kéchiouche",
+   "Aurélien Recoing",
+   "Catherine Salée",
+   "Benjamin Siksou",
+   "Mona Walravens",
+   "Alma Jodorowsky"
+  ],
+  "original_language": "fr",
+  "countries": [
+   "BE",
+   "FR",
+   "ES"
+  ],
+  "overview": "Adèle's life is changed when she meets Emma, a young woman with blue hair, who will allow her to discover desire, to assert herself as a woman and as an adult. In front of others, Adele grows, seeks herself, loses herself, finds herself.",
+  "poster": "https://image.tmdb.org/t/p/w342/kgUk1wti2cvrptIgUz0VTAtSF6w.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/bEmPrq7Y4MubVATOCtOacY3eXQ5.jpg",
+  "trailer": "https://www.youtube.com/watch?v=J_ekBcdPzIk",
+  "certification": {
+   "NL": "16",
+   "IT": "VM14"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/152584-la-vie-d-adele-chapitres-1-et-2/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Sooner",
+      "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
+     },
+     {
+      "name": "CineMember",
+      "logo": "https://image.tmdb.org/t/p/w92/gd0zMEph8WdBDaRd7LTqfCG53vI.png"
+     },
+     {
+      "name": "Cineart presents Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/qhTDWMFmbhAtzb7L3WpduqiP8MB.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/152584-la-vie-d-adele-chapitres-1-et-2/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "homophobia",
+   "self-discovery",
+   "eroticism",
+   "coming of age",
+   "love",
+   "lesbian relationship",
+   "sexual attraction",
+   "based on graphic novel",
+   "high school student",
+   "sexual desire",
+   "teenage sexuality",
+   "lgbt"
+  ],
+  "content": {
+   "sex": 10,
+   "violence": 3,
+   "language": 6,
+   "url": "https://kids-in-mind.com/b/blueisthewarmestcolor.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": false
+  },
+  "similar": [
+   "Double Lover",
+   "Fifty Shades Freed",
+   "Below Her Mouth",
+   "The Dreamers",
+   "Truly Naked",
+   "Intimacy"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.1
+  },
+  "imdb_id": "tt2278871",
+  "wikidata_id": "Q11648811",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/152584",
+   "imdb": "https://www.imdb.com/title/tt2278871/",
+   "letterboxd": "https://letterboxd.com/tmdb/152584/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Blue_Is_the_Warmest_Colour"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Blue Is the Warmest Color",
+   "year": 2013
+  },
+  "awards": [
+   "BIFA for Best Foreign Independent Film",
+   "Broadcast Film Critics Association Award for Best Foreign Language Film",
+   "Broadcast Film Critics Association Award for Best Young Performer",
+   "César Award for Best Female Revelation",
+   "Dorian Award for LGBTQ Film of the Year",
+   "FIPRESCI Prize of the Festival de Cannes",
+   "Independent Spirit Award for Best Foreign Film",
+   "Louis Delluc Prize",
+   "Lumière Award for Best Female Revelation",
+   "National Society of Film Critics Award for Best Foreign Language Film",
+   "Palme d'Or"
+  ],
+  "major_awards": {
+   "César": 1,
+   "Palme d'Or": 1
+  }
  },
  {
   "id": "movie-525661",
@@ -12316,6 +12693,121 @@
   "awards": [
    "National Board of Review: Top Ten Films"
   ],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-9453",
+  "tmdb_id": 9453,
+  "type": "movie",
+  "title": "Caligula",
+  "original_title": "Caligola",
+  "year": 1979,
+  "runtime": 156,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "directors": [
+   "Tinto Brass"
+  ],
+  "cast": [
+   "Malcolm McDowell",
+   "Teresa Ann Savoy",
+   "Helen Mirren",
+   "Peter O'Toole",
+   "John Steiner",
+   "Guido Mannari",
+   "Paolo Bonacelli",
+   "Leopoldo Trieste"
+  ],
+  "original_language": "it",
+  "countries": [
+   "IT",
+   "US"
+  ],
+  "overview": "After the death of the paranoid emperor Tiberius, Caligula, his heir, seizes power and plunges the empire into a bloody spiral of madness and depravity.",
+  "poster": "https://image.tmdb.org/t/p/w342/vNXAY6r9Pb6WkMCGmNeW2PlznLQ.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/cT6xO3YjzfZKYGhZ8S7plNlA27F.jpg",
+  "trailer": "https://www.youtube.com/watch?v=Nn8cKrkQ9cs",
+  "certification": {
+   "NL": "16",
+   "IT": "VM18"
+  },
+  "providers": {
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/9453-caligola/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "rome, italy",
+   "roman empire",
+   "historical figure",
+   "ancient rome",
+   "family relationships",
+   "incest",
+   "madness",
+   "political corruption",
+   "peplum",
+   "erotic movie",
+   "italian history",
+   "1st century"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Addicted",
+   "Shame",
+   "Fellini's Casanova",
+   "Auto Focus",
+   "The Krays",
+   "Nymphomaniac: Vol. II"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.0
+  },
+  "imdb_id": "tt0080491",
+  "wikidata_id": "Q217685",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/9453",
+   "imdb": "https://www.imdb.com/title/tt0080491/",
+   "letterboxd": "https://letterboxd.com/tmdb/9453/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Caligula_(film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Caligula",
+   "year": 1979
+  },
+  "awards": [],
   "major_awards": {}
  },
  {
@@ -13928,6 +14420,116 @@
   "query": {
    "title": "Cast Away",
    "year": 2000
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "tv-64043",
+  "tmdb_id": 64043,
+  "type": "tv",
+  "title": "Casual",
+  "original_title": "Casual",
+  "year": 2015,
+  "runtime": 30,
+  "seasons": 4,
+  "episodes": 44,
+  "genres": [
+   "Comedy"
+  ],
+  "directors": [
+   "Zander Lehmann",
+   "Jason Reitman"
+  ],
+  "cast": [
+   "Michaela Watkins",
+   "Tommy Dewey",
+   "Tara Lynne Barr",
+   "Zak Orth",
+   "Nyasha Hatendi",
+   "Julie Berman",
+   "Katie Aselton",
+   "Maya Erskine"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "A dysfunctional family tries to help each other navigate the modern dating scene. Recent divorcee Tara and her bachelor brother coach each other through the crazy world of dating (on-line and off), while living under the same roof again for the second time and raising her teenage daughter.",
+  "poster": "https://image.tmdb.org/t/p/w342/wWxTA0T98HRaIqP01iQtuY9QlOC.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/bJfLBmMBVitfEqrSi29CNoBVz0z.jpg",
+  "trailer": "https://www.youtube.com/watch?v=ULpvXwUNVHQ",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/tv/64043-casual/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Lionsgate+ Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/tv/64043-casual/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "sibling relationship",
+   "bachelor",
+   "dysfunctional family",
+   "dating",
+   "divorcee"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "The Other Two",
+   "Dream On",
+   "Two and a Half Men",
+   "Ben and Kate",
+   "Tyler Perry's For Better or Worse",
+   "It's Always Sunny in Philadelphia"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.6
+  },
+  "imdb_id": "tt4577466",
+  "wikidata_id": "Q20992346",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/tv/64043",
+   "imdb": "https://www.imdb.com/title/tt4577466/",
+   "letterboxd": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Casual_(TV_series)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DceI2ZHBcPW/"
+  ],
+  "query": {
+   "title": "Casual",
+   "year": 2015
   },
   "awards": [],
   "major_awards": {}
@@ -16254,6 +16856,325 @@
   "major_awards": {}
  },
  {
+  "id": "movie-884",
+  "tmdb_id": 884,
+  "type": "movie",
+  "title": "Crash",
+  "original_title": "Crash",
+  "year": 1996,
+  "runtime": 100,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "directors": [
+   "David Cronenberg"
+  ],
+  "cast": [
+   "James Spader",
+   "Holly Hunter",
+   "Elias Koteas",
+   "Deborah Kara Unger",
+   "Rosanna Arquette",
+   "Peter MacNeill",
+   "Cheryl Swarts",
+   "Yolande Julian"
+  ],
+  "original_language": "en",
+  "countries": [
+   "CA",
+   "GB"
+  ],
+  "overview": "A car crash victim inexplicably finds himself aroused by car accidents and becomes involved with an underground subculture of like-minded souls.",
+  "poster": "https://image.tmdb.org/t/p/w342/gpai5oUFyFGLHOCsYTvVMqlbY7A.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/vQNknPEVSAui6IL6eUlDBPfUzcW.jpg",
+  "trailer": "https://www.youtube.com/watch?v=9dIC-lDgpZU",
+  "certification": {
+   "NL": "16",
+   "IT": "VM18"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/884-crash/watch?locale=NL",
+    "rent": [
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/884-crash/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "MUBI",
+      "logo": "https://image.tmdb.org/t/p/w92/k7iSlvgWzZuO4zU5PcBjhABMuia.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "dying and death",
+   "adultery",
+   "husband wife relationship",
+   "based on novel or book",
+   "sexual obsession",
+   "pain",
+   "sadism",
+   "sexuality",
+   "obsession",
+   "fetish",
+   "eroticism",
+   "car journey"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Nymphomaniac: Vol. II",
+   "Addicted",
+   "Basic Instinct",
+   "Auto Focus",
+   "Luckiest Girl Alive",
+   "The Cook, the Thief, His Wife & Her Lover"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.5
+  },
+  "imdb_id": "tt0115964",
+  "wikidata_id": "Q839133",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/884",
+   "imdb": "https://www.imdb.com/title/tt0115964/",
+   "letterboxd": "https://letterboxd.com/tmdb/884/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Crash_(1996_film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
+  ],
+  "query": {
+   "title": "Crash",
+   "year": 1996
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-50646",
+  "tmdb_id": 50646,
+  "type": "movie",
+  "title": "Crazy, Stupid, Love.",
+  "original_title": "Crazy, Stupid, Love.",
+  "year": 2011,
+  "runtime": 118,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "directors": [
+   "Glenn Ficarra",
+   "John Requa"
+  ],
+  "cast": [
+   "Steve Carell",
+   "Ryan Gosling",
+   "Julianne Moore",
+   "Emma Stone",
+   "Lio Tipton",
+   "Jonah Bobo",
+   "Joey King",
+   "Marisa Tomei"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Cal Weaver is living the American dream. He has a good job, a beautiful house, great children and a beautiful wife, named Emily. Cal's seemingly perfect life unravels, however, when he learns that Emily has been unfaithful and wants a divorce. Over 40 and suddenly single, Cal is adrift in the fickle world of dating. Enter, Jacob Palmer, a self-styled player who takes Cal under his wing and teaches him how to be a hit with the ladies.",
+  "poster": "https://image.tmdb.org/t/p/w342/p4RafgAPk558muOjnBMHhMArjS2.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/vyrCniZsrXZAW08eECKIp1BMLPh.jpg",
+  "trailer": "https://www.youtube.com/watch?v=W7U03cW7k-Y",
+  "certification": {
+   "NL": "12",
+   "IT": "T"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/50646-crazy-stupid-love/watch?locale=NL",
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/50646-crazy-stupid-love/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "friendship",
+   "soulmates",
+   "marriage crisis",
+   "midlife crisis",
+   "babysitter",
+   "womanizer",
+   "law school",
+   "los angeles, california",
+   "middle school",
+   "relationship",
+   "love affair",
+   "divorcee"
+  ],
+  "content": {
+   "sex": 6,
+   "violence": 2,
+   "language": 5,
+   "url": "https://kids-in-mind.com/c/crazystupidlove.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": false
+  },
+  "similar": [
+   "Celeste & Jesse Forever",
+   "One Day",
+   "Singles",
+   "She's Having a Baby",
+   "The Wrong Paris",
+   "Book Club"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.3
+  },
+  "imdb_id": "tt1570728",
+  "wikidata_id": "Q519490",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/50646",
+   "imdb": "https://www.imdb.com/title/tt1570728/",
+   "letterboxd": "https://letterboxd.com/tmdb/50646/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Crazy,_Stupid,_Love"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgkMrr7hpzG/"
+  ],
+  "query": {
+   "title": "Crazy, Stupid, Love.",
+   "year": 2011
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-419835",
   "tmdb_id": 419835,
   "type": "movie",
@@ -17169,6 +18090,7 @@
   },
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/",
    "https://www.instagram.com/reel/DdjnM2zOT1H/"
   ],
   "query": {
@@ -23161,178 +24083,13 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DfDY7tnJugF/",
+   "https://www.instagram.com/reel/DdAG4uASdUV/",
    "https://www.instagram.com/p/DX6aMstjCW5/"
   ],
   "query": {
    "title": "Eyes Wide Shut",
    "year": 1999
   },
-  "awards": [],
-  "major_awards": {}
- },
- {
-  "id": "movie-911430",
-  "tmdb_id": 911430,
-  "type": "movie",
-  "title": "F1",
-  "original_title": "F1",
-  "year": 2025,
-  "runtime": 156,
-  "seasons": null,
-  "episodes": null,
-  "genres": [
-   "Action",
-   "Drama"
-  ],
-  "directors": [
-   "Joseph Kosinski"
-  ],
-  "cast": [
-   "Brad Pitt",
-   "Damson Idris",
-   "Javier Bardem",
-   "Kerry Condon",
-   "Tobias Menzies",
-   "Kim Bodnia",
-   "Sarah Niles",
-   "Will Merrick"
-  ],
-  "original_language": "en",
-  "countries": [
-   "US"
-  ],
-  "overview": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory.",
-  "poster": "https://image.tmdb.org/t/p/w342/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w780/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-  "trailer": "https://www.youtube.com/watch?v=ge_ABjtYx88",
-  "certification": {
-   "NL": "9",
-   "IT": "6+"
-  },
-  "providers": {
-   "NL": {
-    "link": "https://www.themoviedb.org/movie/911430-f1/watch?locale=NL",
-    "flatrate": [
-     {
-      "name": "Apple TV",
-      "logo": "https://image.tmdb.org/t/p/w92/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-     },
-     {
-      "name": "Apple TV Amazon Channel",
-      "logo": "https://image.tmdb.org/t/p/w92/giKLP7saeUA0WykEPRyZUcOVv92.png"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Pathé Thuis",
-      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
-     },
-     {
-      "name": "Apple TV Store",
-      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-     },
-     {
-      "name": "Rakuten TV",
-      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-     },
-     {
-      "name": "Amazon Video",
-      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-     }
-    ]
-   },
-   "IT": {
-    "link": "https://www.themoviedb.org/movie/911430-f1/watch?locale=IT",
-    "flatrate": [
-     {
-      "name": "Apple TV",
-      "logo": "https://image.tmdb.org/t/p/w92/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-     },
-     {
-      "name": "Sky Go",
-      "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
-     },
-     {
-      "name": "Now TV",
-      "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
-     },
-     {
-      "name": "Apple TV Amazon Channel",
-      "logo": "https://image.tmdb.org/t/p/w92/giKLP7saeUA0WykEPRyZUcOVv92.png"
-     }
-    ],
-    "buy": [
-     {
-      "name": "Apple TV Store",
-      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-     },
-     {
-      "name": "Timvision",
-      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
-     },
-     {
-      "name": "Rakuten TV",
-      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
-     },
-     {
-      "name": "Amazon Video",
-      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-     },
-     {
-      "name": "CHILI",
-      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
-     }
-    ]
-   }
-  },
-  "keywords": [
-   "sports",
-   "comeback",
-   "racing",
-   "race car driver",
-   "sport competition",
-   "aftercreditsstinger",
-   "beforecreditsstinger",
-   "rookie",
-   "formula one (f1)",
-   "motorsport",
-   "car racing",
-   "disdainful"
-  ],
-  "content": {
-   "sex_flag": false,
-   "violence_flag": false,
-   "source": "tmdb"
-  },
-  "similar": [
-   "Rush",
-   "Winning",
-   "Days of Thunder",
-   "Need for Speed",
-   "F9",
-   "Fast & Furious 6"
-  ],
-  "collection": "F1 Collection",
-  "ratings": {
-   "tmdb": 7.8
-  },
-  "imdb_id": "tt16311594",
-  "wikidata_id": "Q114246242",
-  "links": {
-   "tmdb": "https://www.themoviedb.org/movie/911430",
-   "imdb": "https://www.imdb.com/title/tt16311594/",
-   "letterboxd": "https://letterboxd.com/tmdb/911430/",
-   "wikipedia": "https://en.wikipedia.org/wiki/F1_(film)"
-  },
-  "status": "to watch",
-  "instagram": [
-   "https://www.instagram.com/reel/Dg20I2QShho/"
-  ],
-  "query": {
-   "title": "F1",
-   "year": 2025
-  },
-  "check": true,
   "awards": [],
   "major_awards": {}
  },
@@ -23565,6 +24322,209 @@
    "Oscar": 1,
    "BAFTA": 1
   }
+ },
+ {
+  "id": "movie-10315",
+  "tmdb_id": 10315,
+  "type": "movie",
+  "title": "Fantastic Mr. Fox",
+  "original_title": "Fantastic Mr. Fox",
+  "year": 2009,
+  "runtime": 87,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "directors": [
+   "Wes Anderson"
+  ],
+  "cast": [
+   "George Clooney",
+   "Meryl Streep",
+   "Jason Schwartzman",
+   "Eric Chase Anderson",
+   "Wallace Wolodarsky",
+   "Willem Dafoe",
+   "Michael Gambon",
+   "Robin Hurlstone"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "The Fantastic Mr. Fox, bored with his current life, plans a heist against the three local farmers. The farmers, tired of sharing their chickens with the sly fox, seek revenge against him and his family.",
+  "poster": "https://image.tmdb.org/t/p/w342/bOVr292mwn3jxr1e0NmUPM1rcjo.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/xRxSLhhjPG2D8l0BXi0KdN4IvPt.jpg",
+  "trailer": "https://www.youtube.com/watch?v=VuIaCvIFWIA",
+  "certification": {
+   "NL": "6",
+   "IT": "T"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/10315-fantastic-mr-fox/watch?locale=NL",
+    "ads": [
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/10315-fantastic-mr-fox/watch?locale=IT",
+    "free": [
+     {
+      "name": "JustWatch TV Free",
+      "logo": "https://image.tmdb.org/t/p/w92/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
+     }
+    ],
+    "ads": [
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "based on novel or book",
+   "tree",
+   "peasant",
+   "fox",
+   "villain",
+   "cider",
+   "tale",
+   "farm life",
+   "anthropomorphism",
+   "caper",
+   "revenge",
+   "stop motion"
+  ],
+  "content": {
+   "sex": 1,
+   "violence": 4,
+   "language": 3,
+   "url": "https://kids-in-mind.com/f/fantasticmrfox.htm",
+   "source": "kim",
+   "sex_flag": false,
+   "violence_flag": false
+  },
+  "similar": [
+   "Barnyard",
+   "Epic",
+   "The Twits",
+   "Big City Greens the Movie: Spacecation",
+   "Migration",
+   "The Fox and the Hound 2"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.8
+  },
+  "imdb_id": "tt0432283",
+  "wikidata_id": "Q465275",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/10315",
+   "imdb": "https://www.imdb.com/title/tt0432283/",
+   "letterboxd": "https://letterboxd.com/tmdb/10315/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
+  "query": {
+   "title": "Fantastic Mr. Fox",
+   "year": 2009
+  },
+  "awards": [
+   "Annecy Cristal for a Feature Film"
+  ],
+  "major_awards": {}
  },
  {
   "id": "movie-27461",
@@ -28532,6 +29492,7 @@
   "instagram": [
    "https://www.instagram.com/reel/DdS-LI1jhFe/",
    "https://www.instagram.com/reel/DdWxjWuCE0i/",
+   "https://www.instagram.com/reel/DerwiFTCTXE/",
    "https://www.instagram.com/reel/Dc4jDrSEjfA/",
    "https://www.instagram.com/reel/Dd_gYARAjcR/"
   ],
@@ -30304,7 +31265,6 @@
    "title": "Harry Potter and the Goblet of Fire",
    "year": 2005
   },
-  "check": true,
   "awards": [
    "Kids' Choice Award for Favorite Movie",
    "Teen Choice Award for Choice Movie - Drama"
@@ -30947,7 +31907,9 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
   },
   "status": "watched",
-  "instagram": [],
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
   "query": {
    "title": "Harry Potter and the Philosopher's Stone",
    "year": 2001
@@ -33106,6 +34068,200 @@
   "major_awards": {}
  },
  {
+  "id": "movie-644495",
+  "tmdb_id": 644495,
+  "type": "movie",
+  "title": "House of Gucci",
+  "original_title": "House of Gucci",
+  "year": 2021,
+  "runtime": 158,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "directors": [
+   "Ridley Scott"
+  ],
+  "cast": [
+   "Lady Gaga",
+   "Adam Driver",
+   "Al Pacino",
+   "Jeremy Irons",
+   "Jared Leto",
+   "Jack Huston",
+   "Salma Hayek Pinault",
+   "Alexia Murray"
+  ],
+  "original_language": "en",
+  "countries": [
+   "CA",
+   "US"
+  ],
+  "overview": "When Patrizia Reggiani, an outsider from humble beginnings, marries into the Gucci family, her unbridled ambition begins to unravel the family legacy and triggers a reckless spiral of betrayal, decadence, revenge, and ultimately… murder.",
+  "poster": "https://image.tmdb.org/t/p/w342/2WFMS4v0oiDMtkeZQTdmiamjyaR.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/6VZF8JVNOgJX56WCapYaqcVQiAw.jpg",
+  "trailer": "https://www.youtube.com/watch?v=eGNnpVKxV6s",
+  "certification": {
+   "NL": "12",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/644495-house-of-gucci/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "MGM Plus Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
+     },
+     {
+      "name": "HBO Max",
+      "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/644495-house-of-gucci/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "MGM Plus Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "marriage crisis",
+   "italy",
+   "biography",
+   "based on true story",
+   "fashion designer",
+   "murder",
+   "fashion",
+   "failing marriage",
+   "1980s",
+   "1990s",
+   "rich family",
+   "gucci"
+  ],
+  "content": {
+   "sex": 7,
+   "violence": 5,
+   "language": 7,
+   "url": "https://kids-in-mind.com/h/house-of-gucci-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "The Godfather",
+   "The Talented Mr. Ripley",
+   "Ferrari",
+   "The Brutalist",
+   "Oslo",
+   "Mean Streets"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.6
+  },
+  "imdb_id": "tt11214590",
+  "wikidata_id": "Q105549749",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/644495",
+   "imdb": "https://www.imdb.com/title/tt11214590/",
+   "letterboxd": "https://letterboxd.com/tmdb/644495/",
+   "wikipedia": "https://en.wikipedia.org/wiki/House_of_Gucci"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DfiLg-JCbfv/"
+  ],
+  "query": {
+   "title": "House of Gucci",
+   "year": 2021
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-8871",
   "tmdb_id": 8871,
   "type": "movie",
@@ -35027,7 +36183,6 @@
    "title": "Ice Age",
    "year": 2002
   },
-  "check": true,
   "awards": [],
   "major_awards": {}
  },
@@ -35358,6 +36513,106 @@
   "major_awards": {
    "David di Donatello": 5
   }
+ },
+ {
+  "id": "movie-46581",
+  "tmdb_id": 46581,
+  "type": "movie",
+  "title": "Immoral Tales",
+  "original_title": "Contes immoraux",
+  "year": 1974,
+  "runtime": 125,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "directors": [
+   "Walerian Borowczyk"
+  ],
+  "cast": [
+   "Lise Danvers",
+   "Fabrice Luchini",
+   "Charlotte Alexandra",
+   "Lisbeth Hummel",
+   "Paloma Picasso",
+   "Pascale Christophe",
+   "Florence Bellamy",
+   "Lorenzo Berinizi"
+  ],
+  "original_language": "fr",
+  "countries": [
+   "FR"
+  ],
+  "overview": "Four erotic tales from various historical eras. The first, 'The Tide', is set in the present day, and concerns a student and his young female cousin stranded on the beach by the tide, secluded from prying eyes. 'Therese Philosophe' is set in the nineteenth century, and concerns a girl being locked in her bedroom, where she contemplates the erotic potential of the objects contained within it. 'Erzsebet Bathory' is a portrait of the sixteenth-century countess who allegedly bathed in the blood of virgins, while 'Lucrezia Borgia' concerns an incestuous fifteenth-century orgy involving Lucrezia, her brother, and her father the Pope.",
+  "poster": "https://image.tmdb.org/t/p/w342/5DmHBlyfAzG5byF4OedHocaq9ya.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/lv7bRurrhBo3vjcwJNztb2ZkDu9.jpg",
+  "trailer": "https://www.youtube.com/watch?v=TWFEhSK0Cb8",
+  "certification": {
+   "NL": "18",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/46581-contes-immoraux/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Sooner",
+      "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "virgin",
+   "beach",
+   "mass murder",
+   "pope",
+   "orgy",
+   "riding a bicycle",
+   "castle",
+   "cousin",
+   "anthology",
+   "incest",
+   "middle ages (476-1453)",
+   "erotic movie"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Querelle",
+   "Fifty Shades Darker",
+   "The Cement Garden",
+   "Truly Naked",
+   "Unfaithful",
+   "The Dreamers"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 5.9
+  },
+  "imdb_id": "tt0071359",
+  "wikidata_id": "Q928800",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/46581",
+   "imdb": "https://www.imdb.com/title/tt0071359/",
+   "letterboxd": "https://letterboxd.com/tmdb/46581/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Immoral_Tales_(film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Immoral Tales",
+   "year": 1973
+  },
+  "awards": [],
+  "major_awards": {}
  },
  {
   "id": "movie-374617",
@@ -35722,6 +36977,107 @@
   "query": {
    "title": "In the Heart of the Sea",
    "year": 2015
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-5879",
+  "tmdb_id": 5879,
+  "type": "movie",
+  "title": "In the Realm of the Senses",
+  "original_title": "愛のコリーダ",
+  "year": 1976,
+  "runtime": 108,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "directors": [
+   "Nagisa Ōshima"
+  ],
+  "cast": [
+   "Eiko Matsuda",
+   "Tatsuya Fuji",
+   "Aoi Nakajima",
+   "Yasuko Matsui",
+   "Meika Seri",
+   "Kanae Kobayashi",
+   "Taiji Tonoyama",
+   "Kyōji Kokonoe"
+  ],
+  "original_language": "ja",
+  "countries": [
+   "JP",
+   "FR"
+  ],
+  "overview": "A passionate telling of the story of Sada Abe, a woman whose affair with her master led to an obsessive and ultimately destructive sexual relationship.",
+  "poster": "https://image.tmdb.org/t/p/w342/AiFQbgjgSXWPfbi9iIYT39iXWMW.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/g3L6tOvJIRWSkxnhmoEW1SKEvW3.jpg",
+  "trailer": "https://www.youtube.com/watch?v=w-o8EKjXJPQ",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/5879-ai-nokorida/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "MUBI",
+      "logo": "https://image.tmdb.org/t/p/w92/k7iSlvgWzZuO4zU5PcBjhABMuia.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "japan",
+   "jealousy",
+   "geisha",
+   "brothel",
+   "eroticism",
+   "sake",
+   "longing",
+   "deceived wife",
+   "based on true story",
+   "sadomasochism",
+   "mistress",
+   "prostitution"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Tokyo Decadence",
+   "The Duke of Burgundy",
+   "It Feels So Good",
+   "Gate of Flesh",
+   "Female Yakuza Tale",
+   "Fifty Shades Freed"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.6
+  },
+  "imdb_id": "tt0074102",
+  "wikidata_id": "Q510181",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/5879",
+   "imdb": "https://www.imdb.com/title/tt0074102/",
+   "letterboxd": "https://letterboxd.com/tmdb/5879/",
+   "wikipedia": "https://en.wikipedia.org/wiki/In_the_Realm_of_the_Senses"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "In the Realm of the Senses",
+   "year": 1976
   },
   "awards": [],
   "major_awards": {}
@@ -40308,6 +41664,95 @@
   "major_awards": {}
  },
  {
+  "id": "movie-28005",
+  "tmdb_id": 28005,
+  "type": "movie",
+  "title": "Kama Sutra: A Tale of Love",
+  "original_title": "Kama Sutra: A Tale of Love",
+  "year": 1997,
+  "runtime": 113,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "History",
+   "Romance"
+  ],
+  "directors": [
+   "Mira Nair"
+  ],
+  "cast": [
+   "Indira Varma",
+   "Sarita Choudhury",
+   "Ramon Tikaram",
+   "Naveen Andrews",
+   "Rekha",
+   "Khalid Tyabji",
+   "Arundathi Nag",
+   "Surabhi Bhansali"
+  ],
+  "original_language": "en",
+  "countries": [
+   "GB",
+   "IN",
+   "US",
+   "JP",
+   "DE"
+  ],
+  "overview": "Tara and Maya are inseparable, with the same tastes, habits, and hobbies. Years later, the two have matured but have maintained their friendship. Tara marries local prince Raj Singh, who succeeds the throne as the sole heir. After the marriage, Raj seeks another female to satisfy his sexual desires, with his sights settling on Maya, putting a perhaps unforgivable strain on a longtime friendship.",
+  "poster": "https://image.tmdb.org/t/p/w342/kUaWgLrI7HqpPqPxgR54wSGokCV.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/cl5PQpxudjd0xWtbCmvG2HjvPMW.jpg",
+  "trailer": "https://www.youtube.com/watch?v=y_52xXLw0jc",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {},
+  "keywords": [
+   "poetry",
+   "eroticism",
+   "seduction",
+   "india",
+   "woman director",
+   "kamasutra"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "The Edge of Love",
+   "The Duke of Burgundy",
+   "The Invisible Woman",
+   "A Journal for Jordan",
+   "Fire with Fire",
+   "Newness"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 5.7
+  },
+  "imdb_id": "tt0116743",
+  "wikidata_id": "Q1624299",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/28005",
+   "imdb": "https://www.imdb.com/title/tt0116743/",
+   "letterboxd": "https://letterboxd.com/tmdb/28005/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kama_Sutra:_A_Tale_of_Love"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ],
+  "query": {
+   "title": "Kama Sutra: A Tale of Love",
+   "year": 1996
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-16859",
   "tmdb_id": 16859,
   "type": "movie",
@@ -43782,6 +45227,191 @@
   "major_awards": {}
  },
  {
+  "id": "movie-4476",
+  "tmdb_id": 4476,
+  "type": "movie",
+  "title": "Legends of the Fall",
+  "original_title": "Legends of the Fall",
+  "year": 1994,
+  "runtime": 133,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Western",
+   "Romance",
+   "War"
+  ],
+  "directors": [
+   "Edward Zwick"
+  ],
+  "cast": [
+   "Brad Pitt",
+   "Anthony Hopkins",
+   "Aidan Quinn",
+   "Julia Ormond",
+   "Henry Thomas",
+   "Karina Lombard",
+   "Gordon Tootoosis",
+   "John Novak"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "In early 20th-century Montana, Col. William Ludlow lives on a ranch in the wilderness with his sons, Alfred, Tristan, and Samuel. Eventually, the unconventional but close-knit family are bound by loyalty, tested by war, and torn apart by love, as told over the course of several decades in this epic saga.",
+  "poster": "https://image.tmdb.org/t/p/w342/89DRDb6mmNkIekqSeAzz13faQDt.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/5WekrOWpzSsxcWfsIEgacw9ze5E.jpg",
+  "trailer": "https://www.youtube.com/watch?v=w5320WqSVPQ",
+  "certification": {
+   "NL": "12",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/4476-legends-of-the-fall/watch?locale=NL",
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/4476-legends-of-the-fall/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "sibling relationship",
+   "post-traumatic stress disorder (ptsd)",
+   "based on novel or book",
+   "world war i",
+   "journey around the world",
+   "montana",
+   "loyalty",
+   "ranch",
+   "affectation",
+   "native american",
+   "tragedy",
+   "interracial marriage"
+  ],
+  "content": {
+   "sex": 5,
+   "violence": 8,
+   "language": 5,
+   "url": "https://kids-in-mind.com/l/legends_of_the_fall_1995__585.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "Dances with Wolves",
+   "Ride with the Devil",
+   "Taras Bulba",
+   "Charlie St. Cloud",
+   "The Way West",
+   "Private Peaceful"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.4
+  },
+  "imdb_id": "tt0110322",
+  "wikidata_id": "Q913324",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/4476",
+   "imdb": "https://www.imdb.com/title/tt0110322/",
+   "letterboxd": "https://letterboxd.com/tmdb/4476/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Legends_of_the_Fall"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
+  "query": {
+   "title": "Legends of the Fall",
+   "year": 1994
+  },
+  "awards": [
+   "Academy Award for Best Cinematography"
+  ],
+  "major_awards": {
+   "Oscar": 1
+  }
+ },
+ {
   "id": "movie-27094",
   "tmdb_id": 27094,
   "type": "movie",
@@ -45182,6 +46812,114 @@
   "query": {
    "title": "Il signore delle formiche",
    "year": 2022
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-292431",
+  "tmdb_id": 292431,
+  "type": "movie",
+  "title": "Love",
+  "original_title": "Love",
+  "year": 2015,
+  "runtime": 134,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "directors": [
+   "Gaspar Noé"
+  ],
+  "cast": [
+   "Karl Glusman",
+   "Aomi Muyock",
+   "Klara Kristin",
+   "Ugo Fox",
+   "Juan Saavedra",
+   "Gaspar Noé",
+   "Isabelle Nicou",
+   "Benoît Debie"
+  ],
+  "original_language": "fr",
+  "countries": [
+   "BE",
+   "FR",
+   "BR"
+  ],
+  "overview": "Murphy is an American living in Paris who enters a highly sexually and emotionally charged relationship with the unstable Electra. Unaware of the seismic effect it will have on their relationship, they invite their pretty neighbor into their bed.",
+  "poster": "https://image.tmdb.org/t/p/w342/yz6lmOmsmYuj6AOLG4LIwK5eJZF.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/hoszursvZR1C054sTXVQBcBDory.jpg",
+  "trailer": "https://www.youtube.com/watch?v=mR4JLD84RBo",
+  "certification": {
+   "NL": "16",
+   "IT": "18+"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/292431-love/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "CineMember",
+      "logo": "https://image.tmdb.org/t/p/w92/gd0zMEph8WdBDaRd7LTqfCG53vI.png"
+     }
+    ],
+    "ads": [
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "paris, france",
+   "gallery",
+   "sexuality",
+   "pregnancy",
+   "girlfriend",
+   "love",
+   "relationship",
+   "breakup",
+   "vagina",
+   "threesome",
+   "new french extremism",
+   "unsimulated sex"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "The Dreamers",
+   "Desire",
+   "The Secret",
+   "The Last Time I Saw Paris",
+   "Irreversible",
+   "Paris 05:59 / Théo & Hugo"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.5
+  },
+  "imdb_id": "tt3774694",
+  "wikidata_id": "Q19829024",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/292431",
+   "imdb": "https://www.imdb.com/title/tt3774694/",
+   "letterboxd": "https://letterboxd.com/tmdb/292431/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Love_(2015_film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Love",
+   "year": 2015
   },
   "awards": [],
   "major_awards": {}
@@ -47712,6 +49450,7 @@
   },
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/Dd9MVwuDIe7/",
    "https://www.instagram.com/reel/DdwHBEFy3tU/"
   ],
   "query": {
@@ -51949,6 +53688,88 @@
   "major_awards": {}
  },
  {
+  "id": "movie-25468",
+  "tmdb_id": 25468,
+  "type": "movie",
+  "title": "My Dinner with Andre",
+  "original_title": "My Dinner with Andre",
+  "year": 1981,
+  "runtime": 112,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "directors": [
+   "Louis Malle"
+  ],
+  "cast": [
+   "Andre Gregory",
+   "Wallace Shawn",
+   "Jean Lenauer",
+   "Roy Butler",
+   "Cindy Lou Adkins"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Wally, a struggling playwright and actor, reluctantly agrees to catch up with his old friend Andre, a theater director who disappeared several years prior in order to travel the world. Meeting at a posh Manhattan restaurant, the two share life stories, anecdotes and philosophical musings over the course of an evening meal.",
+  "poster": "https://image.tmdb.org/t/p/w342/lakuk8UpDUBrO5c8uoWbKxy5j0e.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/r3zwnGMmRb7LaDNQluHVXAkZNoY.jpg",
+  "trailer": "https://www.youtube.com/watch?v=n7hSY0QOkII",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {},
+  "keywords": [
+   "new york city",
+   "intellectual",
+   "restaurant",
+   "conversation",
+   "disillusionment",
+   "nostalgic",
+   "manhattan, new york city"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Synecdoche, New York",
+   "Carnage",
+   "Chloe and Theo",
+   "Paper Man",
+   "Frances Ha",
+   "Ana"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.5
+  },
+  "imdb_id": "tt0082783",
+  "wikidata_id": "Q1344940",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/25468",
+   "imdb": "https://www.imdb.com/title/tt0082783/",
+   "letterboxd": "https://letterboxd.com/tmdb/25468/",
+   "wikipedia": "https://en.wikipedia.org/wiki/My_Dinner_with_Andre"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdgdcD0owdt/"
+  ],
+  "query": {
+   "title": "My Dinner with Andre",
+   "year": 1981
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-473334",
   "tmdb_id": 473334,
   "type": "movie",
@@ -52938,7 +54759,9 @@
    "wikipedia": "https://en.wikipedia.org/wiki/Nightcrawler_(film)"
   },
   "status": "maybe watched",
-  "instagram": [],
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
   "query": {
    "title": "Nightcrawler",
    "year": 2014
@@ -53148,7 +54971,6 @@
    "title": "No Country for Old Men",
    "year": 2007
   },
-  "check": true,
   "awards": [
    "Academy Award for Best Director",
    "Academy Award for Best Picture",
@@ -54264,6 +56086,317 @@
   "query": {
    "title": "Nuremberg",
    "year": 2025
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-258216",
+  "tmdb_id": 258216,
+  "type": "movie",
+  "title": "Nymphomaniac: Vol. I",
+  "original_title": "Nymphomaniac: Vol. I",
+  "year": 2013,
+  "runtime": 118,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama"
+  ],
+  "directors": [
+   "Lars von Trier"
+  ],
+  "cast": [
+   "Charlotte Gainsbourg",
+   "Stellan Skarsgård",
+   "Stacy Martin",
+   "Shia LaBeouf",
+   "Christian Slater",
+   "Uma Thurman",
+   "Sophie Kennedy Clark",
+   "Connie Nielsen"
+  ],
+  "original_language": "en",
+  "countries": [
+   "DE",
+   "BE",
+   "DK",
+   "FR",
+   "SE"
+  ],
+  "overview": "A man named Seligman finds a fainted wounded woman in an alley and he brings her home. She tells him that her name is Joe and that she is nymphomaniac. Joe tells her life and sexual experiences with hundreds of men since she was a young teenager while Seligman tells about his hobbies, such as fly fishing, reading about Fibonacci numbers or listening to organ music.",
+  "poster": "https://image.tmdb.org/t/p/w342/piikL8vRh3s1ysHGTIqaZpdjfNU.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/8tDhIbueuM4PK9b1q0Rshzgovee.jpg",
+  "trailer": "https://www.youtube.com/watch?v=w7-UH6d_Oyo",
+  "certification": {
+   "NL": "16",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/258216-nymphomaniac-vol-i/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "CineMember",
+      "logo": "https://image.tmdb.org/t/p/w92/gd0zMEph8WdBDaRd7LTqfCG53vI.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/258216-nymphomaniac-vol-i/watch?locale=IT",
+    "rent": [
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "uniform",
+   "virgin",
+   "sexual obsession",
+   "fly fishing",
+   "sex addiction",
+   "sin",
+   "beating",
+   "sexual promiscuity",
+   "promiscuity",
+   "softcore",
+   "promiscuous woman",
+   "addict"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Nymphomaniac: Vol. II",
+   "Crash",
+   "Auto Focus",
+   "Shame",
+   "Addicted",
+   "Bad Lieutenant"
+  ],
+  "collection": "Nymphomaniac Collection",
+  "ratings": {
+   "tmdb": 6.9
+  },
+  "imdb_id": "tt1937390",
+  "wikidata_id": "Q21468403",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/258216",
+   "imdb": "https://www.imdb.com/title/tt1937390/",
+   "letterboxd": "https://letterboxd.com/tmdb/258216/"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Nymphomaniac: Vol. I",
+   "year": 2013
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-1339713",
+  "tmdb_id": 1339713,
+  "type": "movie",
+  "title": "Obsession",
+  "original_title": "Obsession",
+  "year": 2026,
+  "runtime": 109,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "directors": [
+   "Curry Barker"
+  ],
+  "cast": [
+   "Michael Johnston",
+   "Inde Navarrette",
+   "Cooper Tomlinson",
+   "Megan Lawless",
+   "Andy Richter",
+   "Haley Fitzgerald",
+   "Darin Toonder",
+   "Anthony Pavone"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US",
+   "GB"
+  ],
+  "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+  "poster": "https://image.tmdb.org/t/p/w342/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+  "trailer": "https://www.youtube.com/watch?v=gMC8kkwbIQQ",
+  "certification": {
+   "NL": "16",
+   "IT": "14+"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/1339713-obsession/watch?locale=NL",
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/1339713-obsession/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "obsession",
+   "supernatural",
+   "possession",
+   "wish",
+   "unrequited love",
+   "couple",
+   "absurdism",
+   "self-harm",
+   "supernatural horror",
+   "psychological",
+   "independent film",
+   "psychological horror"
+  ],
+  "content": {
+   "sex": 7,
+   "violence": 8,
+   "language": 10,
+   "url": "https://kids-in-mind.com/o/obsession-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "Never Let Go",
+   "The Entity",
+   "The Deliverance",
+   "Nosferatu",
+   "Begotten",
+   "Insidious: Chapter 2"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 8.1
+  },
+  "imdb_id": "tt37287335",
+  "wikidata_id": "Q136163067",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/1339713",
+   "imdb": "https://www.imdb.com/title/tt37287335/",
+   "letterboxd": "https://letterboxd.com/tmdb/1339713/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Obsession_(2025_film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
+  "query": {
+   "title": "Obsession",
+   "year": 2026
   },
   "awards": [],
   "major_awards": {}
@@ -56347,6 +58480,8 @@
   },
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/Dg5xhjwkfaR/",
+   "https://www.instagram.com/reel/Dg4kD7axmk3/",
    "https://www.instagram.com/reel/DaIvlRqB2th/",
    "https://www.instagram.com/reel/DWA0pqXDCkH/"
   ],
@@ -58681,6 +60816,190 @@
   "major_awards": {}
  },
  {
+  "id": "movie-531428",
+  "tmdb_id": 531428,
+  "type": "movie",
+  "title": "Portrait of a Lady on Fire",
+  "original_title": "Portrait de la jeune fille en feu",
+  "year": 2019,
+  "runtime": 121,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "directors": [
+   "Céline Sciamma"
+  ],
+  "cast": [
+   "Noémie Merlant",
+   "Adèle Haenel",
+   "Luàna Bajrami",
+   "Valeria Golino",
+   "Christel Baras",
+   "Armande Boulanger",
+   "Guy Delamarche",
+   "Clément Bouyssou"
+  ],
+  "original_language": "fr",
+  "countries": [
+   "FR"
+  ],
+  "overview": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
+  "poster": "https://image.tmdb.org/t/p/w342/2LquGwEhbg3soxSCs9VNyh5VJd9.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/ivJ5UzT6IzucLVfbZwCCwiJJoBz.jpg",
+  "trailer": "https://www.youtube.com/watch?v=R-fQPTwma9o",
+  "certification": {
+   "NL": "12",
+   "IT": "T"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/531428-portrait-de-la-jeune-fille-en-feu/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Videoland",
+      "logo": "https://image.tmdb.org/t/p/w92/3IdfSLRjSoDoo9lrpvX4oxZmnVi.png"
+     },
+     {
+      "name": "Film1",
+      "logo": "https://image.tmdb.org/t/p/w92/ulGGgH3Kq4waIZ1SKhyjRlsUrBI.png"
+     },
+     {
+      "name": "CineMember",
+      "logo": "https://image.tmdb.org/t/p/w92/gd0zMEph8WdBDaRd7LTqfCG53vI.png"
+     },
+     {
+      "name": "Cineart presents Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/qhTDWMFmbhAtzb7L3WpduqiP8MB.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/531428-portrait-de-la-jeune-fille-en-feu/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "island",
+   "fire",
+   "beach",
+   "arranged marriage",
+   "classical music",
+   "painting",
+   "melancholy",
+   "painter",
+   "greek mythology",
+   "lesbian relationship",
+   "person on fire",
+   "period drama"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "The Piano",
+   "Age of Consent",
+   "Ammonite",
+   "The World to Come",
+   "My King",
+   "La Belle Noiseuse"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 8.1
+  },
+  "imdb_id": "tt8613070",
+  "wikidata_id": "Q63246568",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/531428",
+   "imdb": "https://www.imdb.com/title/tt8613070/",
+   "letterboxd": "https://letterboxd.com/tmdb/531428/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ],
+  "query": {
+   "title": "Portrait of a Lady on Fire",
+   "year": 2019
+  },
+  "awards": [
+   "Dorian Award for LGBTQ Film of the Year",
+   "European Film Award for Best Screenwriter",
+   "European University Film Award",
+   "Queer Palm"
+  ],
+  "major_awards": {}
+ },
+ {
   "id": "movie-114",
   "tmdb_id": 114,
   "type": "movie",
@@ -59445,6 +61764,101 @@
   "major_awards": {}
  },
  {
+  "id": "movie-1375441",
+  "tmdb_id": 1375441,
+  "type": "movie",
+  "title": "Primetime",
+  "original_title": "Primetime",
+  "year": 2026,
+  "runtime": 110,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Crime"
+  ],
+  "directors": [
+   "Lance Oppenheim"
+  ],
+  "cast": [
+   "Robert Pattinson",
+   "Merritt Wever",
+   "Skyler Gisondo",
+   "Matthew Maher",
+   "Phoebe Bridgers",
+   "Victor Brunette",
+   "Bokeem Woodbine",
+   "Michael Chachere"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+  "poster": "https://image.tmdb.org/t/p/w342/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+  "trailer": "https://www.youtube.com/watch?v=C0NZa01qTRU",
+  "certification": {
+   "NL": "12",
+   "IT": "10+"
+  },
+  "providers": {},
+  "keywords": [
+   "pedophilia",
+   "florida",
+   "new york city",
+   "california",
+   "husband wife relationship",
+   "propaganda",
+   "based on true story",
+   "connecticut",
+   "psychological thriller",
+   "historical fiction",
+   "false history",
+   "usa history"
+  ],
+  "content": {
+   "sex": 8,
+   "violence": 6,
+   "language": 8,
+   "url": "https://kids-in-mind.com/p/primetime-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "Butterfly on a Wheel",
+   "A Thousand and One",
+   "Trust",
+   "Hard Candy",
+   "Careful What You Wish For",
+   "A Talent for Murder"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.7
+  },
+  "imdb_id": "tt34206385",
+  "wikidata_id": "Q133273688",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/1375441",
+   "imdb": "https://www.imdb.com/title/tt34206385/",
+   "letterboxd": "https://letterboxd.com/tmdb/1375441/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Primetime_(film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DewlkVIKnOV/"
+  ],
+  "query": {
+   "title": "Primetime",
+   "year": 2026
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-146233",
   "tmdb_id": 146233,
   "type": "movie",
@@ -59588,6 +62002,7 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DdQH_zhjXuq/",
+   "https://www.instagram.com/reel/DerwiFTCTXE/",
    "https://www.instagram.com/reel/DfJklRAjDkA/"
   ],
   "query": {
@@ -59597,6 +62012,106 @@
   "awards": [
    "National Board of Review: Top Ten Films"
   ],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-129564",
+  "tmdb_id": 129564,
+  "type": "movie",
+  "title": "Property Is No Longer a Theft",
+  "original_title": "La proprietà non è più un furto",
+  "year": 1973,
+  "runtime": 121,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Comedy",
+   "Thriller"
+  ],
+  "directors": [
+   "Elio Petri"
+  ],
+  "cast": [
+   "Ugo Tognazzi",
+   "Flavio Bucci",
+   "Daria Nicolodi",
+   "Mario Scaccia",
+   "Orazio Orlando",
+   "Julien Guiomar",
+   "Cecilia Polizzi",
+   "Jacques Herlin"
+  ],
+  "original_language": "it",
+  "countries": [
+   "FR",
+   "IT"
+  ],
+  "overview": "A young bank teller, literally allergic to paper money, becomes the worst nightmare of his best customer, a wealthy butcher who manages his business unscrupulously.",
+  "poster": "https://image.tmdb.org/t/p/w342/wf8G6AT2nV87sozQ5aE5NmfxCfH.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/q0tNmJxAqf46VswkJw2XQW91OkT.jpg",
+  "trailer": null,
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/129564-la-proprieta-non-e-piu-un-furto/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Novecento Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/qa3a0ZHsWh24Bu3RDM2g8bfdYrg.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Hard to Die",
+   "Stretch",
+   "Ricky Gervais: Mortality",
+   "High Crime",
+   "Desperate Living",
+   "The Corrupted"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.2
+  },
+  "imdb_id": "tt0070568",
+  "wikidata_id": "Q671800",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/129564",
+   "imdb": "https://www.imdb.com/title/tt0070568/",
+   "letterboxd": "https://letterboxd.com/tmdb/129564/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Property_Is_No_Longer_a_Theft"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DfDEZsqx5FN/"
+  ],
+  "query": {
+   "title": "La proprietà non è più un furto",
+   "year": 1973
+  },
+  "awards": [],
   "major_awards": {}
  },
  {
@@ -60754,6 +63269,173 @@
    "year": 2010
   },
   "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-10637",
+  "tmdb_id": 10637,
+  "type": "movie",
+  "title": "Remember the Titans",
+  "original_title": "Remember the Titans",
+  "year": 2000,
+  "runtime": 113,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama"
+  ],
+  "directors": [
+   "Boaz Yakin"
+  ],
+  "cast": [
+   "Denzel Washington",
+   "Will Patton",
+   "Wood Harris",
+   "Ryan Hurst",
+   "Donald Faison",
+   "Craig Kirkwood",
+   "Ethan Suplee",
+   "Kip Pardue"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "After leading his football team to 15 winning seasons, coach Bill Yoast is demoted and replaced by Herman Boone – tough, opinionated and as different from the beloved Yoast as he could be. The two men learn to overcome their differences and turn a group of hostile young men into champions.",
+  "poster": "https://image.tmdb.org/t/p/w342/825ohvC4wZ3gCuncCaqkWeQnK8h.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/7lwo8VLHD8Va49DKuszabpm41V9.jpg",
+  "trailer": "https://www.youtube.com/watch?v=nPhu9XsRl4M",
+  "certification": {
+   "NL": "6",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/10637-remember-the-titans/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Disney Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/10637-remember-the-titans/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Disney Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "high school",
+   "friendship",
+   "sports",
+   "ku klux klan",
+   "politics",
+   "american football",
+   "1970s",
+   "trainer",
+   "race politics",
+   "civil rights",
+   "apartheid",
+   "racial segregation"
+  ],
+  "content": {
+   "sex": 1,
+   "violence": 3,
+   "language": 2,
+   "url": "https://kids-in-mind.com/r/remember_the_titans_2000.htm",
+   "source": "kim",
+   "sex_flag": false,
+   "violence_flag": false
+  },
+  "similar": [
+   "Woodlawn",
+   "Radio",
+   "Friday Night Lights",
+   "We Are Marshall",
+   "The Best of Enemies",
+   "The Great Debaters"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.7
+  },
+  "imdb_id": "tt0210945",
+  "wikidata_id": "Q117696",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/10637",
+   "imdb": "https://www.imdb.com/title/tt0210945/",
+   "letterboxd": "https://letterboxd.com/tmdb/10637/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Remember_the_Titans"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
+  "query": {
+   "title": "Remember the Titans",
+   "year": 2000
+  },
+  "awards": [
+   "NAACP Image Award for Outstanding Actor in a Motion Picture",
+   "NAACP Image Award for Outstanding Motion Picture"
+  ],
   "major_awards": {}
  },
  {
@@ -62819,13 +65501,13 @@
   },
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/Dg20I2QShho/",
    "https://www.instagram.com/reel/Dd88r6xNfti/"
   ],
   "query": {
    "title": "Rush",
    "year": 2013
   },
-  "check": true,
   "awards": [
    "BAFTA Award for Best Editing"
   ],
@@ -63736,6 +66418,164 @@
   "major_awards": {}
  },
  {
+  "id": "movie-11013",
+  "tmdb_id": 11013,
+  "type": "movie",
+  "title": "Secretary",
+  "original_title": "Secretary",
+  "year": 2002,
+  "runtime": 111,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "directors": [
+   "Steven Shainberg"
+  ],
+  "cast": [
+   "James Spader",
+   "Maggie Gyllenhaal",
+   "Jeremy Davies",
+   "Lesley Ann Warren",
+   "Stephen McHattie",
+   "Patrick Bauchau",
+   "Jessica Tuck",
+   "Osgood Perkins"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "A young woman, recently released from a mental hospital, gets a job as a secretary to a demanding lawyer, where their employer-employee relationship turns into a sexual, sadomasochistic one.",
+  "poster": "https://image.tmdb.org/t/p/w342/8mHdYNKCmvjB1r87waCtEi9nvTt.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/eZZseHKXSzyTnyKioA2sHVFfvTq.jpg",
+  "trailer": "https://www.youtube.com/watch?v=00zGV6p-dKc",
+  "certification": {
+   "NL": "16",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/11013-secretary/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "name": "Lionsgate+ Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+     }
+    ],
+    "ads": [
+     {
+      "name": "Plex",
+      "logo": "https://image.tmdb.org/t/p/w92/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/11013-secretary/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Lionsgate+ Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "suicide",
+   "clerk",
+   "fetish",
+   "sadomasochism",
+   "secretary",
+   "lawyer",
+   "hospital",
+   "typewriter",
+   "kinky",
+   "cutting",
+   "pantyhose",
+   "bdsm"
+  ],
+  "content": {
+   "sex": 8,
+   "violence": 4,
+   "language": 5,
+   "url": "https://kids-in-mind.com/s/secretary.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": false
+  },
+  "similar": [
+   "The Duke of Burgundy",
+   "Sex and Death 101",
+   "Working Girl",
+   "The Little Death",
+   "Office Romance",
+   "(Untitled)"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.8
+  },
+  "imdb_id": "tt0274812",
+  "wikidata_id": "Q742195",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/11013",
+   "imdb": "https://www.imdb.com/title/tt0274812/",
+   "letterboxd": "https://letterboxd.com/tmdb/11013/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Secretary_(2002_film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Secretary",
+   "year": 2002
+  },
+  "awards": [
+   "Sundance Special Jury Prize for Originality"
+  ],
+  "major_awards": {}
+ },
+ {
   "id": "movie-11321",
   "tmdb_id": 11321,
   "type": "movie",
@@ -63903,6 +66743,115 @@
   "query": {
    "title": "Seven Pounds",
    "year": 2008
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "tv-81356",
+  "tmdb_id": 81356,
+  "type": "tv",
+  "title": "Sex Education",
+  "original_title": "Sex Education",
+  "year": 2019,
+  "runtime": null,
+  "seasons": 4,
+  "episodes": 32,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "directors": [
+   "Laurie Nunn"
+  ],
+  "cast": [
+   "Asa Butterfield",
+   "Gillian Anderson",
+   "Ncuti Gatwa",
+   "Emma Mackey",
+   "Kedar Williams-Stirling",
+   "Connor Swindells",
+   "Aimee Lou Wood",
+   "Alistair Petrie"
+  ],
+  "original_language": "en",
+  "countries": [
+   "GB"
+  ],
+  "overview": "Inexperienced Otis channels his sex therapist mom when he teams up with rebellious Maeve to set up an underground sex therapy clinic at school.",
+  "poster": "https://image.tmdb.org/t/p/w342/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/u23G9KZregWHs1use6ir1fX27gl.jpg",
+  "trailer": "https://www.youtube.com/watch?v=Hd2ldTR-WpI",
+  "certification": {
+   "NL": "16",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/tv/81356-sex-education/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Netflix",
+      "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/tv/81356-sex-education/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Netflix",
+      "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "england",
+   "small town",
+   "sex therapy",
+   "high school",
+   "coming of age",
+   "school",
+   "teenage sexuality",
+   "lgbt",
+   "lgbt teen",
+   "sex comedy",
+   "black lgbt",
+   "candid"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Never Have I Ever",
+   "Skins",
+   "The Inbetweeners",
+   "The Secret Life of the American Teenager",
+   "Love, Victor",
+   "Girls"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 8.2
+  },
+  "imdb_id": "tt7767422",
+  "wikidata_id": "Q55632932",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/tv/81356",
+   "imdb": "https://www.imdb.com/title/tt7767422/",
+   "letterboxd": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/Sex_Education_(TV_series)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Dg-0a3CSs7C/"
+  ],
+  "query": {
+   "title": "Sex Education",
+   "year": 2019
   },
   "awards": [],
   "major_awards": {}
@@ -64586,6 +67535,116 @@
   "query": {
    "title": "Sherlock Holmes: A Game of Shadows",
    "year": 2011
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-10802",
+  "tmdb_id": 10802,
+  "type": "movie",
+  "title": "Showgirls",
+  "original_title": "Showgirls",
+  "year": 1995,
+  "runtime": 131,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama"
+  ],
+  "directors": [
+   "Paul Verhoeven"
+  ],
+  "cast": [
+   "Elizabeth Berkley",
+   "Kyle MacLachlan",
+   "Gina Gershon",
+   "Glenn Plummer",
+   "Robert Davi",
+   "Alan Rachins",
+   "Gina Ravera",
+   "Lin Tucci"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US",
+   "FR"
+  ],
+  "overview": "Fresh to Las Vegas with no connections, Nomi Malone takes a job as an exotic dancer. Her talents are quickly noticed by Cristal, a headlining dancer who senses an opportunity to bolster her own act. But Nomi won’t play second fiddle and soon begins her venomous path to the top, ruthlessly backstabbing anyone who gets in her way.",
+  "poster": "https://image.tmdb.org/t/p/w342/mPHcQLyR2WXl30X4rOGHyuuWPEr.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/gxKQROLWX3TSYjyMmbK3jJtMZqV.jpg",
+  "trailer": "https://www.youtube.com/watch?v=kDJdLxpdU40",
+  "certification": {
+   "NL": "12",
+   "IT": "14+"
+  },
+  "providers": {
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/10802-showgirls/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "dancing",
+   "go-go dancer",
+   "striptease",
+   "spanner",
+   "affectation",
+   "seduction",
+   "sexappeal",
+   "strip club",
+   "rivalry",
+   "las vegas",
+   "campy",
+   "malicious"
+  ],
+  "content": {
+   "sex": 9,
+   "violence": 6,
+   "language": 8,
+   "url": "https://kids-in-mind.com/s/showgirls_1995__968.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "Pimp",
+   "Nymphomaniac: Vol. II",
+   "Boyka: Undisputed IV",
+   "Brimstone",
+   "The Cook, the Thief, His Wife & Her Lover",
+   "Shame"
+  ],
+  "collection": "Showgirls Collection",
+  "ratings": {
+   "tmdb": 5.6
+  },
+  "imdb_id": "tt0114436",
+  "wikidata_id": "Q532264",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/10802",
+   "imdb": "https://www.imdb.com/title/tt0114436/",
+   "letterboxd": "https://letterboxd.com/tmdb/10802/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Showgirls"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
+  ],
+  "query": {
+   "title": "Showgirls",
+   "year": 1995
   },
   "awards": [],
   "major_awards": {}
@@ -65565,6 +68624,7 @@
   },
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DeUQpoqj4d4/",
    "https://www.instagram.com/reel/DerqZSSxIqz/",
    "https://www.instagram.com/reel/Db67hZQtKE6/"
   ],
@@ -66101,6 +69161,111 @@
   "query": {
    "title": "sing street",
    "year": 2016
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-68053",
+  "tmdb_id": 68053,
+  "type": "movie",
+  "title": "Slap the Monster on Page One",
+  "original_title": "Sbatti il mostro in prima pagina",
+  "year": 1972,
+  "runtime": 87,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "directors": [
+   "Marco Bellocchio"
+  ],
+  "cast": [
+   "Gian Maria Volonté",
+   "Fabio Garriba",
+   "Carla Tatò",
+   "Jacques Herlin",
+   "John Steiner",
+   "Michel Bardinet",
+   "Jean Rougeul",
+   "Corrado Solari"
+  ],
+  "original_language": "it",
+  "countries": [
+   "FR",
+   "IT"
+  ],
+  "overview": "Days before the general election, after a girl from a rich family is murdered in an attempted rape, the editor-in-chief of a conservative tabloid tries to derail the police investigation in order to help the right-wing candidates supported by his bosses.",
+  "poster": "https://image.tmdb.org/t/p/w342/lpbmcbPcL7Bj8VTimnSt5uuG6C3.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/3OsXhM3WJJKTk77a2RttvP042jp.jpg",
+  "trailer": "https://www.youtube.com/watch?v=ft7uqagVauk",
+  "certification": {
+   "NL": null,
+   "IT": "T"
+  },
+  "providers": {
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/68053-sbatti-il-mostro-in-prima-pagina/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "politics",
+   "manipulation of the media",
+   "years of lead",
+   "yellow-journalism",
+   "anni di piombo",
+   "fake news"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "The Spiral",
+   "Foreign Correspondent",
+   "The Fifth Estate",
+   "Good Night, and Good Luck.",
+   "Hereafter",
+   "The Insider"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.7
+  },
+  "imdb_id": "tt0070641",
+  "wikidata_id": "Q3560350",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/68053",
+   "imdb": "https://www.imdb.com/title/tt0070641/",
+   "letterboxd": "https://letterboxd.com/tmdb/68053/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Slap_the_Monster_on_Page_One"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/De1F9xRounf/"
+  ],
+  "query": {
+   "title": "Sbatti il mostro in prima pagina",
+   "year": 1972
   },
   "awards": [],
   "major_awards": {}
@@ -67123,6 +70288,182 @@
   "query": {
    "title": "Speechless",
    "year": 2016
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-969681",
+  "tmdb_id": 969681,
+  "type": "movie",
+  "title": "Spider-Man: Brand New Day",
+  "original_title": "Spider-Man: Brand New Day",
+  "year": 2026,
+  "runtime": 145,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Science Fiction",
+   "Action",
+   "Adventure"
+  ],
+  "directors": [
+   "Destin Daniel Cretton"
+  ],
+  "cast": [
+   "Tom Holland",
+   "Sadie Sink",
+   "Tramell Tillman",
+   "Zendaya",
+   "Jacob Batalon",
+   "Jon Bernthal",
+   "Mark Ruffalo",
+   "Florence Pugh"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+  "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+  "trailer": "https://www.youtube.com/watch?v=P3uI5sLosKU",
+  "certification": {
+   "NL": "12",
+   "IT": "T"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Netflix",
+      "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=IT",
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "mind control",
+   "new york city",
+   "hero",
+   "mutation",
+   "secret identity",
+   "superhero",
+   "spider",
+   "villain",
+   "based on comic",
+   "sequel",
+   "transhumanism",
+   "super power"
+  ],
+  "content": {
+   "sex": 1,
+   "violence": 6,
+   "language": 4,
+   "url": "https://kids-in-mind.com/s/spider-man-brand-new-day-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": false,
+   "violence_flag": true
+  },
+  "similar": [
+   "Spider-Man: No Way Home",
+   "The Amazing Spider-Man 2",
+   "Ant-Man and the Wasp: Quantumania",
+   "Venom: Let There Be Carnage",
+   "Captain America: Civil War",
+   "The Flash"
+  ],
+  "collection": "Spider-Man (MCU) Collection",
+  "ratings": {
+   "tmdb": 8.4
+  },
+  "imdb_id": "tt22084616",
+  "wikidata_id": "Q113244935",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/969681",
+   "imdb": "https://www.imdb.com/title/tt22084616/",
+   "letterboxd": "https://letterboxd.com/tmdb/969681/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DejnANSCJaw/"
+  ],
+  "query": {
+   "title": "Spider-Man: Brand New Day",
+   "year": 2026
   },
   "awards": [],
   "major_awards": {}
@@ -68510,6 +71851,171 @@
   }
  },
  {
+  "id": "movie-9879",
+  "tmdb_id": 9879,
+  "type": "movie",
+  "title": "Striptease",
+  "original_title": "Striptease",
+  "year": 1996,
+  "runtime": 115,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Drama"
+  ],
+  "directors": [
+   "Andrew Bergman"
+  ],
+  "cast": [
+   "Demi Moore",
+   "Burt Reynolds",
+   "Armand Assante",
+   "Ving Rhames",
+   "Robert Patrick",
+   "Paul Guilfoyle",
+   "Rumer Willis",
+   "Jerry Grayson"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Bounced from her job, Erin Grant needs money if she's to have any chance of winning back custody of her child. But, eventually, she must confront the naked truth: to take on the system, she'll have to take it all off. Erin strips to conquer, but she faces unintended circumstances when a hound dog of a Congressman zeroes in on her and sharpens the shady tools at his fingertips, including blackmail and murder.",
+  "poster": "https://image.tmdb.org/t/p/w342/4zMy6R7acotCmGoDk4sjzRtDwKn.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/2T6zTAacQMCQo3T4AsuZmB1htlM.jpg",
+  "trailer": "https://www.youtube.com/watch?v=ujvOdC3-JGw",
+  "certification": {
+   "NL": "12",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/9879-striptease/watch?locale=NL",
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/9879-striptease/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Sky Go",
+      "logo": "https://image.tmdb.org/t/p/w92/1Yvl9eP3pmktqChitnFhHJHcBtX.png"
+     },
+     {
+      "name": "Now TV",
+      "logo": "https://image.tmdb.org/t/p/w92/oFAnvlaEW2KT6J7XM0DXjlWqKu9.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "dance",
+   "police",
+   "blackmail",
+   "striptease",
+   "satire",
+   "strip club",
+   "trial",
+   "family",
+   "u.s. congress",
+   "corrupt politician",
+   "congressman",
+   "mother daughter relationship"
+  ],
+  "content": {
+   "sex": 6,
+   "violence": 4,
+   "language": 6,
+   "url": "https://kids-in-mind.com/s/striptease_1996__646.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": false
+  },
+  "similar": [
+   "The Players Club",
+   "Hustlers",
+   "Serial Mom",
+   "A Thousand and One",
+   "Beyond a Reasonable Doubt",
+   "The Place Beyond the Pines"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 5.6
+  },
+  "imdb_id": "tt0117765",
+  "wikidata_id": "Q1141460",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/9879",
+   "imdb": "https://www.imdb.com/title/tt0117765/",
+   "letterboxd": "https://letterboxd.com/tmdb/9879/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Striptease_(film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
+  ],
+  "query": {
+   "title": "Striptease",
+   "year": 1996
+  },
+  "awards": [
+   "Golden Raspberry Award for Worst Director",
+   "Golden Raspberry Award for Worst Original Song",
+   "Golden Raspberry Award for Worst Screen Couple/Ensemble",
+   "Golden Raspberry Award for Worst Screenplay"
+  ],
+  "major_awards": {}
+ },
+ {
   "id": "movie-395993",
   "tmdb_id": 395993,
   "type": "movie",
@@ -68657,7 +72163,8 @@
   },
   "status": "to watch",
   "instagram": [
-   "https://www.instagram.com/reel/DZDHBkiB1Lc/"
+   "https://www.instagram.com/reel/DZDHBkiB1Lc/",
+   "https://www.instagram.com/reel/DSKjhOujhC3/"
   ],
   "query": {
    "title": "Stronger",
@@ -76850,6 +80357,68 @@
   "major_awards": {}
  },
  {
+  "id": "tv-339786",
+  "tmdb_id": 339786,
+  "type": "tv",
+  "title": "The Experiment",
+  "original_title": "The Experiment",
+  "year": 2026,
+  "runtime": null,
+  "seasons": 1,
+  "episodes": 1,
+  "genres": [],
+  "directors": [],
+  "cast": [],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "The Experiment, fronted by actor and writer Mat Fraser, and presenter and disability rights activist Sophie Morgan. This bold new documentary uses a meticulously constructed experiment to ask a disturbing question: would you recognise cruelty if it was dressed up as care? Could members of the British public be persuaded by ideas drawn from Nazi ideology if they were presented as progressive solutions to a modern social “problem”?",
+  "poster": null,
+  "backdrop": null,
+  "trailer": null,
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {},
+  "keywords": [],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Explained",
+   "60 Days In",
+   "Beauty and the Beast",
+   "Planet Earth III",
+   "Kyle XY",
+   "Beakman's World"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": null
+  },
+  "imdb_id": null,
+  "wikidata_id": null,
+  "links": {
+   "tmdb": "https://www.themoviedb.org/tv/339786",
+   "imdb": null,
+   "letterboxd": null
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgAV5E-NEzE/"
+  ],
+  "query": {
+   "title": "The Experiment",
+   "year": 2026
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-617126",
   "tmdb_id": 617126,
   "type": "movie",
@@ -78768,6 +82337,120 @@
   "query": {
    "title": "The Golden Touch",
    "year": 1935
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "tv-249565",
+  "tmdb_id": 249565,
+  "type": "tv",
+  "title": "The Good Daughter",
+  "original_title": "The Good Daughter",
+  "year": 2026,
+  "runtime": null,
+  "seasons": 1,
+  "episodes": 6,
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "directors": [
+   "Karin Slaughter"
+  ],
+  "cast": [
+   "Rose Byrne",
+   "Meghann Fahy",
+   "Brendan Gleeson",
+   "Harper Steele",
+   "Michael Dorman",
+   "Audrey Grace Marshall",
+   "Drew Cheek",
+   "Olivia Williams"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she’s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
+  "poster": "https://image.tmdb.org/t/p/w342/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
+  "trailer": "https://www.youtube.com/watch?v=Kjwbn5AF_3E",
+  "certification": {
+   "NL": "16",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/tv/249565-the-good-daughter/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "HBO Max",
+      "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/tv/249565-the-good-daughter/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     },
+     {
+      "name": "HBO Max",
+      "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "based on novel or book",
+   "miniseries",
+   "psychological thriller",
+   "suspense thriller"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Imperfect Women",
+   "Fool Me Once",
+   "56 Days",
+   "I Will Find You",
+   "A Good Girl's Guide to Murder",
+   "The Crowded Room"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.5
+  },
+  "imdb_id": "tt31842126",
+  "wikidata_id": "Q133464974",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/tv/249565",
+   "imdb": "https://www.imdb.com/title/tt31842126/",
+   "letterboxd": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Good_Daughter_(American_TV_series)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Dg9o7jFROFs/"
+  ],
+  "query": {
+   "title": "The Good Daughter",
+   "year": 2026
   },
   "awards": [],
   "major_awards": {}
@@ -82639,6 +86322,7 @@
   },
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DdXAVymhE6L/",
    "https://www.instagram.com/reel/DffS9eMIRfH/",
    "https://www.instagram.com/reel/DfiQTehMIl_/"
   ],
@@ -85505,7 +89189,6 @@
    "title": "The Lord of the Rings: The Fellowship of the Ring",
    "year": 2001
   },
-  "check": true,
   "awards": [
    "Academy Award for Best Cinematography",
    "Academy Award for Best Makeup and Hairstyling",
@@ -87537,6 +91220,100 @@
   "major_awards": {}
  },
  {
+  "id": "tv-136044",
+  "tmdb_id": 136044,
+  "type": "tv",
+  "title": "The Outlaws",
+  "original_title": "The Outlaws",
+  "year": 2021,
+  "runtime": 58,
+  "seasons": 3,
+  "episodes": 17,
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Drama"
+  ],
+  "directors": [
+   "Stephen Merchant",
+   "Elgin James"
+  ],
+  "cast": [
+   "Rhianne Barreto",
+   "Darren Boyd",
+   "Gamba Cole",
+   "Jessica Gunning",
+   "Clare Perkins",
+   "Eleanor Tomlinson",
+   "Grace Calder",
+   "Stephen Merchant"
+  ],
+  "original_language": "en",
+  "countries": [
+   "GB",
+   "US"
+  ],
+  "overview": "Seven strangers from different walks of life - people who would never normally interact - are forced to work together to renovate a derelict community centre. They resent the menial physical labour and they resent each other. But when one of their number gets dragged into a dangerous world of organised crime, they unite in ways none of them thought possible.",
+  "poster": "https://image.tmdb.org/t/p/w342/s8vp0S0iz2nPb7TpOpV0rHbm1er.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/qQcI42QcZk9Eo4IqexsUwaRhusx.jpg",
+  "trailer": "https://www.youtube.com/watch?v=7hxqPxXV27E",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/tv/136044-the-outlaws/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "HBO Max",
+      "logo": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     },
+     {
+      "name": "HBO Max Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     }
+    ]
+   }
+  },
+  "keywords": [],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Brassic",
+   "Sneaky Pete",
+   "Power Book IV: Force",
+   "The Hitchhiker",
+   "L.A.'s Finest",
+   "S.W.A.T. Exiles"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.4
+  },
+  "imdb_id": "tt11646832",
+  "wikidata_id": "Q107016644",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/tv/136044",
+   "imdb": "https://www.imdb.com/title/tt11646832/",
+   "letterboxd": null,
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Outlaws_(2021_TV_series)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Dee3_lYMfkI/"
+  ],
+  "query": {
+   "title": "The Outlaws",
+   "year": 2021
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "tv-84661",
   "tmdb_id": 84661,
   "type": "tv",
@@ -87889,6 +91666,89 @@
   "query": {
    "title": "The Peanut Butter Falcon",
    "year": 2019
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-70410",
+  "tmdb_id": 70410,
+  "type": "movie",
+  "title": "The Public Woman",
+  "original_title": "La Femme publique",
+  "year": 1984,
+  "runtime": 113,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama"
+  ],
+  "directors": [
+   "Andrzej Żuławski"
+  ],
+  "cast": [
+   "Valérie Kaprisky",
+   "Francis Huster",
+   "Lambert Wilson",
+   "Patrick Bauchau",
+   "Gisèle Pascal",
+   "Roger Dumas",
+   "Diane Delor",
+   "Jean-Paul Farré"
+  ],
+  "original_language": "fr",
+  "countries": [
+   "FR"
+  ],
+  "overview": "An inexperienced young actress is invited to play a role in a film based on Dostoyevsky's 'The Possessed'. The film director, a Czech immigrant in Paris, takes over her life, and in a short time she is unable to draw the line between acting and reality. She winds up playing a real-life role posing as the dead wife of another Czech immigrant, who is manipulated by the filmmaker into commiting a political assassination.",
+  "poster": "https://image.tmdb.org/t/p/w342/5MXaIoOKGfxanGqxgrLgv0OtV39.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/t28kCBe0hngvt4ViIsnrwNBrhq8.jpg",
+  "trailer": "https://www.youtube.com/watch?v=GGncTncww1A",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {},
+  "keywords": [
+   "immigrant",
+   "paris, france",
+   "wife",
+   "politics",
+   "photography",
+   "erotic movie"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Code Unknown",
+   "The Passengers of the Night",
+   "Chaos",
+   "My Little Princess",
+   "Paris 36",
+   "Polina"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.0
+  },
+  "imdb_id": "tt0087250",
+  "wikidata_id": "Q1220035",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/70410",
+   "imdb": "https://www.imdb.com/title/tt0087250/",
+   "letterboxd": "https://letterboxd.com/tmdb/70410/",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Public_Woman"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "La Femme publique",
+   "year": 1984
   },
   "awards": [],
   "major_awards": {}
@@ -92551,6 +96411,198 @@
   }
  },
  {
+  "id": "movie-1168190",
+  "tmdb_id": 1168190,
+  "type": "movie",
+  "title": "The Wrecking Crew",
+  "original_title": "The Wrecking Crew",
+  "year": 2026,
+  "runtime": 125,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Action",
+   "Comedy",
+   "Crime",
+   "Mystery"
+  ],
+  "directors": [
+   "Ángel Manuel Soto"
+  ],
+  "cast": [
+   "Dave Bautista",
+   "Jason Momoa",
+   "Temuera Morrison",
+   "Morena Baccarin",
+   "Roimata Fox",
+   "Frankie Adams",
+   "Claes Bang",
+   "Jacob Batalon"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "overview": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart.",
+  "poster": "https://image.tmdb.org/t/p/w342/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/cz4vLJrmaV1zJlRYbxqtvLzeLWB.jpg",
+  "trailer": "https://www.youtube.com/watch?v=v8R0xDczERo",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/1168190-the-wrecking-crew/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/1168190-the-wrecking-crew/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "brotherhood",
+   "reunion",
+   "family conflict",
+   "power struggle",
+   "hand to hand combat",
+   "family legacy",
+   "helicopter chase",
+   "brother brother relationship",
+   "loss of father",
+   "explosive action",
+   "high‑stakes mission",
+   "rival enforcer"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Gone in Sixty Seconds",
+   "Debt Collectors",
+   "The Art of the Steal",
+   "Blowback",
+   "Diablo",
+   "Absolution"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.0
+  },
+  "imdb_id": "tt33046197",
+  "wikidata_id": "Q130552470",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/1168190",
+   "imdb": "https://www.imdb.com/title/tt33046197/",
+   "letterboxd": "https://letterboxd.com/tmdb/1168190/",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Wrecking_Crew_(2026_film)"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Db0MJPqE4Z2/"
+  ],
+  "query": {
+   "title": "The Wrecking Crew",
+   "year": 2026
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "tv-62699",
   "tmdb_id": 62699,
   "type": "tv",
@@ -94117,6 +98169,170 @@
   "major_awards": {}
  },
  {
+  "id": "movie-630240",
+  "tmdb_id": 630240,
+  "type": "movie",
+  "title": "Titane",
+  "original_title": "Titane",
+  "year": 2021,
+  "runtime": 108,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Horror"
+  ],
+  "directors": [
+   "Julia Ducournau"
+  ],
+  "cast": [
+   "Vincent Lindon",
+   "Agathe Rousselle",
+   "Garance Marillier",
+   "Laïs Salameh",
+   "Mara Cissé",
+   "Marin Judas",
+   "Diong-Kéba Tacu",
+   "Myriem Akheddiou"
+  ],
+  "original_language": "fr",
+  "countries": [
+   "BE",
+   "FR"
+  ],
+  "overview": "A woman with a metal plate in her head from a childhood car accident embarks on a bizarre journey, bringing her into contact with a firefighter who's reunited with his missing son after 10 years.",
+  "poster": "https://image.tmdb.org/t/p/w342/AkvUe4vyczvSGWKlTIwR3S8ImIe.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/dVOlJVHYRWx7DhMQRNLnbf5bT1q.jpg",
+  "trailer": "https://www.youtube.com/watch?v=_DmFHh7KsWc",
+  "certification": {
+   "NL": "16",
+   "IT": "VM18"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/630240-titane/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Sooner",
+      "logo": "https://image.tmdb.org/t/p/w92/a9ZXOebUSXGUFxTi3N36sA8wSSh.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/630240-titane/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "iWonder Full Amazon channel",
+      "logo": "https://image.tmdb.org/t/p/w92/3TWdCe1OkfKxgL2A5A7cwWflowV.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "pregnancy",
+   "trauma",
+   "head wound",
+   "car crash",
+   "serial killer",
+   "car accident",
+   "woman director",
+   "firefighter",
+   "hard",
+   "masculinity",
+   "disturbed",
+   "frantic"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Antichrist",
+   "Crash",
+   "Southbound",
+   "A Good Woman Is Hard to Find",
+   "Swallow",
+   "The Eyes of My Mother"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.3
+  },
+  "imdb_id": "tt10944760",
+  "wikidata_id": "Q105393862",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/630240",
+   "imdb": "https://www.imdb.com/title/tt10944760/",
+   "letterboxd": "https://letterboxd.com/tmdb/630240/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Titane"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ],
+  "query": {
+   "title": "Titane",
+   "year": 2021
+  },
+  "awards": [
+   "European Film Award for Best Hair and Makeup Artist",
+   "Palme d'Or"
+  ],
+  "major_awards": {
+   "Palme d'Or": 1
+  }
+ },
+ {
   "id": "movie-52850",
   "tmdb_id": 52850,
   "type": "movie",
@@ -94293,6 +98509,137 @@
   "query": {
    "title": "Togo",
    "year": 2019
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-15802",
+  "tmdb_id": 15802,
+  "type": "movie",
+  "title": "Tokyo Decadence",
+  "original_title": "トパーズ",
+  "year": 1992,
+  "runtime": 113,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Drama"
+  ],
+  "directors": [
+   "Ryū Murakami"
+  ],
+  "cast": [
+   "Miho Nikaido",
+   "Sayoko Amano",
+   "Tenmei Kano",
+   "Kan Mikami",
+   "Masahiko Shimada",
+   "Yayoi Kusama",
+   "Chie Sema",
+   "Hiroshi Mikami"
+  ],
+  "original_language": "ja",
+  "countries": [
+   "JP"
+  ],
+  "overview": "A submissive hooker goes about her trade, suffering abuse at the hands of Japanese salarymen and Yakuza types. She's unhappy about her work, and is apparently trying to find some sort of appeasement for the fact that her lover has married.",
+  "poster": "https://image.tmdb.org/t/p/w342/ya3HsnwavmtQYMxnGS5T5RV6do0.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/yetPav6Lpo30pl8RE5jaXFCgsIa.jpg",
+  "trailer": "https://www.youtube.com/watch?v=UPqHQclvEns",
+  "certification": {
+   "NL": null,
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/15802-topazu/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Bloodstream",
+      "logo": "https://image.tmdb.org/t/p/w92/grSWrznc2QaymD5bM0MxMmcdrQl.png"
+     }
+    ],
+    "free": [
+     {
+      "name": "Bloodstream",
+      "logo": "https://image.tmdb.org/t/p/w92/grSWrznc2QaymD5bM0MxMmcdrQl.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Bloodstream",
+      "logo": "https://image.tmdb.org/t/p/w92/grSWrznc2QaymD5bM0MxMmcdrQl.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/15802-topazu/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Bloodstream",
+      "logo": "https://image.tmdb.org/t/p/w92/grSWrznc2QaymD5bM0MxMmcdrQl.png"
+     }
+    ],
+    "free": [
+     {
+      "name": "Bloodstream",
+      "logo": "https://image.tmdb.org/t/p/w92/grSWrznc2QaymD5bM0MxMmcdrQl.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Bloodstream",
+      "logo": "https://image.tmdb.org/t/p/w92/grSWrznc2QaymD5bM0MxMmcdrQl.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "japan",
+   "prostitute",
+   "way of life",
+   "opium",
+   "yakuza",
+   "sadomasochism",
+   "tokyo, japan",
+   "drugs",
+   "bdsm",
+   "pink film",
+   "erotic movie"
+  ],
+  "content": {
+   "sex_flag": true,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "Female Yakuza Tale",
+   "Enter the Void",
+   "Nymphomaniac: Vol. II",
+   "Gate of Flesh",
+   "Outrage",
+   "Pigs and Battleships"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.0
+  },
+  "imdb_id": "tt0105622",
+  "wikidata_id": "Q1476266",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/15802",
+   "imdb": "https://www.imdb.com/title/tt0105622/",
+   "letterboxd": "https://letterboxd.com/tmdb/15802/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tokyo_Decadence"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ],
+  "query": {
+   "title": "Tokyo Decadence",
+   "year": 1992
   },
   "awards": [],
   "major_awards": {}
@@ -95975,6 +100322,227 @@
   "major_awards": {}
  },
  {
+  "id": "movie-497828",
+  "tmdb_id": 497828,
+  "type": "movie",
+  "title": "Triangle of Sadness",
+  "original_title": "Triangle of Sadness",
+  "year": 2022,
+  "runtime": 147,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "directors": [
+   "Ruben Östlund"
+  ],
+  "cast": [
+   "Harris Dickinson",
+   "Charlbi Dean",
+   "Dolly de Leon",
+   "Woody Harrelson",
+   "Zlatko Burić",
+   "Vicki Berlin",
+   "Henrik Dorsin",
+   "Iris Berben"
+  ],
+  "original_language": "en",
+  "countries": [
+   "DK",
+   "FR",
+   "DE",
+   "GR",
+   "MX",
+   "SE",
+   "CH",
+   "TR",
+   "GB",
+   "US"
+  ],
+  "overview": "A celebrity model couple are invited on a luxury cruise for the uber-rich, helmed by an unhinged, alcoholic captain. What first appears Instagrammable ends catastrophically, leaving the survivors stranded on a desert island in a struggle of hierarchy.",
+  "poster": "https://image.tmdb.org/t/p/w342/k9eLozCgCed5FGTSdHu0bBElAV8.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/vNPY4oCSUp7CxbHkKJNRx1fmCl0.jpg",
+  "trailer": "https://www.youtube.com/watch?v=uYDidXdG1Wc",
+  "certification": {
+   "NL": "16",
+   "IT": "VM14"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/497828-triangle-of-sadness/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Videoland",
+      "logo": "https://image.tmdb.org/t/p/w92/3IdfSLRjSoDoo9lrpvX4oxZmnVi.png"
+     },
+     {
+      "name": "NLZIET",
+      "logo": "https://image.tmdb.org/t/p/w92/jY3kxKfekzgpEDtghtK9elh4G6T.png"
+     },
+     {
+      "name": "CineMember",
+      "logo": "https://image.tmdb.org/t/p/w92/gd0zMEph8WdBDaRd7LTqfCG53vI.png"
+     },
+     {
+      "name": "NPO Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/eIplw9Hv4Q5RyHtofKZwjeRufz6.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "meJane",
+      "logo": "https://image.tmdb.org/t/p/w92/sLa7ctMpAoKdxIS72mHl7xuhONL.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/497828-triangle-of-sadness/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Amazon Prime Video",
+      "logo": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "name": "Amazon Prime Video with Ads",
+      "logo": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "dark comedy",
+   "satire",
+   "survival",
+   "stranded",
+   "cruise ship",
+   "class differences",
+   "model",
+   "gender roles",
+   "questioning",
+   "sinking ship",
+   "food rationing",
+   "power struggle"
+  ],
+  "content": {
+   "sex": 5,
+   "violence": 6,
+   "language": 6,
+   "url": "https://kids-in-mind.com/t/triangle-of-sadness-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "Digger",
+   "Not Okay",
+   "Dinner at Eight",
+   "Kinds of Kindness",
+   "Standing Up, Falling Down",
+   "A King in New York"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.0
+  },
+  "imdb_id": "tt7322224",
+  "wikidata_id": "Q97304180",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/497828",
+   "imdb": "https://www.imdb.com/title/tt7322224/",
+   "letterboxd": "https://letterboxd.com/tmdb/497828/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Triangle_of_Sadness"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DbxXDFuo70X/"
+  ],
+  "query": {
+   "title": "Triangle of Sadness",
+   "year": 2022
+  },
+  "awards": [
+   "European Film Award for Best Actor",
+   "European Film Award for Best Director",
+   "European Film Award for Best Film",
+   "European Film Award for Best Screenwriter",
+   "Guldbagge Award for Best Film",
+   "Meeting Point Europe Award",
+   "Palme d'Or",
+   "Robert Award for Best English Language Film"
+  ],
+  "major_awards": {
+   "Palme d'Or": 1
+  }
+ },
+ {
   "id": "movie-146198",
   "tmdb_id": 146198,
   "type": "movie",
@@ -96125,6 +100693,223 @@
   "query": {
    "title": "Codice 999",
    "year": null
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-7446",
+  "tmdb_id": 7446,
+  "type": "movie",
+  "title": "Tropic Thunder",
+  "original_title": "Tropic Thunder",
+  "year": 2008,
+  "runtime": 107,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Comedy",
+   "War",
+   "Action",
+   "Adventure"
+  ],
+  "directors": [
+   "Ben Stiller"
+  ],
+  "cast": [
+   "Ben Stiller",
+   "Robert Downey Jr.",
+   "Jack Black",
+   "Jay Baruchel",
+   "Brandon T. Jackson",
+   "Brandon Soo Hoo",
+   "Matthew McConaughey",
+   "Tom Cruise"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US",
+   "GB",
+   "DE"
+  ],
+  "overview": "A group of self-absorbed actors set out to make the most expensive war film ever. When budgets skyrocket and schedules fall far behind, the director tries to save the production by leading his cast into the jungles of Southeast Asia, where they inadvertently encounter real danger.",
+  "poster": "https://image.tmdb.org/t/p/w342/zAurB9mNxfYRoVrVjAJJwGV3sPg.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/4pLi4QMm0MZ9TSoF3l8qQmY9HNO.jpg",
+  "trailer": "https://www.youtube.com/watch?v=ASJvlHExnMA",
+  "certification": {
+   "NL": "16",
+   "IT": "T"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/7446-tropic-thunder/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "Disney Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
+     {
+      "name": "Ziggo TV",
+      "logo": "https://image.tmdb.org/t/p/w92/96DBWDlJw9X0EnP22cOahM8Fdpn.png"
+     },
+     {
+      "name": "SkyShowtime",
+      "logo": "https://image.tmdb.org/t/p/w92/ube1pVpP3FklRkeyQjlDkkC3tL2.png"
+     },
+     {
+      "name": "Sky Showtime Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/mMqTPUzGxa6vyi36qcwDH6LKslT.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/7446-tropic-thunder/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Disney Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
+     {
+      "name": "Paramount Plus",
+      "logo": "https://image.tmdb.org/t/p/w92/pkx3klJlwW5JdtaulvDx6hDNtch.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Paramount+ Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "JustWatch TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/aaFIYn2NGPCo0rpLiWokbvNqNJd.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "vietnam",
+   "movie business",
+   "satire",
+   "parody",
+   "jungle",
+   "movie star",
+   "southeast asia",
+   "land mine",
+   "shackles",
+   "taunting",
+   "duringcreditsstinger",
+   "blackface"
+  ],
+  "content": {
+   "sex": 5,
+   "violence": 7,
+   "language": 10,
+   "url": "https://kids-in-mind.com/t/tropicthunder.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
+  },
+  "similar": [
+   "Die Hart",
+   "Afterburn",
+   "Missing in Action",
+   "Black Dynamite",
+   "Sherlock Jr.",
+   "I'm Gonna Git You Sucka"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.7
+  },
+  "imdb_id": "tt0942385",
+  "wikidata_id": "Q380981",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/7446",
+   "imdb": "https://www.imdb.com/title/tt0942385/",
+   "letterboxd": "https://letterboxd.com/tmdb/7446/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tropic_Thunder"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgvVaczTy-C/"
+  ],
+  "query": {
+   "title": "Tropic Thunder",
+   "year": 2008
   },
   "awards": [],
   "major_awards": {}
@@ -96500,6 +101285,193 @@
    "European Film Award for Best Actress",
    "Lumière Award for Best French-Language Film"
   ],
+  "major_awards": {}
+ },
+ {
+  "id": "movie-2642",
+  "tmdb_id": 2642,
+  "type": "movie",
+  "title": "Two Weeks Notice",
+  "original_title": "Two Weeks Notice",
+  "year": 2002,
+  "runtime": 101,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "directors": [
+   "Marc Lawrence"
+  ],
+  "cast": [
+   "Sandra Bullock",
+   "Hugh Grant",
+   "Dana Ivey",
+   "Robert Klein",
+   "Alicia Witt",
+   "Heather Burns",
+   "David Haig",
+   "Dorian Missick"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Dedicated environmental lawyer Lucy Kelson goes to work for billionaire George Wade as part of a deal to preserve a community center. Indecisive and weak-willed George grows dependent on Lucy's guidance on everything from legal matters to clothing. Exasperated, Lucy gives notice and picks Harvard graduate June Carter as her replacement. As Lucy's time at the firm nears an end, she grows jealous of June and has second thoughts about leaving George.",
+  "poster": "https://image.tmdb.org/t/p/w342/r18hSGAcxWiUysbX6nFShIZyjjP.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/owRq5hVmyLv8pNx3Kn1dmE6AQOm.jpg",
+  "trailer": "https://www.youtube.com/watch?v=_guQ-_EFmHU",
+  "certification": {
+   "NL": null,
+   "IT": "T"
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/2642-two-weeks-notice/watch?locale=NL",
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/2642-two-weeks-notice/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "Netflix",
+      "logo": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Timvision",
+      "logo": "https://image.tmdb.org/t/p/w92/iGb7XGcCiCZyBgBqIdSEBiOxNc4.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "new york city",
+   "deal",
+   "sarcasm",
+   "protest",
+   "romcom",
+   "lawyer",
+   "billionaire",
+   "employer employee relationship",
+   "pro bono",
+   "aftercreditsstinger",
+   "environmental law",
+   "legal aid"
+  ],
+  "content": {
+   "sex": 3,
+   "violence": 1,
+   "language": 3,
+   "url": "https://kids-in-mind.com/t/twoweeksnotice.htm",
+   "source": "kim",
+   "sex_flag": false,
+   "violence_flag": false
+  },
+  "similar": [
+   "Set It Up",
+   "Pretty Woman",
+   "She's Funny That Way",
+   "The Distinguished Gentleman",
+   "The Other End of the Line",
+   "Seems Like Old Times"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 6.4
+  },
+  "imdb_id": "tt0313737",
+  "wikidata_id": "Q719823",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/2642",
+   "imdb": "https://www.imdb.com/title/tt0313737/",
+   "letterboxd": "https://letterboxd.com/tmdb/2642/",
+   "wikipedia": "https://en.wikipedia.org/wiki/Two_Weeks_Notice"
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgxeE7-zksE/"
+  ],
+  "query": {
+   "title": "Two Weeks Notice",
+   "year": 2002
+  },
+  "awards": [],
   "major_awards": {}
  },
  {
@@ -97650,6 +102622,7 @@
   },
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DfKiXnthzkl/",
    "https://www.instagram.com/reel/DgGMGaAyXp8/",
    "https://www.instagram.com/reel/DfNDbG6Tk5i/"
   ],
@@ -99464,6 +104437,178 @@
   "major_awards": {}
  },
  {
+  "id": "movie-639",
+  "tmdb_id": 639,
+  "type": "movie",
+  "title": "When Harry Met Sally...",
+  "original_title": "When Harry Met Sally...",
+  "year": 1989,
+  "runtime": 96,
+  "seasons": null,
+  "episodes": null,
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "directors": [
+   "Rob Reiner"
+  ],
+  "cast": [
+   "Billy Crystal",
+   "Meg Ryan",
+   "Carrie Fisher",
+   "Bruno Kirby",
+   "Steven Ford",
+   "Lisa Jane Persky",
+   "Michelle Nicastro",
+   "Gretchen Palmer"
+  ],
+  "original_language": "en",
+  "countries": [
+   "US"
+  ],
+  "overview": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
+  "poster": "https://image.tmdb.org/t/p/w342/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
+  "trailer": "https://www.youtube.com/watch?v=Lv8W7PPpkdo",
+  "certification": {
+   "NL": "AL",
+   "IT": null
+  },
+  "providers": {
+   "NL": {
+    "link": "https://www.themoviedb.org/movie/639-when-harry-met-sally/watch?locale=NL",
+    "flatrate": [
+     {
+      "name": "MGM Plus Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Pathé Thuis",
+      "logo": "https://image.tmdb.org/t/p/w92/oB7QrPnusUtIpKr8k0YQ12INLeP.png"
+     },
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     }
+    ]
+   },
+   "IT": {
+    "link": "https://www.themoviedb.org/movie/639-when-harry-met-sally/watch?locale=IT",
+    "flatrate": [
+     {
+      "name": "MGM Plus Amazon Channel",
+      "logo": "https://image.tmdb.org/t/p/w92/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
+     }
+    ],
+    "rent": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ],
+    "buy": [
+     {
+      "name": "Apple TV Store",
+      "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+     },
+     {
+      "name": "Rakuten TV",
+      "logo": "https://image.tmdb.org/t/p/w92/872dfVu1biZISJ8rO143CZZutPR.png"
+     },
+     {
+      "name": "Amazon Video",
+      "logo": "https://image.tmdb.org/t/p/w92/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+     },
+     {
+      "name": "CHILI",
+      "logo": "https://image.tmdb.org/t/p/w92/xfDy4aGaOqbUqKPVQobjoJ9ZsSs.png"
+     }
+    ]
+   }
+  },
+  "keywords": [
+   "new year's eve",
+   "new york city",
+   "friendship",
+   "diner",
+   "holidays",
+   "lighthearted",
+   "in love with best friend",
+   "reminiscent",
+   "male female friendship",
+   "cliché"
+  ],
+  "content": {
+   "sex_flag": false,
+   "violence_flag": false,
+   "source": "tmdb"
+  },
+  "similar": [
+   "200 Cigarettes",
+   "Something Borrowed",
+   "The Apartment",
+   "Love, Rosie",
+   "Book Club",
+   "New York, I Love You"
+  ],
+  "collection": null,
+  "ratings": {
+   "tmdb": 7.4
+  },
+  "imdb_id": "tt0098635",
+  "wikidata_id": "Q471169",
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/639",
+   "imdb": "https://www.imdb.com/title/tt0098635/",
+   "letterboxd": "https://letterboxd.com/tmdb/639/",
+   "wikipedia": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally..."
+  },
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
+  "query": {
+   "title": "When Harry Met Sally...",
+   "year": 1989
+  },
+  "awards": [],
+  "major_awards": {}
+ },
+ {
   "id": "movie-244786",
   "tmdb_id": 244786,
   "type": "movie",
@@ -99725,6 +104870,7 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/Df5BG19khwm/",
+   "https://www.instagram.com/reel/DgDbYUYOZwV/",
    "https://www.instagram.com/reel/DfsHkTiBD9e/",
    "https://www.instagram.com/p/DeuHb1vgkbX/"
   ],

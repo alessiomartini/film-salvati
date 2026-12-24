@@ -111,6 +111,15 @@
   ]
  },
  {
+  "title": "A Girl Walks Home Alone at Night",
+  "year": 2014,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ]
+ },
+ {
   "title": "A Guide to Recognizing Your Saints",
   "year": 2006,
   "type": "movie",
@@ -181,6 +190,15 @@
    "https://www.instagram.com/reel/DcmAq3HyVov/",
    "https://www.instagram.com/reel/DbL4Dc_IW7d/",
    "https://www.instagram.com/reel/DMvD-8YS6rv/"
+  ]
+ },
+ {
+  "title": "Ambiguous",
+  "year": 2003,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
   ]
  },
  {
@@ -387,7 +405,8 @@
   "type": "movie",
   "status": "to watch",
   "instagram": [
-   "https://www.instagram.com/reel/Dc5dpodCFW4/"
+   "https://www.instagram.com/reel/Dc5dpodCFW4/",
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
   ]
  },
  {
@@ -509,12 +528,20 @@
  },
  {
   "title": "Blindspotting",
-  "year": 2018,
-  "type": "movie",
-  "check": true,
+  "year": 2021,
+  "type": "tv",
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/Dexhc3IPT1V/"
+  ]
+ },
+ {
+  "title": "Blue Is the Warmest Color",
+  "year": 2013,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
   ]
  },
  {
@@ -600,6 +627,15 @@
   ]
  },
  {
+  "title": "Caligula",
+  "year": 1979,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ]
+ },
+ {
   "title": "Captain America: Civil War",
   "year": 2016,
   "type": "movie",
@@ -649,6 +685,15 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DZmyZwqNoM4/"
+  ]
+ },
+ {
+  "title": "Casual",
+  "year": 2015,
+  "type": "tv",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DceI2ZHBcPW/"
   ]
  },
  {
@@ -773,6 +818,24 @@
   ]
  },
  {
+  "title": "Crash",
+  "year": 1996,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
+  ]
+ },
+ {
+  "title": "Crazy, Stupid, Love.",
+  "year": 2011,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgkMrr7hpzG/"
+  ]
+ },
+ {
   "title": "Dallas Buyers Club",
   "year": 2013,
   "type": "movie",
@@ -815,6 +878,7 @@
   "type": "movie",
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/",
    "https://www.instagram.com/reel/DdjnM2zOT1H/"
   ],
   "letterboxd": "https://boxd.it/2aSg"
@@ -1075,17 +1139,8 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DfDY7tnJugF/",
+   "https://www.instagram.com/reel/DdAG4uASdUV/",
    "https://www.instagram.com/p/DX6aMstjCW5/"
-  ]
- },
- {
-  "title": "F1",
-  "year": 2025,
-  "type": "movie",
-  "check": true,
-  "status": "to watch",
-  "instagram": [
-   "https://www.instagram.com/reel/Dg20I2QShho/"
   ]
  },
  {
@@ -1094,6 +1149,15 @@
   "type": "movie",
   "status": "maybe watched",
   "instagram": []
+ },
+ {
+  "title": "Fantastic Mr. Fox",
+  "year": 2009,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ]
  },
  {
   "title": "Fat Man and Little Boy",
@@ -1300,6 +1364,7 @@
   "instagram": [
    "https://www.instagram.com/reel/DdS-LI1jhFe/",
    "https://www.instagram.com/reel/DdWxjWuCE0i/",
+   "https://www.instagram.com/reel/DerwiFTCTXE/",
    "https://www.instagram.com/reel/Dc4jDrSEjfA/",
    "https://www.instagram.com/reel/Dd_gYARAjcR/"
   ],
@@ -1371,7 +1436,6 @@
   "title": "Harry Potter and the Goblet of Fire",
   "year": 2005,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/p/DgMyddXtvNy/"
@@ -1395,10 +1459,12 @@
   "title": "Harry Potter and the Philosopher's Stone",
   "year": 2001,
   "type": "movie",
-  "letterboxd": "https://boxd.it/29QS",
   "status": "watched",
-  "liked": true,
-  "instagram": []
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ],
+  "letterboxd": "https://boxd.it/29QS",
+  "liked": true
  },
  {
   "title": "Her",
@@ -1485,6 +1551,15 @@
   "instagram": []
  },
  {
+  "title": "House of Gucci",
+  "year": 2021,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DfiLg-JCbfv/"
+  ]
+ },
+ {
   "title": "How the Grinch Stole Christmas",
   "year": 2000,
   "type": "movie",
@@ -1567,7 +1642,6 @@
   "title": "Ice Age",
   "year": 2002,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DeELXBiNSHZ/"
@@ -1611,6 +1685,15 @@
   ]
  },
  {
+  "title": "Immoral Tales",
+  "year": 1973,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ]
+ },
+ {
   "title": "Imperium",
   "year": 2016,
   "type": "movie",
@@ -1625,6 +1708,15 @@
   "type": "movie",
   "status": "maybe watched",
   "instagram": []
+ },
+ {
+  "title": "In the Realm of the Senses",
+  "year": 1976,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ]
  },
  {
   "title": "Inception",
@@ -1787,6 +1879,15 @@
   "instagram": []
  },
  {
+  "title": "Kama Sutra: A Tale of Love",
+  "year": 1996,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ]
+ },
+ {
   "title": "Kiki's Delivery Service",
   "year": 1989,
   "type": "movie",
@@ -1881,6 +1982,15 @@
   ]
  },
  {
+  "title": "La Femme publique",
+  "year": 1984,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ]
+ },
+ {
   "title": "La La Land",
   "year": 2016,
   "type": "movie",
@@ -1947,6 +2057,15 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DeHGO9aNUsr/"
+  ]
+ },
+ {
+  "title": "La proprietà non è più un furto",
+  "year": 1973,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DfDEZsqx5FN/"
   ]
  },
  {
@@ -2026,6 +2145,15 @@
   ]
  },
  {
+  "title": "Legends of the Fall",
+  "year": 1994,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ]
+ },
+ {
   "title": "Lenny",
   "year": 1974,
   "type": "movie",
@@ -2083,6 +2211,16 @@
   "type": "movie",
   "status": "maybe watched",
   "instagram": []
+ },
+ {
+  "title": "Love",
+  "year": 2015,
+  "type": "movie",
+  "tmdb_id": 292431,
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ]
  },
  {
   "title": "Love & Other Drugs",
@@ -2184,6 +2322,7 @@
   "type": "movie",
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/Dd9MVwuDIe7/",
    "https://www.instagram.com/reel/DdwHBEFy3tU/"
   ]
  },
@@ -2362,6 +2501,15 @@
   ]
  },
  {
+  "title": "My Dinner with Andre",
+  "year": 1981,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdgdcD0owdt/"
+  ]
+ },
+ {
   "title": "My Generation",
   "year": 2017,
   "type": "movie",
@@ -2386,13 +2534,14 @@
   "year": 2014,
   "type": "movie",
   "status": "maybe watched",
-  "instagram": []
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ]
  },
  {
   "title": "No Country for Old Men",
   "year": 2007,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DgnqlECMzql/"
@@ -2444,6 +2593,25 @@
   "instagram": [
    "https://www.instagram.com/reel/DffHA72TVRA/",
    "https://www.instagram.com/reel/DWToLh2j42f/"
+  ]
+ },
+ {
+  "title": "Nymphomaniac: Vol. I",
+  "year": 2013,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ]
+ },
+ {
+  "title": "Obsession",
+  "year": 2026,
+  "type": "movie",
+  "tmdb_id": 1339713,
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
   ]
  },
  {
@@ -2536,6 +2704,8 @@
   "type": "tv",
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/Dg5xhjwkfaR/",
+   "https://www.instagram.com/reel/Dg4kD7axmk3/",
    "https://www.instagram.com/reel/DaIvlRqB2th/",
    "https://www.instagram.com/reel/DWA0pqXDCkH/"
   ]
@@ -2630,6 +2800,15 @@
   "instagram": []
  },
  {
+  "title": "Portrait of a Lady on Fire",
+  "year": 2019,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ]
+ },
+ {
   "title": "Pretty Woman",
   "year": 1990,
   "type": "movie",
@@ -2670,12 +2849,22 @@
   ]
  },
  {
+  "title": "Primetime",
+  "year": 2026,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DewlkVIKnOV/"
+  ]
+ },
+ {
   "title": "Prisoners",
   "year": 2013,
   "type": "movie",
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DdQH_zhjXuq/",
+   "https://www.instagram.com/reel/DerwiFTCTXE/",
    "https://www.instagram.com/reel/DfJklRAjDkA/"
   ]
  },
@@ -2755,6 +2944,15 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/Df0HDYoybWv/"
+  ]
+ },
+ {
+  "title": "Remember the Titans",
+  "year": 2000,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
   ]
  },
  {
@@ -2867,9 +3065,9 @@
   "title": "Rush",
   "year": 2013,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/Dg20I2QShho/",
    "https://www.instagram.com/reel/Dd88r6xNfti/"
   ]
  },
@@ -2880,6 +3078,15 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DWi7v_2E6eG/"
+  ]
+ },
+ {
+  "title": "Sbatti il mostro in prima pagina",
+  "year": 1972,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/De1F9xRounf/"
   ]
  },
  {
@@ -2932,12 +3139,30 @@
   ]
  },
  {
+  "title": "Secretary",
+  "year": 2002,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
+  ]
+ },
+ {
   "title": "Seven Pounds",
   "year": 2008,
   "type": "movie",
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DfLNPgxPDrw/"
+  ]
+ },
+ {
+  "title": "Sex Education",
+  "year": 2019,
+  "type": "tv",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Dg-0a3CSs7C/"
   ]
  },
  {
@@ -2974,6 +3199,15 @@
   "type": "movie",
   "status": "maybe watched",
   "instagram": []
+ },
+ {
+  "title": "Showgirls",
+  "year": 1995,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
+  ]
  },
  {
   "title": "Shrek",
@@ -3016,6 +3250,7 @@
   "type": "movie",
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DeUQpoqj4d4/",
    "https://www.instagram.com/reel/DerqZSSxIqz/",
    "https://www.instagram.com/reel/Db67hZQtKE6/"
   ]
@@ -3092,6 +3327,15 @@
   ]
  },
  {
+  "title": "Spider-Man: Brand New Day",
+  "year": 2026,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DejnANSCJaw/"
+  ]
+ },
+ {
   "title": "Spider-Man: Homecoming",
   "year": 2017,
   "type": "movie",
@@ -3148,12 +3392,22 @@
   ]
  },
  {
+  "title": "Striptease",
+  "year": 1996,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DdAG4uASdUV/"
+  ]
+ },
+ {
   "title": "Stronger",
   "year": 2017,
   "type": "movie",
   "status": "to watch",
   "instagram": [
-   "https://www.instagram.com/reel/DZDHBkiB1Lc/"
+   "https://www.instagram.com/reel/DZDHBkiB1Lc/",
+   "https://www.instagram.com/reel/DSKjhOujhC3/"
   ]
  },
  {
@@ -3506,6 +3760,16 @@
   ]
  },
  {
+  "title": "The Experiment",
+  "year": 2026,
+  "type": "tv",
+  "tmdb_id": 339786,
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgAV5E-NEzE/"
+  ]
+ },
+ {
   "title": "The Fantastic 4: First Steps",
   "year": 2025,
   "type": "movie",
@@ -3610,6 +3874,15 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DZZZuE0otRw/"
+  ]
+ },
+ {
+  "title": "The Good Daughter",
+  "year": 2026,
+  "type": "tv",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Dg9o7jFROFs/"
   ]
  },
  {
@@ -3792,6 +4065,7 @@
   "type": "movie",
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DdXAVymhE6L/",
    "https://www.instagram.com/reel/DffS9eMIRfH/",
    "https://www.instagram.com/reel/DfiQTehMIl_/"
   ]
@@ -3883,7 +4157,6 @@
   "title": "The Lord of the Rings: The Fellowship of the Ring",
   "year": 2001,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DduKb5nMDZI/"
@@ -3969,6 +4242,15 @@
   "type": "movie",
   "status": "maybe watched",
   "instagram": []
+ },
+ {
+  "title": "The Outlaws",
+  "year": 2021,
+  "type": "tv",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Dee3_lYMfkI/"
+  ]
  },
  {
   "title": "The Outsider",
@@ -4228,6 +4510,15 @@
   ]
  },
  {
+  "title": "The Wrecking Crew",
+  "year": 2026,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/Db0MJPqE4Z2/"
+  ]
+ },
+ {
   "title": "The Young Pope",
   "year": 2016,
   "type": "tv",
@@ -4287,6 +4578,15 @@
   "instagram": []
  },
  {
+  "title": "Titane",
+  "year": 2021,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DeFC0SeO5BW/"
+  ]
+ },
+ {
   "title": "Toast",
   "year": 2010,
   "type": "movie",
@@ -4302,6 +4602,16 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DaqXE6SiRx9/"
+  ]
+ },
+ {
+  "title": "Tokyo Decadence",
+  "year": 1992,
+  "type": "movie",
+  "tmdb_id": 15802,
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/p/DcOWiHeCLsP/"
   ]
  },
  {
@@ -4365,6 +4675,24 @@
   "instagram": []
  },
  {
+  "title": "Triangle of Sadness",
+  "year": 2022,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DbxXDFuo70X/"
+  ]
+ },
+ {
+  "title": "Tropic Thunder",
+  "year": 2008,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgvVaczTy-C/"
+  ]
+ },
+ {
   "title": "Tu ridi",
   "year": 1998,
   "type": "movie",
@@ -4390,6 +4718,15 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DeUF9eTsUEa/"
+  ]
+ },
+ {
+  "title": "Two Weeks Notice",
+  "year": 2002,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DgxeE7-zksE/"
   ]
  },
  {
@@ -4456,6 +4793,7 @@
   "type": "movie",
   "status": "to watch",
   "instagram": [
+   "https://www.instagram.com/reel/DfKiXnthzkl/",
    "https://www.instagram.com/reel/DgGMGaAyXp8/",
    "https://www.instagram.com/reel/DfNDbG6Tk5i/"
   ]
@@ -4538,6 +4876,15 @@
   ]
  },
  {
+  "title": "When Harry Met Sally...",
+  "year": 1989,
+  "type": "movie",
+  "status": "to watch",
+  "instagram": [
+   "https://www.instagram.com/reel/DerwiFTCTXE/"
+  ]
+ },
+ {
   "title": "Whiplash",
   "year": 2014,
   "type": "movie",
@@ -4554,6 +4901,7 @@
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/Df5BG19khwm/",
+   "https://www.instagram.com/reel/DgDbYUYOZwV/",
    "https://www.instagram.com/reel/DfsHkTiBD9e/",
    "https://www.instagram.com/p/DeuHb1vgkbX/"
   ]

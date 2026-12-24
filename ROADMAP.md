@@ -23,7 +23,8 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [x] Sito: griglia, filtri, scheda per titolo, Feedback
 - [x] Chiave TMDB in `.env` e primo `enrich.py` (copertine, trama, cast, trailer, streaming NL/IT)
 - [ ] Alessio corregge gli stati "maybe watched" (le liste Keep sono un misto di visti e da vedere)
-- [ ] Alessio controlla i titoli dubbi (badge "?") e i 29 post non riconosciuti (`"?"` in `data/matches.json`)
+- [x] Post senza titolo nella caption: riconosciuti da commenti e fotogrammi (28 su 29; l'ultimo non è più su Instagram)
+- [ ] Alessio controlla i titoli dubbi rimasti (badge "?")
 
 ## Arricchimento completo
 - [ ] OMDb: voti IMDb, Rotten Tomatoes, Metacritic
@@ -115,6 +116,7 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
+- 2026-12-24: 28 dei 29 post senza titolo riconosciuti da commenti e fotogrammi del video; corretti Blindspotting (è la serie) e F1 (era Rush); 672 titoli.
 - 2026-12-24: su telefono i menu dei filtri stanno dietro il pulsante "Filters", che mostra quanti sono attivi; widget note 2.1: sulla pagina resta solo il pulsante Feedback, i link al sito personale stanno nel pannello
 - 2026-12-23: nuovo export Instagram: 329 post nuovi letti, circa 200 titoli in più; un post tolto dai salvati non toglie più il titolo; aggiunti a mano From Mao to Mozart e, dalla watchlist di Google, Tin Star e Treasure Island with Bear Grylls.
 - 2026-12-23: aggiunta di titoli dal sito, riservata a chi ha il token (GitHub rifiuta le scritture degli altri).
