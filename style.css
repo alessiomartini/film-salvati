@@ -38,6 +38,7 @@ a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   padding: 6px 8px; min-width: 0;
 }
 .filters input[type="search"] { flex: 1 1 220px; }
+.more { display: none; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; }
 .statuses { display: flex; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); min-width: 0; }
 .statuses label { display: flex; align-items: center; gap: 4px; padding: 6px 8px; font-size: 14px; cursor: pointer; white-space: nowrap; }
 .statuses input { margin: 0; accent-color: var(--accent); }
@@ -52,7 +53,10 @@ a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .status-row button { font-size: 10px; padding: 3px 0; }
   .top { flex-wrap: wrap; }
   .filters { position: static; }
+  .more { display: block; }
+  .filters input[type="search"] { flex-basis: 150px; }
   .filters select { flex: 1 1 45%; }
+  .filters:not(.open) select { display: none; }
   .statuses { flex: 1 1 100%; justify-content: space-between; }
 }
 .card { display: block; align-self: start; width: 100%; min-width: 0; cursor: pointer; background: none; border: 0; padding: 0; text-align: left; color: inherit; font: inherit; }

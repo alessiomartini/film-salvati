@@ -374,6 +374,13 @@ grid.addEventListener('click', (e) => {
 sheet.addEventListener('close', () => { if (location.hash) history.pushState('', '', location.pathname + location.search); });
 sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
 form.addEventListener('input', render);
+// Telefono: i menu stanno dietro "Filters"; il numero dice quanti non sono al valore iniziale.
+function moreLabel() {
+  const n = [...form.querySelectorAll('select')].filter((s) => s.selectedIndex > 0).length;
+  $('#more').textContent = n ? `Filters (${n})` : 'Filters';
+}
+form.addEventListener('input', moreLabel);
+$('#more').addEventListener('click', () => $('#more').setAttribute('aria-expanded', form.classList.toggle('open')));
 form.elements.country.addEventListener('change', () => {
   const sel = form.elements.service;
   sel.length = 1;
