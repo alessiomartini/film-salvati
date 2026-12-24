@@ -23,7 +23,7 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [x] Sito: griglia, filtri, scheda per titolo, Feedback
 - [x] Chiave TMDB in `.env` e primo `enrich.py` (copertine, trama, cast, trailer, streaming NL/IT)
 - [ ] Alessio corregge gli stati "maybe watched" (le liste Keep sono un misto di visti e da vedere)
-- [ ] Alessio controlla i titoli dubbi (badge "?") e i 6 post non riconosciuti
+- [ ] Alessio controlla i titoli dubbi (badge "?") e i 29 post non riconosciuti (`"?"` in `data/matches.json`)
 
 ## Arricchimento completo
 - [ ] OMDb: voti IMDb, Rotten Tomatoes, Metacritic
@@ -34,7 +34,7 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 
 ## Import personali
 - [x] Google Keep: liste "Films" (2014-2017 + "Films Online 1" + 4 recensioni), stato "maybe watched"
-- [ ] Watchlist di Google (Google Play Movies & TV, nel Takeout del 2026-10-18)
+- [x] Watchlist di Google (3 titoli, da Google Play Movies & TV, nel Takeout del 2026-12-22)
 - [x] Letterboxd (Settings → Data → Export): visti, voti, watchlist, like
 - [ ] IMDb (voti e watchlist, Export CSV)
 - [ ] Netflix (netflix.com/viewingactivity → scarica tutto; episodi raggruppati in serie)
@@ -110,8 +110,12 @@ BAFTA, César, David di Donatello, Emmy.
 Repo reso pubblico il 2026-11-01 (con l'account free GitHub Pages richiede un repo pubblico).
 Pages servito direttamente dal branch main, senza workflow: non c'è build.
 
+Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo mettere `null` in
+`data/matches.json`. I post privati che non sono film vanno in `IG_SKIP` (`.env`), non in `matches.json`.
+
 ## Log
 
+- 2026-12-23: nuovo export Instagram: 329 post nuovi letti, circa 200 titoli in più; un post tolto dai salvati non toglie più il titolo; aggiunti a mano From Mao to Mozart e, dalla watchlist di Google, Tin Star e Treasure Island with Bear Grylls.
 - 2026-12-23: aggiunta di titoli dal sito, riservata a chi ha il token (GitHub rifiuta le scritture degli altri).
 - 2026-12-22: note dal sito: aggiunti Sliding Doors (da vedere), Inside Out 2 e Roofman (visti). Filtro di stato a tre caselle combinabili, tema chiaro/scuro con pulsante. `import_sources.py` legge gli export nelle nuove sottocartelle di Dati-personali; tolta la mail dallo User-Agent di `enrich.py`.
 - 2026-11-14: note dal sito portate nel ROADMAP

@@ -3,5 +3,8 @@
  {"title": "Perfect Days", "year": 2023, "type": "movie", "status": "to watch"},
  {"title": "Sliding Doors", "year": 1998, "type": "movie", "status": "to watch"},
  {"title": "Inside Out 2", "year": 2024, "type": "movie", "status": "watched"},
- {"title": "Roofman", "year": 2025, "type": "movie", "status": "watched"}
+ {"title": "Roofman", "year": 2025, "type": "movie", "status": "watched"},
+ {"title": "From Mao to Mozart: Isaac Stern in China", "year": 1980, "type": "movie", "status": "to watch"},
+ {"title": "Tin Star", "year": 2017, "type": "tv", "status": "to watch"},
+ {"title": "Treasure Island with Bear Grylls", "year": 2019, "type": "tv", "status": "to watch"}
 ]
