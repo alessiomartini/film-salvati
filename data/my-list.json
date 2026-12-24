@@ -582,7 +582,6 @@
   "title": "Bridge of Spies",
   "year": 2015,
   "type": "movie",
-  "check": true,
   "status": "maybe watched",
   "instagram": [
    "https://www.instagram.com/reel/DgNvZE_O-z4/"
@@ -2077,9 +2076,8 @@
  },
  {
   "title": "Ladies First",
-  "year": null,
+  "year": 2026,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DY3EBhKRs6B/"
@@ -2128,7 +2126,6 @@
   "title": "Le vie del Signore sono finite",
   "year": 1987,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DerzFsRh1aa/"
@@ -2627,7 +2624,6 @@
   "title": "Off Campus",
   "year": 2026,
   "type": "tv",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/Dbdm8nRyVv4/"
@@ -3661,7 +3657,6 @@
   "title": "The Dark Knight",
   "year": 2008,
   "type": "movie",
-  "check": true,
   "status": "watched",
   "instagram": [
    "https://www.instagram.com/reel/DgBB4jDBixZ/",
@@ -4230,7 +4225,6 @@
   "title": "The Normal Heart",
   "year": 2014,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DVjfXtIDFp6/"
@@ -4355,9 +4349,9 @@
  },
  {
   "title": "The Secret Path",
-  "year": 2016,
+  "year": 1999,
   "type": "movie",
-  "check": true,
+  "tmdb_id": 50804,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DZC_L1HKOoU/"
@@ -4479,7 +4473,6 @@
   "title": "The Wizard of Lies",
   "year": 2017,
   "type": "movie",
-  "check": true,
   "status": "to watch",
   "instagram": [
    "https://www.instagram.com/reel/DcjNdVjtpTj/",

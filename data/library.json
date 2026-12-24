@@ -12043,7 +12043,6 @@
    "title": "Bridge of Spies",
    "year": 2015
   },
-  "check": true,
   "awards": [
    "Academy Award for Best Supporting Actor",
    "National Board of Review: Top Ten Films"
@@ -44257,9 +44256,8 @@
   ],
   "query": {
    "title": "Ladies First",
-   "year": null
+   "year": 2026
   },
-  "check": true,
   "awards": [],
   "major_awards": {}
  },
@@ -56733,7 +56731,6 @@
    "title": "Off Campus",
    "year": 2026
   },
-  "check": true,
   "awards": [],
   "major_awards": {}
  },
@@ -78658,7 +78655,6 @@
   },
   "my_rating": 5.0,
   "liked": true,
-  "check": true,
   "awards": [
    "Academy Award for Best Sound Editing",
    "Academy Award for Best Supporting Actor",
@@ -91030,7 +91026,6 @@
    "title": "The Normal Heart",
    "year": 2014
   },
-  "check": true,
   "awards": [
    "Critics' Choice Television Award for Best Movie/Miniseries",
    "Producers Guild Stanley Kramer Award"
@@ -93215,33 +93210,40 @@
   "major_awards": {}
  },
  {
-  "id": "movie-422530",
-  "tmdb_id": 422530,
+  "id": "movie-50804",
+  "tmdb_id": 50804,
   "type": "movie",
   "title": "The Secret Path",
   "original_title": "The Secret Path",
-  "year": 2016,
-  "runtime": 60,
+  "year": 1999,
+  "runtime": 98,
   "seasons": null,
   "episodes": null,
   "genres": [
-   "Music",
-   "Animation",
-   "Drama"
+   "Drama",
+   "TV Movie"
   ],
   "directors": [
-   "Justin Stephenson",
-   "Gord Downie"
+   "Bruce Pittman"
   ],
-  "cast": [],
+  "cast": [
+   "Della Reese",
+   "Ossie Davis",
+   "Crystal Bernard",
+   "Madeline Zima",
+   "Yvonne Zima",
+   "Ron White",
+   "Yolanda King",
+   "Brenda Bazinet"
+  ],
   "original_language": "en",
   "countries": [
-   "CA"
+   "US"
   ],
-  "overview": "The Secret Path is an animated film adaptation of Gord Downie's album and Jeff Lemire's graphic novel. Working with Downie's poetry and music, Lemire has created a powerful visual representation of the life of Chanie Wenjack.",
-  "poster": "https://image.tmdb.org/t/p/w342/4Tunxm0ZsjHRBnKfYCD7eAqj2BD.jpg",
-  "backdrop": "https://image.tmdb.org/t/p/w780/AeSwdiOYVTwllTNWYM3vFhHkcaC.jpg",
-  "trailer": "https://www.youtube.com/watch?v=ZGYnQx2R4nE",
+  "overview": "14-year-old Jo Ann Foley lives in squalor in a rural Southern community during World War II. Abused by her bootlegging grandfather Hank, Jo Ann has, like her mother Marie, been forced into a life of prostitution. Periodically escaping her miserable existence, Jo Ann finds comfort, security, and genuine love with a poor but proud African American couple: Honey and Too Tall.",
+  "poster": "https://image.tmdb.org/t/p/w342/syrovXmCyrxSgzDgAVqZa4eac4V.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/w780/5ShzEv7Q7lq2Z1x60NUw86TICXV.jpg",
+  "trailer": "https://www.youtube.com/watch?v=u2FT8MnjbHE",
   "certification": {
    "NL": null,
    "IT": null
@@ -93254,23 +93256,24 @@
    "source": "tmdb"
   },
   "similar": [
-   "Make Mine Music",
-   "Hilda and the Mountain King",
-   "Strings",
-   "Barbie: Princess Adventure",
-   "Barbie in Rock 'N Royals",
-   "Joseph: King of Dreams"
+   "Girl in the Box",
+   "Rebound: The Legend of Earl 'The Goat' Manigault",
+   "The Christmas Shoes",
+   "Cheaters",
+   "Burton and Taylor",
+   "American Son"
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 7.6
   },
-  "imdb_id": "tt6156336",
-  "wikidata_id": null,
+  "imdb_id": "tt0181365",
+  "wikidata_id": "Q130298000",
   "links": {
-   "tmdb": "https://www.themoviedb.org/movie/422530",
-   "imdb": "https://www.imdb.com/title/tt6156336/",
-   "letterboxd": "https://letterboxd.com/tmdb/422530/"
+   "tmdb": "https://www.themoviedb.org/movie/50804",
+   "imdb": "https://www.imdb.com/title/tt0181365/",
+   "letterboxd": "https://letterboxd.com/tmdb/50804/",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Secret_Path"
   },
   "status": "to watch",
   "instagram": [
@@ -93278,9 +93281,8 @@
   ],
   "query": {
    "title": "The Secret Path",
-   "year": 2016
+   "year": 1999
   },
-  "check": true,
   "awards": [],
   "major_awards": {}
  },
@@ -95563,7 +95565,6 @@
    "title": "Le vie del Signore sono finite",
    "year": 1987
   },
-  "check": true,
   "awards": [],
   "major_awards": {}
  },
@@ -95830,7 +95831,6 @@
    "title": "The Wizard of Lies",
    "year": 2017
   },
-  "check": true,
   "awards": [],
   "major_awards": {}
  },
