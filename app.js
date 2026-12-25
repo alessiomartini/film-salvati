@@ -28,6 +28,9 @@ let token = store.get('film-salvati.token');
 let pending = JSON.parse(store.get('film-salvati.pending') || '{}');
 let adding = JSON.parse(store.get('film-salvati.adding') || '[]'); // titoli aggiunti, non ancora salvati
 let saveTimer;
+// Filtro "Tonight": i servizi spuntati restano solo in questo browser, uno elenco per paese.
+let tonight = false;
+const mine = JSON.parse(store.get('film-salvati.services') || '{}');
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const lang = (code) => { try { return LANGS.of(code); } catch { return code; } };
@@ -74,7 +77,8 @@ function services(t, country) {
 
 function filtered() {
   const f = Object.fromEntries(new FormData(form));
-  const statuses = new FormData(form).getAll('status'); // caselle combinabili; nessuna = tutte
+  const statuses = tonight ? ['to watch'] : new FormData(form).getAll('status'); // caselle combinabili; nessuna = tutte
+  const own = tonight && (mine[f.country] || []);
   const q = f.q.trim().toLowerCase();
   const list = all.filter((t) =>
     (!q || [t.title, t.original_title, ...t.cast, ...t.directors].join(' ').toLowerCase().includes(q)) &&
@@ -82,6 +86,7 @@ function filtered() {
     (!f.type || t.type === f.type) &&
     (!f.genre || t.genres.includes(f.genre)) &&
     (!f.service || services(t, f.country).includes(f.service)) &&
+    (!own || services(t, f.country).some((s) => own.includes(s))) &&
     (!f.runtime || (t.runtime && t.runtime <= +f.runtime)) &&
     (!f.decade || (t.year && Math.floor(t.year / 10) * 10 === +f.decade)) &&
     (!f.lang || t.original_language === f.lang) &&
@@ -238,6 +243,20 @@ function render() {
     </button>
     ${token ? statusButtons(t) : ''}
     </div>`).join('');
+  if (tonight && !list.length) {
+    grid.innerHTML = `<p class="empty">${mine[form.elements.country.value]?.length ? 'Nothing matches: try a longer runtime or another service.' : 'Choose your services under “My services”.'}</p>`;
+  }
+}
+
+// Caselle dei servizi del paese scelto; nessuna è preselezionata.
+function serviceList() {
+  const country = form.elements.country.value;
+  const own = mine[country] || [];
+  const names = [...new Set([...all.flatMap((t) => services(t, country)), ...own])].sort((a, b) => a.localeCompare(b));
+  $('#tonight-country').textContent = country === 'NL' ? 'the Netherlands' : 'Italy';
+  $('#service-list').innerHTML = names.map((n) =>
+    `<label><input type="checkbox" value="${esc(n)}" ${own.includes(n) ? 'checked' : ''}>${esc(n)}</label>`).join('');
+  $('#my-services-label').textContent = own.length ? `My services (${own.length})` : 'My services';
 }
 
 function chips(items) {
@@ -374,6 +393,22 @@ grid.addEventListener('click', (e) => {
 sheet.addEventListener('close', () => { if (location.hash) history.pushState('', '', location.pathname + location.search); });
 sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
 form.addEventListener('input', render);
+$('#tonight').addEventListener('click', () => {
+  tonight = !tonight;
+  $('#tonight').setAttribute('aria-pressed', tonight);
+  $('#tonight-panel').hidden = !tonight;
+  $('#statuses').disabled = tonight;
+  form.classList.toggle('is-tonight', tonight);
+  if (tonight) $('#my-services').open = !mine[form.elements.country.value]?.length;
+  render();
+});
+$('#service-list').addEventListener('change', () => {
+  const country = form.elements.country.value;
+  mine[country] = [...document.querySelectorAll('#service-list input:checked')].map((x) => x.value);
+  store.set('film-salvati.services', JSON.stringify(mine));
+  $('#my-services-label').textContent = mine[country].length ? `My services (${mine[country].length})` : 'My services';
+  render();
+});
 // Telefono: i menu stanno dietro "Filters"; il numero dice quanti non sono al valore iniziale.
 function moreLabel() {
   const n = [...form.querySelectorAll('select')].filter((s) => s.selectedIndex > 0).length;
@@ -385,6 +420,8 @@ form.elements.country.addEventListener('change', () => {
   const sel = form.elements.service;
   sel.length = 1;
   fillSelect('service', all.flatMap((t) => services(t, form.elements.country.value)));
+  serviceList();
+  render(); // il render su "input" è partito prima che il menu dei servizi fosse aggiornato
 });
 window.addEventListener('hashchange', route);
 
@@ -394,6 +431,7 @@ load().then((data) => {
   fillSelect('service', all.flatMap((t) => services(t, form.elements.country.value)));
   fillSelect('decade', all.map((t) => t.year && Math.floor(t.year / 10) * 10), (d) => `${d}s`);
   fillSelect('lang', all.map((t) => t.original_language), lang);
+  serviceList();
   editLabel();
   if (Object.keys(pending).length) saveInfo(`${Object.keys(pending).length} unsaved…`);
   render();
