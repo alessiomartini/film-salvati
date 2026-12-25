@@ -13,6 +13,9 @@ const COUNTRY = { NL: 'Netherlands', IT: 'Italy' };
 const name = (t) => t.original_title || t.title || '';
 const english = (t) => (t.original_title && t.title !== t.original_title ? t.title : '');
 let all = [];
+// data/analyses.json, scritto a mano: {id: [{title, source, author, url, kinds}]}. Solo link, nessun testo copiato.
+let analyses = {};
+const ASPECTS = { directing: 'Directing', acting: 'Acting', cinematography: 'Cinematography', content: 'Content' };
 
 // Stato modificabile da Alessio: data/overrides.json ({id: stato}) nel repo, scritto con l'API GitHub
 // e un token fine-grained (solo Contents di questo repo) salvato nel suo browser. Nessun backend:
@@ -43,6 +46,7 @@ async function load() {
       const data = await r.json();
       const ov = await fetch('data/overrides.json', { cache: 'no-cache' }).then((x) => (x.ok ? x.json() : {})).catch(() => ({}));
       Object.assign(ov, pending);
+      analyses = await fetch('data/analyses.json', { cache: 'no-cache' }).then((x) => (x.ok ? x.json() : {})).catch(() => ({}));
       const added = await fetch('data/added.json', { cache: 'no-cache' }).then((x) => (x.ok ? x.json() : [])).catch(() => []);
       const news = mergeAdded(added, adding).filter((t) => !findTitle(data, t));
       return [...data, ...news.map(asAdded)].map((t, i) => {
@@ -276,6 +280,13 @@ function providersHtml(t) {
   return out.join('');
 }
 
+function analysesHtml(t) {
+  const list = analyses[t.id];
+  return list?.length ? `<section><h3>Analyses</h3><ul class="analyses">${list.map((a) => `
+    <li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>
+      <span class="muted">${esc([a.source, a.author].filter(Boolean).join(', '))} · ${esc(a.kinds.map((k) => ASPECTS[k]).join(', '))}</span></li>`).join('')}</ul></section>` : '';
+}
+
 function openSheet(t) {
   const facts = [
     t.year, t.type === 'tv' ? (t.seasons && `${t.seasons} season${t.seasons > 1 ? 's' : ''}`) : hours(t.runtime),
@@ -310,6 +321,7 @@ function openSheet(t) {
     ${awardText(t) || t.awards?.length ? `<section><h3>Awards</h3>
       ${awardText(t) ? `<p>🏆 <strong>${esc(awardText(t))}</strong></p>` : ''}
       ${t.awards?.length ? `<details><summary>All ${t.awards.length} awards (Wikidata)</summary>${chips(t.awards)}</details>` : ''}</section>` : ''}
+    ${analysesHtml(t)}
     ${contentHtml(t) ? `<section><h3>Content</h3>${contentHtml(t)}</section>` : ''}
     ${t.cast.length ? `<section><h3>Cast</h3>${chips(t.cast)}</section>` : ''}
     ${t.tmdb_id ? `<section><h3>Where to watch</h3>${providersHtml(t)}</section>` : ''}

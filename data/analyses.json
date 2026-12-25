@@ -1,0 +1,112 @@
+{
+ "movie-37165": [
+  {
+   "title": "This is Your Life: The Truman Show",
+   "source": "American Cinematographer",
+   "author": "Eric Rudolph",
+   "url": "https://theasc.com/articles/the-truman-show-cinematography",
+   "kinds": [
+    "directing",
+    "cinematography"
+   ]
+  },
+  {
+   "title": "How The Truman Show predicted our digital reality",
+   "source": "ACMI",
+   "author": "Anthony Frajman",
+   "url": "https://www.acmi.net.au/stories-and-ideas/truman-show-25-pt-1-prescient-cautionary-film",
+   "kinds": [
+    "content"
+   ]
+  }
+ ],
+ "movie-550": [
+  {
+   "title": "Fight Club: Anarchy in the U.S.A.",
+   "source": "American Cinematographer",
+   "author": "Christopher Probst",
+   "url": "https://theasc.com/article/flashback-fight-club/",
+   "kinds": [
+    "directing",
+    "cinematography"
+   ]
+  },
+  {
+   "title": "Feminized Men and Inauthentic Women: Fight Club and the Limits of Anti-Consumerist Critique",
+   "source": "Genders",
+   "author": "Sally Robinson",
+   "url": "https://www.colorado.edu/gendersarchive1998-2013/2011/05/01/feminized-men-and-inauthentic-women-fight-club-and-limits-anti-consumerist-critique",
+   "kinds": [
+    "content"
+   ]
+  }
+ ],
+ "movie-680": [
+  {
+   "title": "Beyond The Frame: Pulp Fiction",
+   "source": "American Cinematographer",
+   "author": "David E. Williams",
+   "url": "https://theasc.com/article/beyond-the-frame-pulp-fiction/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "30 years ago, Tarantinoâ€™s Pulp Fiction shook Hollywood and redefined â€˜coolâ€™ cinema",
+   "source": "The Conversation",
+   "author": "Ben McCann",
+   "url": "https://theconversation.com/30-years-ago-tarantinos-pulp-fiction-shook-hollywood-and-redefined-cool-cinema-236877",
+   "kinds": [
+    "directing",
+    "acting",
+    "content"
+   ]
+  }
+ ],
+ "movie-120467": [
+  {
+   "title": "The Grand Budapest Hotel: Wes Anderson takes the 4:3 challenge",
+   "source": "Observations on film art",
+   "author": "David Bordwell",
+   "url": "https://www.davidbordwell.net/blog/2014/03/26/the-grand-budapest-hotel-wes-anderson-takes-the-43-challenge/",
+   "kinds": [
+    "directing",
+    "cinematography"
+   ]
+  },
+  {
+   "title": "The Grand Budapest Hotel (2014)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/the-grand-budapest-hotel/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
+ ],
+ "movie-155": [
+  {
+   "title": "Batman: The Dark Knight / Wally Pfister, ASC",
+   "source": "American Cinematographer",
+   "author": "Wally Pfister with Daryn Okada (podcast)",
+   "url": "https://theasc.com/podcasts/batman-the-dark-knight-wally-pfister-asc",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "The Dark Knight (2008)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/the-dark-knight/",
+   "kinds": [
+    "directing",
+    "acting",
+    "content"
+   ]
+  }
+ ]
+}
