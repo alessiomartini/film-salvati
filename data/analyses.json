@@ -97,12 +97,11 @@
    ]
   },
   {
-   "title": "The Dark Knight (2008)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/the-dark-knight/",
+   "title": "The Dark Knight: Strained Seriousness",
+   "source": "Reverse Shot",
+   "author": "Adam Nayman",
+   "url": "https://reverseshot.org/reviews/entry/55/dark_knight",
    "kinds": [
-    "directing",
     "acting",
     "content"
    ]
@@ -119,14 +118,13 @@
    ]
   },
   {
-   "title": "The Wolf of Wall Street (2013)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/the-wolf-of-wall-street/",
+   "title": "The Wolf of Wall Street: Repulsion",
+   "source": "Reverse Shot",
+   "author": "Jeff Reichert",
+   "url": "https://reverseshot.org/reviews/entry/465/wolf_wall_street",
    "kinds": [
     "directing",
     "acting",
-    "cinematography",
     "content"
    ]
   }
@@ -152,6 +150,15 @@
    "kinds": [
     "content"
    ]
+  },
+  {
+   "title": "Interstellar: inside the black art",
+   "source": "fxguide",
+   "author": "Mike Seymour",
+   "url": "https://www.fxguide.com/fxfeatured/interstellar-inside-the-black-art/",
+   "kinds": [
+    "cinematography"
+   ]
   }
  ],
  "movie-238": [
@@ -165,30 +172,26 @@
    ]
   },
   {
-   "title": "The Godfather (1972)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/definitives/the-godfather/",
+   "title": "The great movie scenes: The Godfather",
+   "source": "The Conversation",
+   "author": "Bruce Isaacs",
+   "url": "https://theconversation.com/the-great-movie-scenes-the-godfather-98173",
    "kinds": [
     "directing",
-    "acting",
-    "cinematography",
+    "editing"
+   ]
+  },
+  {
+   "title": "The Godfather at 50: set among the American Mafia of the 40s, Coppolaâ€™s film is unmistakably a film of the disillusioned 70s",
+   "source": "The Conversation",
+   "author": "Daryl Sparkes",
+   "url": "https://theconversation.com/the-godfather-at-50-set-among-the-american-mafia-of-the-40s-coppolas-film-is-unmistakably-a-film-of-the-disillusioned-70s-178030",
+   "kinds": [
     "content"
    ]
   }
  ],
  "movie-244786": [
-  {
-   "title": "Whiplash (2014)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/whiplash/",
-   "kinds": [
-    "directing",
-    "acting",
-    "content"
-   ]
-  },
   {
    "title": "Two Pro Editors Analyze the Editing in â€˜Whiplashâ€™",
    "source": "No Film School",
@@ -206,23 +209,34 @@
    "kinds": [
     "content"
    ]
+  },
+  {
+   "title": "Whiplash: Crazy Beat",
+   "source": "Reverse Shot",
+   "author": "Farihah Zaman",
+   "url": "https://reverseshot.org/reviews/entry/1876/whiplash",
+   "kinds": [
+    "directing",
+    "acting",
+    "content"
+   ]
   }
  ],
  "movie-475557": [
   {
-   "title": "The Making of Joker with Lawrence Sher, ASC",
-   "source": "American Cinematographer",
-   "author": "Lawrence Sher, interviewed by Jim Hemphill (video)",
-   "url": "https://theasc.com/video/the-making-of-joker-with-cinematographer-lawrence-sher-asc/",
+   "title": "Wild Card",
+   "source": "ICG Magazine",
+   "author": "Kevin Martin",
+   "url": "https://www.icgmagazine.com/web/wild-card/",
    "kinds": [
     "cinematography"
    ]
   },
   {
-   "title": "Joker (2019)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/joker/",
+   "title": "Joker (review in Italian)",
+   "source": "Onda Cinema",
+   "author": "Carlo Cerofolini",
+   "url": "https://ondacinema.it/film/recensione/joker-phillips.html",
    "kinds": [
     "directing",
     "acting",
@@ -242,37 +256,34 @@
    ]
   },
   {
-   "title": "La La Land (2016)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/la-la-land/",
+   "title": "La La Land: Letâ€™s Call the Whole Thing Off",
+   "source": "Reverse Shot",
+   "author": "Nick Pinkerton",
+   "url": "https://reverseshot.org/reviews/entry/2287/la_la_land",
    "kinds": [
     "directing",
-    "acting",
-    "cinematography",
     "content"
    ]
   }
  ],
  "movie-872585": [
   {
-   "title": "Clubhouse Conversations â€” Oppenheimer",
-   "source": "American Cinematographer",
-   "author": "Hoyte van Hoytema, interviewed by Alice Brooks (video)",
-   "url": "https://theasc.com/video/clubhouse-conversations-oppenheimer/",
+   "title": "Cinematographer Hoyte van Hoytema gets up-close & personal using Kodak 65MM large-format film on Christopher Nolan’s “Oppenheimer”",
+   "source": "Kodak",
+   "author": "interview with Hoyte van Hoytema",
+   "url": "https://www.kodak.com/en/motion/blog-post/oppenheimer/",
    "kinds": [
     "cinematography"
    ]
   },
   {
-   "title": "Oppenheimer (2023)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/oppenheimer/",
+   "title": "Oppenheimer",
+   "source": "Reverse Shot",
+   "author": "Michael Koresky",
+   "url": "https://reverseshot.org/reviews/entry/3095/oppenheimer",
    "kinds": [
     "directing",
     "acting",
-    "cinematography",
     "content"
    ]
   }
@@ -288,13 +299,12 @@
    ]
   },
   {
-   "title": "Inception (2010)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/inception/",
+   "title": "Inception (reviews in Italian)",
+   "source": "Gli Spietati",
+   "author": "Gianluca Pelleschi, Luca Pacilio, Attilio Palmieri",
+   "url": "https://spietati.it/inception/",
    "kinds": [
     "directing",
-    "acting",
     "content"
    ]
   }
@@ -330,13 +340,11 @@
    ]
   },
   {
-   "title": "Barbie (2023)",
-   "source": "Deep Focus Review",
-   "author": "Brian Eggert",
-   "url": "https://www.deepfocusreview.com/reviews/barbie/",
+   "title": "In Greta Gerwigâ€™s Barbie Land, the matriarchy can be just as bad as the patriarchy",
+   "source": "The Conversation",
+   "author": "Katie Pickles",
+   "url": "https://theconversation.com/in-greta-gerwigs-barbie-land-the-matriarchy-can-be-just-as-bad-as-the-patriarchy-209317",
    "kinds": [
-    "directing",
-    "acting",
     "content"
    ]
   }
