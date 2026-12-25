@@ -28,6 +28,12 @@ TMDB_KEY=...
 IG_COLLECTIONS=...
 ```
 
+## Analisi
+
+`data/analyses.json`, scritto a mano: `{ "<id del titolo>": [ {title, source, author, url, kinds} ] }`, con
+`kinds` tra `directing`, `acting`, `cinematography`, `editing`, `content`. Solo link aperti davvero,
+nessun testo copiato. La scheda li mostra sotto "Analyses".
+
 ## Anteprima locale
 
 ```bash

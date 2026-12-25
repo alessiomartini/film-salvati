@@ -231,5 +231,119 @@
     "content"
    ]
   }
+ ],
+ "movie-313369": [
+  {
+   "title": "La La Land: City of Stars",
+   "source": "American Cinematographer",
+   "author": "Mark Dillon",
+   "url": "https://theasc.com/article/la-la-land-city-of-stars/",
+   "kinds": [
+    "directing",
+    "cinematography"
+   ]
+  },
+  {
+   "title": "La La Land (2016)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/la-la-land/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
+ ],
+ "movie-872585": [
+  {
+   "title": "Clubhouse Conversations â€” Oppenheimer",
+   "source": "American Cinematographer",
+   "author": "Hoyte van Hoytema, interviewed by Alice Brooks (video)",
+   "url": "https://theasc.com/video/clubhouse-conversations-oppenheimer/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "Oppenheimer (2023)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/oppenheimer/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
+ ],
+ "movie-27205": [
+  {
+   "title": "Dream Thieves: Wally Pfister, ASC and Christopher Nolan on Inception",
+   "source": "American Cinematographer",
+   "author": "David Heuring",
+   "url": "https://theasc.com/article/inception-cinematography-pfister-nolan/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "Inception (2010)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/inception/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
+ ],
+ "movie-640": [
+  {
+   "title": "Karma Chameleon: Catch Me If You Can",
+   "source": "American Cinematographer",
+   "author": "John Pavlus, interview with Janusz KamiÅ„ski",
+   "url": "https://theasc.com/article/catch-me-if-you-can/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "â€˜Catch Me If You Canâ€™: Steven Spielbergâ€™s Underrated Crime Comedy Is a Touching Drama About Identity, (Self-)Deception and Broken Families at Its Core",
+   "source": "Cinephilia & Beyond",
+   "author": "Koraljka Suton",
+   "url": "https://cinephiliabeyond.org/catch-me-if-you-can/",
+   "kinds": [
+    "directing",
+    "content"
+   ]
+  }
+ ],
+ "movie-346698": [
+  {
+   "title": "Clubhouse Conversations â€” Barbie",
+   "source": "American Cinematographer",
+   "author": "Rodrigo Prieto, interviewed by Steven Fierberg (video)",
+   "url": "https://theasc.com/video/clubhouse-conversations-barbie/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "Barbie (2023)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/barbie/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
  ]
 }
