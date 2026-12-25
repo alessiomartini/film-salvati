@@ -15,7 +15,7 @@ const english = (t) => (t.original_title && t.title !== t.original_title ? t.tit
 let all = [];
 // data/analyses.json, scritto a mano: {id: [{title, source, author, url, kinds}]}. Solo link, nessun testo copiato.
 let analyses = {};
-const ASPECTS = { directing: 'Directing', acting: 'Acting', cinematography: 'Cinematography', content: 'Content' };
+const ASPECTS = { directing: 'Directing', acting: 'Acting', cinematography: 'Cinematography', editing: 'Editing', content: 'Content' };
 
 // Stato modificabile da Alessio: data/overrides.json ({id: stato}) nel repo, scritto con l'API GitHub
 // e un token fine-grained (solo Contents di questo repo) salvato nel suo browser. Nessun backend:

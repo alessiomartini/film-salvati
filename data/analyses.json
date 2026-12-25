@@ -108,5 +108,128 @@
     "content"
    ]
   }
+ ],
+ "movie-106646": [
+  {
+   "title": "BOOM AND BUST: The Wolf of Wall Street",
+   "source": "American Cinematographer",
+   "author": "Brian Kronner",
+   "url": "https://theasc.com/article/boom-amp-amp-bust-the-wolf-of-wall-street/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "The Wolf of Wall Street (2013)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/the-wolf-of-wall-street/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
+ ],
+ "movie-157336": [
+  {
+   "title": "Interstellar (2014)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/interstellar/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  },
+  {
+   "title": "On Interstellar and â€˜real physicsâ€™",
+   "source": "The Conversation",
+   "author": "Matthew Bailes",
+   "url": "https://theconversation.com/on-interstellar-and-real-physics-33270",
+   "kinds": [
+    "content"
+   ]
+  }
+ ],
+ "movie-238": [
+  {
+   "title": "On Location with The Godfather: A Discussion with Gordon Willis",
+   "source": "American Cinematographer",
+   "author": "Gregg Steele, interview with Gordon Willis (1971)",
+   "url": "https://theasc.com/article/the-godfather-on-location-gordon-willis-cinematography/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "The Godfather (1972)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/definitives/the-godfather/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
+ ],
+ "movie-244786": [
+  {
+   "title": "Whiplash (2014)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/whiplash/",
+   "kinds": [
+    "directing",
+    "acting",
+    "content"
+   ]
+  },
+  {
+   "title": "Two Pro Editors Analyze the Editing in â€˜Whiplashâ€™",
+   "source": "No Film School",
+   "author": "V RenÃ©e",
+   "url": "https://nofilmschool.com/editors-analyze-editing-whiplash",
+   "kinds": [
+    "editing"
+   ]
+  },
+  {
+   "title": "No pain, no gain? The abuse of power in Whiplash is unacceptable",
+   "source": "The Conversation",
+   "author": "Katrina McFerran",
+   "url": "https://theconversation.com/no-pain-no-gain-the-abuse-of-power-in-whiplash-is-unacceptable-33410",
+   "kinds": [
+    "content"
+   ]
+  }
+ ],
+ "movie-475557": [
+  {
+   "title": "The Making of Joker with Lawrence Sher, ASC",
+   "source": "American Cinematographer",
+   "author": "Lawrence Sher, interviewed by Jim Hemphill (video)",
+   "url": "https://theasc.com/video/the-making-of-joker-with-cinematographer-lawrence-sher-asc/",
+   "kinds": [
+    "cinematography"
+   ]
+  },
+  {
+   "title": "Joker (2019)",
+   "source": "Deep Focus Review",
+   "author": "Brian Eggert",
+   "url": "https://www.deepfocusreview.com/reviews/joker/",
+   "kinds": [
+    "directing",
+    "acting",
+    "cinematography",
+    "content"
+   ]
+  }
  ]
 }
