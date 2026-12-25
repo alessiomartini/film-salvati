@@ -42,6 +42,16 @@ a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .statuses { display: flex; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); min-width: 0; }
 .statuses label { display: flex; align-items: center; gap: 4px; padding: 6px 8px; font-size: 14px; cursor: pointer; white-space: nowrap; }
 .statuses input { margin: 0; accent-color: var(--accent); }
+.statuses:disabled { opacity: 0.45; }
+.more.tonight-btn { display: block; }
+.tonight-btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.tonight { padding: 0 16px 8px; max-width: 1400px; margin: 0 auto; }
+.tonight p { margin: 0 0 6px; color: var(--muted); font-size: 13px; }
+.tonight summary { cursor: pointer; font-weight: 600; }
+#service-list { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 8px 0; font-size: 14px; max-height: 40vh; overflow-y: auto; }
+#service-list label { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+#service-list input { accent-color: var(--accent); }
+.empty { grid-column: 1 / -1; color: var(--muted); }
 
 .grid {
   display: grid; gap: 16px;
@@ -57,6 +67,7 @@ a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .filters input[type="search"] { flex-basis: 150px; }
   .filters select { flex: 1 1 45%; }
   .filters:not(.open) select { display: none; }
+  .filters.is-tonight:not(.open) select[name="runtime"], .filters.is-tonight:not(.open) select[name="country"] { display: block; }
   .statuses { flex: 1 1 100%; justify-content: space-between; }
 }
 .card { display: block; align-self: start; width: 100%; min-width: 0; cursor: pointer; background: none; border: 0; padding: 0; text-align: left; color: inherit; font: inherit; }
@@ -147,4 +158,7 @@ a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .prov img { width: 36px; height: 36px; border-radius: 8px; }
 .prov .kind { color: var(--muted); font-size: 13px; min-width: 90px; }
 .muted { color: var(--muted); }
+.analyses { margin: 4px 0; padding: 0; list-style: none; }
+.analyses li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.analyses .muted { display: block; font-size: 13px; }
 .foot { color: var(--muted); font-size: 12px; padding: 16px 16px 80px; max-width: 1400px; margin: 0 auto; }

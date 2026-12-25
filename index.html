@@ -6,7 +6,7 @@
   <title>Saved Films</title>
   <meta name="description" content="Alessio's library of films and series: watched, to watch, and where to stream them.">
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('film-salvati.theme') || ''; } catch { /* storage off */ }</script>
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <header class="top">
@@ -21,7 +21,8 @@
   <form class="filters" id="filters" onsubmit="return false">
     <input type="search" name="q" placeholder="Search title, actor, director…" aria-label="Search">
     <button class="more" id="more" type="button" aria-expanded="false" aria-controls="filters">Filters</button>
-    <fieldset class="statuses" aria-label="Status">
+    <button class="more tonight-btn" id="tonight" type="button" aria-pressed="false">Tonight</button>
+    <fieldset class="statuses" id="statuses" aria-label="Status">
       <label><input type="checkbox" name="status" value="to watch" checked>To watch</label>
       <label><input type="checkbox" name="status" value="maybe watched" checked>Maybe</label>
       <label><input type="checkbox" name="status" value="watched" checked>Watched</label>
@@ -53,6 +54,12 @@
     </select>
   </form>
 
+  <!-- Fuori da #filters: i servizi scelti non devono finire nel contesto del Feedback. -->
+  <section class="tonight" id="tonight-panel" hidden>
+    <p>To watch, within the chosen runtime (series: length of one episode), included in your services in <span id="tonight-country"></span>.</p>
+    <details id="my-services"><summary id="my-services-label">My services</summary><div id="service-list"></div></details>
+  </section>
+
   <main class="grid" id="grid"></main>
 
   <dialog class="sheet" id="sheet"><div id="sheet-body"></div></dialog>
@@ -79,6 +86,6 @@
   </footer>
 
   <script src="js/notes-widget.js?v=7" data-site="film-salvati"></script>
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

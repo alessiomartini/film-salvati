@@ -49,7 +49,7 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [x] Stato visibile su ogni copertina (Watched verde, Maybe watched arancione)
 - [x] Cambiare lo stato dal sito (pulsante Edit, solo con il token di Alessio)
 - [ ] I miei abbonamenti evidenziati e filtro "solo i miei servizi"
-- [ ] Filtro "stasera": da vedere + durata + disponibile sui miei servizi
+- [x] Filtro "stasera" (pulsante Tonight): da vedere + durata massima + incluso nei servizi scelti (salvati nel browser, per paese); per le serie conta la durata di un episodio, quelle senza durata (33 su 47) escono se si sceglie un massimo
 - [ ] Statistiche: ore viste, generi, decenni, registi
 - [x] Filtro: bottone per escludere i film già visti, mantenendo quelli "forse" e "non visti" (da Google Tasks, 2026-11-04)
 
@@ -59,7 +59,7 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [ ] GitHub Action settimanale: riaggiorna disponibilità streaming e voti (chiavi come secrets)
 
 ## Idee
-- [ ] Per ogni serie/film rilevante, link a un'analisi tecnica (regia, recitazione, fotografia) e a un'analisi del contenuto; anche più analisi per favorire la diversità (nota dal sito, 2026-11-13)
+- [ ] Per ogni serie/film rilevante, link a un'analisi tecnica (regia, recitazione, fotografia) e a un'analisi del contenuto; anche più analisi per favorire la diversità (nota dal sito, 2026-11-13). Fatti i primi 15 film in `data/analyses.json`; restano gli altri titoli e tutte le serie
 - [ ] Compositore della colonna sonora, con link a music-library
 - [ ] "Tratto da" (libro, storia vera, opera teatrale)
 - [ ] Location delle riprese
@@ -71,6 +71,8 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [ ] Budget e incassi
 
 ## Decisioni e cose provate
+Analisi (`data/analyses.json`, scritto a mano): solo link a pagine aperte davvero, con titolo della fonte e tipo, nessun testo copiato. Regola: un autore compare al massimo in 3 film, analisi tecniche da almeno 4 testate. Alcune fonti bloccano i lettori automatici (RogerEbert.com, LARB, PopMatters, Senses of Cinema, Bright Lights, Slant, British Cinematographer, Filmmaker Magazine) e per questo sono escluse.
+
 Fonti dati: TMDB (gratis, con attribuzione) per scheda, trailer e disponibilità streaming (dati
 JustWatch); OMDb per i voti IMDb/RT/Metacritic; Wikidata per Wikipedia, premi e ID degli altri siti.
 La ricerca TMDB per titolo+anno sbaglia a volte (anno di uscita diverso, omonimi): 4 casi fissati
@@ -116,6 +118,8 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
+- 2026-12-25: prime analisi nella scheda (15 film, 2-3 link ciascuno, nessun autore in più di 2 film, pagine aperte una per una; del podcast di The Dark Knight e del video di Barbie controllata solo la pagina, non l'audio/video).
+- 2026-12-25: filtro "Tonight": da vedere, durata massima e servizi propri scelti nel browser.
 - 2026-12-24: titoli dubbi da Instagram controllati nei commenti: 8 confermati, The Secret Path corretto (è il film del 1999); 2 post non esistono più (The Hummingbird Project, Over Your Dead Body).
 - 2026-12-24: 28 dei 29 post senza titolo riconosciuti da commenti e fotogrammi del video; corretti Blindspotting (è la serie) e F1 (era Rush); 672 titoli.
 - 2026-12-24: su telefono i menu dei filtri stanno dietro il pulsante "Filters", che mostra quanti sono attivi; widget note 2.1: sulla pagina resta solo il pulsante Feedback, i link al sito personale stanno nel pannello
