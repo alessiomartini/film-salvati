@@ -118,7 +118,7 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
-- 2026-12-25: prime analisi nella scheda (15 film, 2-3 link di autori diversi, pagine aperte e controllate una per una).
+- 2026-12-25: prime analisi nella scheda (15 film, 2-3 link di autori diversi, pagine aperte una per una; del podcast di The Dark Knight e dei video di Joker, Oppenheimer e Barbie controllata solo la pagina, non l'audio/video).
 - 2026-12-25: filtro "Tonight": da vedere, durata massima e servizi propri scelti nel browser.
 - 2026-12-24: titoli dubbi da Instagram controllati nei commenti: 8 confermati, The Secret Path corretto (è il film del 1999); 2 post non esistono più (The Hummingbird Project, Over Your Dead Body).
 - 2026-12-24: 28 dei 29 post senza titolo riconosciuti da commenti e fotogrammi del video; corretti Blindspotting (è la serie) e F1 (era Rush); 672 titoli.
