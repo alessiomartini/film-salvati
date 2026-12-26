@@ -144,12 +144,15 @@ def kids_in_mind(film):
 
 
 def add_content(lib):
+    # film che Kids-in-Mind chiama in un altro modo (Se7en = Seven), abbinati a mano
+    with open(os.path.join(ROOT, "data", "kim-manual.json"), encoding="utf-8") as f:
+        manual = json.load(f)
     n = 0
     for film in lib.values():
         if film["type"] != "movie":
             continue
         try:
-            kim = kids_in_mind(film)
+            kim = manual.get(film["id"]) or kids_in_mind(film)
         except OSError as e:  # sito giù o lento: resta il ripiego TMDB, si riprova al prossimo giro
             print("  kids-in-mind:", film["title"], e)
             continue
