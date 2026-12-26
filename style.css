@@ -162,3 +162,15 @@ a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .analyses li { margin-bottom: 8px; overflow-wrap: anywhere; }
 .analyses .muted { display: block; font-size: 13px; }
 .foot { color: var(--muted); font-size: 12px; padding: 16px 16px 80px; max-width: 1400px; margin: 0 auto; }
+
+.people { padding-top: 16px !important; }
+.people .fav { display: flex; align-items: center; gap: 10px; text-transform: none; letter-spacing: 0; font-size: 17px; color: var(--text); margin-top: 16px; }
+.people .fav img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.films { display: flex; gap: 10px; overflow-x: auto; margin: 0; padding: 4px 0 10px; list-style: none; }
+.films li { flex: 0 0 104px; font-size: 13px; line-height: 1.25; opacity: 0.75; }
+.films li.have { opacity: 1; }
+.films img { display: block; width: 104px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 6px; margin-bottom: 4px; }
+.films small { display: block; color: var(--muted); }
+.persons { display: flex; flex-wrap: wrap; gap: 6px; }
+.person, .films button { font: inherit; font-size: 13px; cursor: pointer; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; background: var(--card); color: var(--text); }
+.person span { color: var(--muted); }

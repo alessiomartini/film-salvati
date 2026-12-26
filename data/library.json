@@ -119,7 +119,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 96,
+   "metacritic": 83
   },
   "imdb_id": "tt2614684",
   "wikidata_id": "Q12100227",
@@ -303,7 +305,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 85,
+   "metacritic": 76
   },
   "imdb_id": "tt1022603",
   "wikidata_id": "Q154935",
@@ -451,7 +455,9 @@
   ],
   "collection": "10 Things I Hate About... Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 71,
+   "metacritic": 70
   },
   "imdb_id": "tt0147800",
   "wikidata_id": "Q169082",
@@ -643,7 +649,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 51,
+   "metacritic": 48
   },
   "imdb_id": "tt4172430",
   "wikidata_id": "Q19865453",
@@ -831,7 +839,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 36,
+   "metacritic": 48
   },
   "imdb_id": "tt0478087",
   "wikidata_id": "Q213999",
@@ -1036,7 +1046,9 @@
   ],
   "collection": "300 Collection",
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 45,
+   "metacritic": 48
   },
   "imdb_id": "tt1253863",
   "wikidata_id": "Q400332",
@@ -1189,7 +1201,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 93,
+   "metacritic": 72
   },
   "imdb_id": "tt1306980",
   "wikidata_id": "Q859448",
@@ -1397,7 +1411,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 74,
+   "metacritic": 72,
+   "imdb": 8.2
   },
   "imdb_id": "tt0268978",
   "wikidata_id": "Q164103",
@@ -1591,7 +1608,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 37,
+   "metacritic": 43
   },
   "imdb_id": "tt13650700",
   "wikidata_id": "Q124497778",
@@ -1701,7 +1720,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 97,
+   "metacritic": 80
   },
   "imdb_id": "tt0106489",
   "wikidata_id": "Q1130705",
@@ -1867,7 +1888,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 94,
+   "metacritic": 81
   },
   "imdb_id": "tt5639354",
   "wikidata_id": "Q28127580",
@@ -2051,7 +2074,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 62,
+   "rt": 84,
+   "imdb": 7.7
   },
   "imdb_id": "tt0104257",
   "wikidata_id": "Q108946",
@@ -2289,7 +2315,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 96,
+   "metacritic": 81
   },
   "imdb_id": "tt2326554",
   "wikidata_id": "Q17061299",
@@ -2392,7 +2420,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 75,
+   "metacritic": 67
   },
   "imdb_id": "tt0473488",
   "wikidata_id": "Q1540260",
@@ -2540,7 +2570,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 91,
+   "metacritic": 70,
+   "imdb": 7.7
   },
   "imdb_id": "tt4080728",
   "wikidata_id": "Q21935502",
@@ -2658,7 +2691,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "rt": 94,
+   "metacritic": 78,
+   "imdb": 8.2
   },
   "imdb_id": "tt5323662",
   "wikidata_id": "Q23925035",
@@ -2952,7 +2988,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 71,
+   "metacritic": 55
   },
   "imdb_id": "tt2194499",
   "wikidata_id": "Q4668586",
@@ -3081,7 +3119,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 90,
+   "metacritic": 83,
+   "imdb": 7.6
   },
   "imdb_id": "tt0268126",
   "wikidata_id": "Q352431",
@@ -3390,7 +3431,10 @@
   ],
   "collection": "Prometheus Collection",
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 65,
+   "metacritic": 65,
+   "imdb": 6.4
   },
   "imdb_id": "tt2316204",
   "wikidata_id": "Q20430699",
@@ -3575,7 +3619,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 60,
+   "metacritic": 60
   },
   "imdb_id": "tt3640424",
   "wikidata_id": "Q23681360",
@@ -3701,7 +3747,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 90,
+   "metacritic": 87,
+   "imdb": 8.4
   },
   "imdb_id": "tt0086879",
   "wikidata_id": "Q190956",
@@ -4219,7 +4268,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 92,
+   "metacritic": 90,
+   "imdb": 7.2
   },
   "imdb_id": "tt1800241",
   "wikidata_id": "Q9013673",
@@ -4385,7 +4437,10 @@
   ],
   "collection": "American Pie Collection",
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 62,
+   "metacritic": 58,
+   "imdb": 7.0
   },
   "imdb_id": "tt0163651",
   "wikidata_id": "Q220713",
@@ -4535,7 +4590,10 @@
   ],
   "collection": "American Pie Collection",
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 51,
+   "metacritic": 43,
+   "imdb": 6.5
   },
   "imdb_id": "tt0252866",
   "wikidata_id": "Q329127",
@@ -4666,7 +4724,8 @@
   ],
   "collection": "American Pie (Spin-off) Collection",
   "ratings": {
-   "tmdb": 5.5
+   "tmdb": 5.5,
+   "rt": 17
   },
   "imdb_id": "tt0436058",
   "wikidata_id": "Q261044",
@@ -5086,7 +5145,9 @@
   ],
   "collection": "American Psycho Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 68,
+   "metacritic": 64
   },
   "imdb_id": "tt0144084",
   "wikidata_id": "Q1405126",
@@ -5242,7 +5303,9 @@
   ],
   "collection": "American Pie Collection",
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 45,
+   "metacritic": 49
   },
   "imdb_id": "tt1605630",
   "wikidata_id": "Q303040",
@@ -5405,7 +5468,9 @@
   ],
   "collection": "American Pie Collection",
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 53,
+   "metacritic": 43
   },
   "imdb_id": "tt0328828",
   "wikidata_id": "Q466423",
@@ -5556,7 +5621,9 @@
   ],
   "collection": "An Inconvenient Collection",
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 80,
+   "metacritic": 68
   },
   "imdb_id": "tt6322922",
   "wikidata_id": "Q28465801",
@@ -5758,7 +5825,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 96,
+   "metacritic": 86
   },
   "imdb_id": "tt17009710",
   "wikidata_id": "Q117037697",
@@ -5954,7 +6023,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 42,
+   "metacritic": 52
   },
   "imdb_id": "tt0305224",
   "wikidata_id": "Q591556",
@@ -6122,7 +6193,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 34,
+   "metacritic": 40
   },
   "imdb_id": "tt7456310",
   "wikidata_id": "Q43184957",
@@ -6308,7 +6381,9 @@
   ],
   "collection": "Ant-Man Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "metacritic": 64,
+   "rt": 83
   },
   "imdb_id": "tt0478970",
   "wikidata_id": "Q5901134",
@@ -6494,7 +6569,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "metacritic": 52,
+   "rt": 54
   },
   "imdb_id": "tt26047818",
   "wikidata_id": "Q118405167",
@@ -6684,7 +6761,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 81,
+   "rt": 94
   },
   "imdb_id": "tt2543164",
   "wikidata_id": "Q20382729",
@@ -6781,7 +6860,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "metacritic": 75,
+   "rt": 95
   },
   "imdb_id": "tt37171180",
   "wikidata_id": "Q135267913",
@@ -7037,7 +7118,10 @@
   ],
   "collection": "Atlantis Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "metacritic": 52,
+   "rt": 48,
+   "imdb": 6.9
   },
   "imdb_id": "tt0230011",
   "wikidata_id": "Q318975",
@@ -7196,7 +7280,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 85,
+   "rt": 83
   },
   "imdb_id": "tt0783233",
   "wikidata_id": "Q1626186",
@@ -7397,7 +7483,9 @@
   ],
   "collection": "Avatar Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 83,
+   "rt": 81
   },
   "imdb_id": "tt0499549",
   "wikidata_id": "Q24871",
@@ -7586,7 +7674,9 @@
   ],
   "collection": "The Avengers Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 66,
+   "rt": 75
   },
   "imdb_id": "tt2395427",
   "wikidata_id": "Q14171368",
@@ -7773,7 +7863,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "metacritic": 80,
+   "rt": 88,
+   "imdb": 6.8
   },
   "imdb_id": "tt1517268",
   "wikidata_id": "Q55436290",
@@ -7969,7 +8062,10 @@
   ],
   "collection": "Basic Instinct Collection",
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 57,
+   "metacritic": 43,
+   "imdb": 7.1
   },
   "imdb_id": "tt0103772",
   "wikidata_id": "Q146673",
@@ -8189,7 +8285,9 @@
   ],
   "collection": "The Dark Knight Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 70,
+   "rt": 85
   },
   "imdb_id": "tt0372784",
   "wikidata_id": "Q166262",
@@ -8385,7 +8483,9 @@
   ],
   "collection": "Man of Steel Collection",
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "metacritic": 44,
+   "rt": 28
   },
   "imdb_id": "tt2975590",
   "wikidata_id": "Q14772351",
@@ -8561,7 +8661,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 84,
+   "metacritic": 73
   },
   "imdb_id": "tt4622512",
   "wikidata_id": "Q24067722",
@@ -8680,7 +8782,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 85,
+   "metacritic": 91,
+   "imdb": 7.3
   },
   "imdb_id": "tt0209933",
   "wikidata_id": "Q1193562",
@@ -8849,7 +8954,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 71,
+   "metacritic": 65
   },
   "imdb_id": "tt2771200",
   "wikidata_id": "Q19946102",
@@ -8948,7 +9055,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "metacritic": 72,
+   "rt": 82
   },
   "imdb_id": "tt36415529",
   "wikidata_id": "Q136706560",
@@ -9124,7 +9233,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 94,
+   "metacritic": 90,
+   "imdb": 7.7
   },
   "imdb_id": "tt0120601",
   "wikidata_id": "Q649165",
@@ -9538,7 +9650,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 90,
+   "metacritic": 74,
+   "imdb": 7.8
   },
   "imdb_id": "tt2245084",
   "wikidata_id": "Q13091172",
@@ -9797,7 +9912,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 85,
+   "metacritic": 74
   },
   "imdb_id": "tt0249462",
   "wikidata_id": "Q458629",
@@ -9999,7 +10116,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 91,
+   "metacritic": 87,
+   "imdb": 7.7
   },
   "imdb_id": "tt2562232",
   "wikidata_id": "Q13255497",
@@ -10107,7 +10227,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 38,
+   "metacritic": 51
   },
   "imdb_id": "tt0337876",
   "wikidata_id": "Q865907",
@@ -10302,7 +10424,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 73,
+   "metacritic": 68
   },
   "imdb_id": "tt1355683",
   "wikidata_id": "Q16971610",
@@ -10458,7 +10582,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.5
+   "tmdb": 5.5,
+   "rt": 32,
+   "metacritic": 52
   },
   "imdb_id": "tt2717822",
   "wikidata_id": "Q13424932",
@@ -10655,7 +10781,10 @@
   ],
   "collection": "Blade Runner Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 88,
+   "imdb": 8.0,
+   "metacritic": 81
   },
   "imdb_id": "tt1856101",
   "wikidata_id": "Q21500755",
@@ -10816,7 +10945,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 70
   },
   "imdb_id": "tt1620935",
   "wikidata_id": "Q18644475",
@@ -11098,7 +11228,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 88,
+   "metacritic": 90,
+   "imdb": 7.6
   },
   "imdb_id": "tt2278871",
   "wikidata_id": "Q11648811",
@@ -11275,7 +11408,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 68,
+   "metacritic": 64
   },
   "imdb_id": "tt6394270",
   "wikidata_id": "Q58814589",
@@ -11566,7 +11701,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 97,
+   "metacritic": 100,
+   "imdb": 7.9
   },
   "imdb_id": "tt1065073",
   "wikidata_id": "Q4103201",
@@ -11761,7 +11899,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "metacritic": 69,
+   "rt": 78
   },
   "imdb_id": "tt1217209",
   "wikidata_id": "Q126796",
@@ -11867,7 +12007,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 61,
+   "metacritic": 52
   },
   "imdb_id": "tt0085276",
   "wikidata_id": "Q754304",
@@ -12025,7 +12167,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 81,
+   "rt": 91
   },
   "imdb_id": "tt3682448",
   "wikidata_id": "Q18067135",
@@ -12162,7 +12306,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 76,
+   "metacritic": 71
   },
   "imdb_id": "tt1172570",
   "wikidata_id": "Q927949",
@@ -12325,7 +12471,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 58,
+   "rt": 63
   },
   "imdb_id": "tt0765010",
   "wikidata_id": "Q948635",
@@ -12517,7 +12665,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 49,
+   "rt": 53
   },
   "imdb_id": "tt12593682",
   "wikidata_id": "Q99900595",
@@ -12670,7 +12820,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 78,
+   "metacritic": 63
   },
   "imdb_id": "tt0887883",
   "wikidata_id": "Q381731",
@@ -12788,7 +12940,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 21
   },
   "imdb_id": "tt0080491",
   "wikidata_id": "Q217685",
@@ -12969,7 +13122,9 @@
   ],
   "collection": "Captain America Collection",
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "metacritic": 75,
+   "rt": 90
   },
   "imdb_id": "tt3498820",
   "wikidata_id": "Q18407657",
@@ -13156,7 +13311,9 @@
   ],
   "collection": "Captain America Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 70,
+   "rt": 90
   },
   "imdb_id": "tt1843866",
   "wikidata_id": "Q1765358",
@@ -13317,7 +13474,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 82,
+   "metacritic": 72
   },
   "imdb_id": "tt3553976",
   "wikidata_id": "Q18703094",
@@ -13484,7 +13643,10 @@
   ],
   "collection": "Captain Underpants Collection",
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "imdb": 7.0,
+   "metacritic": 69,
+   "rt": 87
   },
   "imdb_id": "tt2091256",
   "wikidata_id": "Q20979182",
@@ -13670,7 +13832,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 94,
+   "metacritic": 94,
+   "imdb": 7.3
   },
   "imdb_id": "tt2402927",
   "wikidata_id": "Q15963780",
@@ -13853,7 +14018,10 @@
   ],
   "collection": "Cars Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "imdb": 7.4,
+   "metacritic": 59,
+   "rt": 70
   },
   "imdb_id": "tt3606752",
   "wikidata_id": "Q21079862",
@@ -14018,7 +14186,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "metacritic": 25,
+   "rt": 22
   },
   "imdb_id": "tt0795351",
   "wikidata_id": "Q1164919",
@@ -14213,7 +14383,10 @@
   ],
   "collection": "James Bond Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 80,
+   "rt": 94,
+   "imdb": 8.0
   },
   "imdb_id": "tt0381061",
   "wikidata_id": "Q151904",
@@ -14402,7 +14575,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 89,
+   "metacritic": 74
   },
   "imdb_id": "tt0162222",
   "wikidata_id": "Q213411",
@@ -14705,7 +14880,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 96,
+   "metacritic": 75
   },
   "imdb_id": "tt0264464",
   "wikidata_id": "Q208108",
@@ -14983,7 +15160,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 21,
+   "metacritic": 38
   },
   "imdb_id": "tt2076822",
   "wikidata_id": "Q37447097",
@@ -15149,7 +15328,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 32,
+   "metacritic": 41
   },
   "imdb_id": "tt1823672",
   "wikidata_id": "Q15209986",
@@ -15243,7 +15424,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 58,
+   "metacritic": 54
   },
   "imdb_id": "tt0423977",
   "wikidata_id": "Q549249",
@@ -15415,7 +15598,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 84,
+   "metacritic": 67
   },
   "imdb_id": "tt1661199",
   "wikidata_id": "Q15046091",
@@ -15516,7 +15701,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "rt": 90,
+   "metacritic": 80,
+   "imdb": 8.5
   },
   "imdb_id": "tt0095765",
   "wikidata_id": "Q464032",
@@ -15821,7 +16009,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 64,
+   "metacritic": 57
   },
   "imdb_id": "tt0393162",
   "wikidata_id": "Q1104158",
@@ -16011,7 +16201,9 @@
   ],
   "collection": "Coco Collection",
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "metacritic": 81,
+   "rt": 97
   },
   "imdb_id": "tt2380307",
   "wikidata_id": "Q5815826",
@@ -16221,7 +16413,9 @@
   ],
   "collection": "Cold Pursuit Collection",
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 68,
+   "metacritic": 57
   },
   "imdb_id": "tt5719748",
   "wikidata_id": "Q28912877",
@@ -16506,7 +16700,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 93,
+   "metacritic": 79
   },
   "imdb_id": "tt20215234",
   "wikidata_id": "Q116701124",
@@ -16662,7 +16858,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 58,
+   "metacritic": 55
   },
   "imdb_id": "tt3322364",
   "wikidata_id": "Q18356955",
@@ -16833,7 +17031,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "metacritic": 77,
+   "rt": 96
   },
   "imdb_id": "tt1756855",
   "wikidata_id": "Q106392679",
@@ -16969,7 +17169,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "metacritic": 53,
+   "rt": 66,
+   "imdb": 6.4
   },
   "imdb_id": "tt0115964",
   "wikidata_id": "Q839133",
@@ -17152,7 +17355,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 79,
+   "metacritic": 68
   },
   "imdb_id": "tt1570728",
   "wikidata_id": "Q519490",
@@ -17314,7 +17519,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 57,
+   "metacritic": 59
   },
   "imdb_id": "tt1869347",
   "wikidata_id": "Q27657013",
@@ -17456,7 +17663,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 92,
+   "metacritic": 77
   },
   "imdb_id": "tt0790636",
   "wikidata_id": "Q3520498",
@@ -17632,7 +17841,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "imdb": 7.6,
+   "rt": 94,
+   "metacritic": 74
   },
   "imdb_id": "tt0094947",
   "wikidata_id": "Q830553",
@@ -17909,7 +18121,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 89,
+   "metacritic": 73
   },
   "imdb_id": "tt9071322",
   "wikidata_id": "Q60617937",
@@ -18077,7 +18291,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.3
+   "tmdb": 8.3,
+   "rt": 84,
+   "metacritic": 79
   },
   "imdb_id": "tt0097165",
   "wikidata_id": "Q106316",
@@ -18268,7 +18484,9 @@
   ],
   "collection": "Deadpool Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 65,
+   "rt": 85
   },
   "imdb_id": "tt1431045",
   "wikidata_id": "Q19347291",
@@ -18396,7 +18614,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.8
+   "tmdb": 5.8,
+   "rt": 36,
+   "metacritic": 53
   },
   "imdb_id": "tt2180339",
   "wikidata_id": "Q73537513",
@@ -18542,7 +18762,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 54,
+   "metacritic": 49
   },
   "imdb_id": "tt1172049",
   "wikidata_id": "Q18149188",
@@ -18738,7 +18960,9 @@
   ],
   "collection": "Despicable Me Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 72,
+   "rt": 80
   },
   "imdb_id": "tt1323594",
   "wikidata_id": "Q4447",
@@ -18932,7 +19156,10 @@
   ],
   "collection": "Despicable Me Collection",
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "imdb": 7.4,
+   "metacritic": 62,
+   "rt": 75
   },
   "imdb_id": "tt1690953",
   "wikidata_id": "Q637212",
@@ -19117,7 +19344,9 @@
   ],
   "collection": "Despicable Me Collection",
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "metacritic": 49,
+   "rt": 58
   },
   "imdb_id": "tt3469046",
   "wikidata_id": "Q22997984",
@@ -19298,7 +19527,10 @@
   ],
   "collection": "Die Hard Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 94,
+   "metacritic": 73,
+   "imdb": 8.2
   },
   "imdb_id": "tt0095016",
   "wikidata_id": "Q105598",
@@ -19456,7 +19688,9 @@
   ],
   "collection": "Divergent Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 41,
+   "metacritic": 48
   },
   "imdb_id": "tt1840309",
   "wikidata_id": "Q8561227",
@@ -19677,7 +19911,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 87,
+   "metacritic": 81,
+   "imdb": 8.5
   },
   "imdb_id": "tt1853728",
   "wikidata_id": "Q571032",
@@ -19868,7 +20105,9 @@
   ],
   "collection": "Doctor Strange Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 72,
+   "rt": 89
   },
   "imdb_id": "tt1211837",
   "wikidata_id": "Q18406872",
@@ -20006,7 +20245,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 68,
+   "metacritic": 62
   },
   "imdb_id": "tt0120655",
   "wikidata_id": "Q40187",
@@ -20286,7 +20527,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 38,
+   "metacritic": 48
   },
   "imdb_id": "tt10731256",
   "wikidata_id": "Q100801718",
@@ -20470,7 +20713,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 88,
+   "metacritic": 77
   },
   "imdb_id": "tt0119008",
   "wikidata_id": "Q738456",
@@ -20622,7 +20867,9 @@
   ],
   "collection": "Darko Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 87,
+   "metacritic": 71
   },
   "imdb_id": "tt0246578",
   "wikidata_id": "Q426828",
@@ -20789,7 +21036,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.4
+   "tmdb": 5.4,
+   "rt": 47,
+   "metacritic": 64
   },
   "imdb_id": "tt1389072",
   "wikidata_id": "Q22075017",
@@ -21076,7 +21325,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 26,
+   "metacritic": 40
   },
   "imdb_id": "tt0829150",
   "wikidata_id": "Q14512114",
@@ -21259,7 +21510,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 91,
+   "metacritic": 74
   },
   "imdb_id": "tt21942866",
   "wikidata_id": "Q115804772",
@@ -21433,7 +21686,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 79,
+   "rt": 93,
+   "imdb": 7.8
   },
   "imdb_id": "tt0780504",
   "wikidata_id": "Q732960",
@@ -21643,7 +21899,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 92,
+   "metacritic": 94,
+   "imdb": 7.8
   },
   "imdb_id": "tt5013056",
   "wikidata_id": "Q21935651",
@@ -21825,7 +22084,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 65,
+   "metacritic": 69
   },
   "imdb_id": "tt1135487",
   "wikidata_id": "Q1165516",
@@ -21915,7 +22176,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "metacritic": 65,
+   "rt": 78
   },
   "imdb_id": "tt1020530",
   "wikidata_id": "Q1283552",
@@ -22128,7 +22391,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 91,
+   "metacritic": 71
   },
   "imdb_id": "tt1631867",
   "wikidata_id": "Q1187607",
@@ -22295,7 +22560,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 91,
+   "metacritic": 89,
+   "imdb": 7.1
   },
   "imdb_id": "tt3716530",
   "wikidata_id": "Q19544495",
@@ -22439,7 +22707,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 72,
+   "metacritic": 61
   },
   "imdb_id": "tt2316411",
   "wikidata_id": "Q2844879",
@@ -22604,7 +22874,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 54,
+   "metacritic": 53
   },
   "imdb_id": "tt0215750",
   "wikidata_id": "Q271006",
@@ -22774,7 +23046,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 85,
+   "metacritic": 73,
+   "imdb": 7.5
   },
   "imdb_id": "tt0195685",
   "wikidata_id": "Q220955",
@@ -23053,7 +23328,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "rt": 93,
+   "metacritic": 89,
+   "imdb": 8.3
   },
   "imdb_id": "tt0338013",
   "wikidata_id": "Q208269",
@@ -23199,7 +23477,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.3
+   "tmdb": 8.3,
+   "metacritic": 70,
+   "rt": 87
   },
   "imdb_id": "tt8772296",
   "wikidata_id": "Q56275505",
@@ -23387,7 +23667,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 73,
+   "metacritic": 64
   },
   "imdb_id": "tt2719848",
   "wikidata_id": "Q15631013",
@@ -23625,7 +23907,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 87,
+   "metacritic": 85
   },
   "imdb_id": "tt2937696",
   "wikidata_id": "Q18324869",
@@ -23892,7 +24176,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 92,
+   "metacritic": 78
   },
   "imdb_id": "tt0470752",
   "wikidata_id": "Q16635326",
@@ -24069,7 +24355,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "metacritic": 69,
+   "imdb": 7.5,
+   "rt": 77
   },
   "imdb_id": "tt0120663",
   "wikidata_id": "Q209481",
@@ -24297,7 +24586,9 @@
   ],
   "collection": "Fantastic Beasts Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 74,
+   "metacritic": 66
   },
   "imdb_id": "tt3183660",
   "wikidata_id": "Q18199330",
@@ -24502,7 +24793,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "metacritic": 83,
+   "rt": 93
   },
   "imdb_id": "tt0432283",
   "wikidata_id": "Q465275",
@@ -24592,7 +24885,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 50
   },
   "imdb_id": "tt0097336",
   "wikidata_id": "Q1215976",
@@ -24765,7 +25059,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 92,
+   "metacritic": 79
   },
   "imdb_id": "tt2671706",
   "wikidata_id": "Q25136220",
@@ -24950,7 +25246,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 58,
+   "rt": 71
   },
   "imdb_id": "tt3411444",
   "wikidata_id": "Q18740903",
@@ -25255,7 +25553,9 @@
   ],
   "collection": "Fifty Shades Collection",
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "metacritic": 46,
+   "rt": 25
   },
   "imdb_id": "tt2322441",
   "wikidata_id": "Q14566553",
@@ -25457,7 +25757,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "rt": 81,
+   "metacritic": 67,
+   "imdb": 8.8
   },
   "imdb_id": "tt0137523",
   "wikidata_id": "Q190050",
@@ -25647,7 +25950,9 @@
   ],
   "collection": "Finding Nemo Collection",
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "metacritic": 77,
+   "rt": 94
   },
   "imdb_id": "tt2277860",
   "wikidata_id": "Q9321426",
@@ -25802,7 +26107,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 74,
+   "metacritic": 62
   },
   "imdb_id": "tt0181536",
   "wikidata_id": "Q1140439",
@@ -25905,7 +26212,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 95,
+   "metacritic": 87,
+   "imdb": 6.7
   },
   "imdb_id": "tt3652526",
   "wikidata_id": "Q22238173",
@@ -26012,7 +26322,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 33,
+   "metacritic": 47
   },
   "imdb_id": "tt0454824",
   "wikidata_id": "Q580869",
@@ -26210,7 +26522,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.5
+   "tmdb": 8.5,
+   "metacritic": 82,
+   "rt": 75,
+   "imdb": 8.8
   },
   "imdb_id": "tt0109830",
   "wikidata_id": "Q134773",
@@ -26523,7 +26838,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "metacritic": 81,
+   "rt": 92
   },
   "imdb_id": "tt0109831",
   "wikidata_id": "Q901213",
@@ -26648,7 +26965,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 72,
+   "metacritic": 68
   },
   "imdb_id": "tt0488120",
   "wikidata_id": "Q180405",
@@ -26801,7 +27120,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "metacritic": 66,
+   "rt": 69
   },
   "imdb_id": "tt0101912",
   "wikidata_id": "Q774004",
@@ -26944,7 +27265,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 91,
+   "metacritic": 73
   },
   "imdb_id": "tt5029608",
   "wikidata_id": "Q25395940",
@@ -27099,7 +27422,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 48,
+   "metacritic": 53
   },
   "imdb_id": "tt1124037",
   "wikidata_id": "Q19730988",
@@ -27277,7 +27602,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 69,
+   "metacritic": 64
   },
   "imdb_id": "tt0463998",
   "wikidata_id": "Q288150",
@@ -27480,7 +27807,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 94,
+   "metacritic": 85
   },
   "imdb_id": "tt2334649",
   "wikidata_id": "Q3788751",
@@ -27699,7 +28028,9 @@
   ],
   "collection": "The Fast and the Furious Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 81,
+   "metacritic": 67
   },
   "imdb_id": "tt2820852",
   "wikidata_id": "Q14650496",
@@ -27881,7 +28212,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 76,
+   "metacritic": 64
   },
   "imdb_id": "tt2713180",
   "wikidata_id": "Q14786561",
@@ -28150,7 +28483,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 18,
+   "metacritic": 21
   },
   "imdb_id": "tt1981128",
   "wikidata_id": "Q18342910",
@@ -28345,7 +28680,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "metacritic": 52,
+   "rt": 43
   },
   "imdb_id": "tt1219827",
   "wikidata_id": "Q22575835",
@@ -28455,7 +28792,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 88
   },
   "imdb_id": "tt0123865",
   "wikidata_id": "Q429557",
@@ -28569,7 +28907,9 @@
   ],
   "collection": "Knives Out Collection",
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 92,
+   "metacritic": 81
   },
   "imdb_id": "tt11564570",
   "wikidata_id": "Q84712797",
@@ -28757,7 +29097,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 54
   },
   "imdb_id": "tt5687334",
   "wikidata_id": "Q28496682",
@@ -28945,7 +29286,9 @@
   ],
   "collection": "Godzilla Collection",
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 76,
+   "metacritic": 62
   },
   "imdb_id": "tt0831387",
   "wikidata_id": "Q7731172",
@@ -29127,7 +29470,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 88,
+   "metacritic": 79
   },
   "imdb_id": "tt2267998",
   "wikidata_id": "Q14920425",
@@ -29291,7 +29636,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 92,
+   "metacritic": 80
   },
   "imdb_id": "tt4846232",
   "wikidata_id": "Q22350752",
@@ -29477,7 +29824,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 97,
+   "metacritic": 71
   },
   "imdb_id": "tt0119217",
   "wikidata_id": "Q193835",
@@ -29682,7 +30031,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 77,
+   "metacritic": 69
   },
   "imdb_id": "tt6966692",
   "wikidata_id": "Q48673898",
@@ -29873,7 +30224,9 @@
   ],
   "collection": "Guardians of the Galaxy Collection",
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 76,
+   "rt": 91
   },
   "imdb_id": "tt2015381",
   "wikidata_id": "Q5887360",
@@ -30065,7 +30418,10 @@
   ],
   "collection": "Guardians of the Galaxy Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 67,
+   "imdb": 7.6,
+   "rt": 85
   },
   "imdb_id": "tt3896198",
   "wikidata_id": "Q20001199",
@@ -30248,7 +30604,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 86,
+   "metacritic": 72
   },
   "imdb_id": "tt0475290",
   "wikidata_id": "Q18516636",
@@ -30398,7 +30756,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "metacritic": 85,
+   "rt": 91
   },
   "imdb_id": "tt0468489",
   "wikidata_id": "Q1156078",
@@ -30577,7 +30937,9 @@
   ],
   "collection": "Happy Feet Collection",
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 46,
+   "metacritic": 50
   },
   "imdb_id": "tt1402488",
   "wikidata_id": "Q816857",
@@ -30799,7 +31161,10 @@
   ],
   "collection": "Harry Potter Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 65,
+   "imdb": 7.7,
+   "rt": 77
   },
   "imdb_id": "tt0926084",
   "wikidata_id": "Q161678",
@@ -31021,7 +31386,9 @@
   ],
   "collection": "Harry Potter Collection",
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "metacritic": 85,
+   "rt": 96
   },
   "imdb_id": "tt1201607",
   "wikidata_id": "Q232009",
@@ -31246,7 +31613,9 @@
   ],
   "collection": "Harry Potter Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "metacritic": 81,
+   "rt": 88
   },
   "imdb_id": "tt0330373",
   "wikidata_id": "Q102225",
@@ -31471,7 +31840,9 @@
   ],
   "collection": "Harry Potter Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 78,
+   "rt": 83
   },
   "imdb_id": "tt0417741",
   "wikidata_id": "Q161687",
@@ -31689,7 +32060,10 @@
   ],
   "collection": "Harry Potter Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 71,
+   "imdb": 7.5,
+   "rt": 78
   },
   "imdb_id": "tt0373889",
   "wikidata_id": "Q102235",
@@ -31895,7 +32269,9 @@
   ],
   "collection": "Harry Potter Collection",
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 65,
+   "rt": 80
   },
   "imdb_id": "tt0241527",
   "wikidata_id": "Q102438",
@@ -32037,7 +32413,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 97,
+   "metacritic": 88,
+   "imdb": 7.6
   },
   "imdb_id": "tt2582782",
   "wikidata_id": "Q20026847",
@@ -32245,7 +32624,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 94,
+   "metacritic": 91,
+   "imdb": 8.0
   },
   "imdb_id": "tt1798709",
   "wikidata_id": "Q788822",
@@ -32432,7 +32814,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 90,
+   "metacritic": 87
   },
   "imdb_id": "tt7784604",
   "wikidata_id": "Q47524071",
@@ -32580,7 +32964,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 90,
+   "metacritic": 71
   },
   "imdb_id": "tt28015403",
   "wikidata_id": "Q122933268",
@@ -32697,7 +33083,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.5
+   "tmdb": 5.5,
+   "rt": 83,
+   "metacritic": 74
   },
   "imdb_id": "tt31194612",
   "wikidata_id": "Q124512337",
@@ -32885,7 +33273,9 @@
   ],
   "collection": "The Hitman's Bodyguard Collection",
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 26,
+   "metacritic": 32
   },
   "imdb_id": "tt8385148",
   "wikidata_id": "Q61951885",
@@ -32965,7 +33355,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 4.8
+   "tmdb": 4.8,
+   "rt": 35
   },
   "imdb_id": "tt3145220",
   "wikidata_id": "Q16995600",
@@ -33152,7 +33543,9 @@
   ],
   "collection": "Home Alone Collection",
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 66,
+   "metacritic": 63
   },
   "imdb_id": "tt0099785",
   "wikidata_id": "Q105031",
@@ -33348,7 +33741,9 @@
   ],
   "collection": "Home Alone Collection",
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "metacritic": 46,
+   "rt": 35
   },
   "imdb_id": "tt0104431",
   "wikidata_id": "Q221202",
@@ -33523,7 +33918,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "metacritic": 40,
+   "rt": 42
   },
   "imdb_id": "tt2312718",
   "wikidata_id": "Q3139644",
@@ -33720,7 +34117,9 @@
   ],
   "collection": "Hotel Transylvania Collection",
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "metacritic": 47,
+   "rt": 45
   },
   "imdb_id": "tt0837562",
   "wikidata_id": "Q249967",
@@ -33907,7 +34306,9 @@
   ],
   "collection": "Hotel Transylvania Collection",
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 56,
+   "metacritic": 44
   },
   "imdb_id": "tt2510894",
   "wikidata_id": "Q15270775",
@@ -34239,7 +34640,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "metacritic": 60,
+   "rt": 62
   },
   "imdb_id": "tt11214590",
   "wikidata_id": "Q105549749",
@@ -34425,7 +34828,9 @@
   ],
   "collection": "How the Grinch Stole Christmas Collection",
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "metacritic": 46,
+   "rt": 50
   },
   "imdb_id": "tt0170016",
   "wikidata_id": "Q131864",
@@ -34646,7 +35051,9 @@
   ],
   "collection": "How to Lose a Guy Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 42,
+   "metacritic": 45
   },
   "imdb_id": "tt0251127",
   "wikidata_id": "Q1327370",
@@ -34956,7 +35363,9 @@
   ],
   "collection": "How to Train Your Dragon Collection",
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 75,
+   "rt": 99
   },
   "imdb_id": "tt0892769",
   "wikidata_id": "Q373096",
@@ -35170,7 +35579,9 @@
   ],
   "collection": "How to Train Your Dragon Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 77,
+   "rt": 92
   },
   "imdb_id": "tt1646971",
   "wikidata_id": "Q10298666",
@@ -35304,7 +35715,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 36,
+   "metacritic": 28
   },
   "imdb_id": "tt0277027",
   "wikidata_id": "Q640387",
@@ -35594,7 +36007,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 92,
+   "metacritic": 78
   },
   "imdb_id": "tt5168192",
   "wikidata_id": "Q23823458",
@@ -35789,7 +36204,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 57,
+   "metacritic": 59
   },
   "imdb_id": "tt0343818",
   "wikidata_id": "Q200572",
@@ -35964,7 +36381,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 90,
+   "metacritic": 77
   },
   "imdb_id": "tt5580036",
   "wikidata_id": "Q28369564",
@@ -36164,7 +36583,9 @@
   ],
   "collection": "Ice Age Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 61,
+   "rt": 76
   },
   "imdb_id": "tt0268380",
   "wikidata_id": "Q305250",
@@ -36363,7 +36784,9 @@
   ],
   "collection": "Ice Age Collection",
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "metacritic": 50,
+   "rt": 46
   },
   "imdb_id": "tt1080016",
   "wikidata_id": "Q179503",
@@ -36481,7 +36904,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 92,
+   "metacritic": 81
   },
   "imdb_id": "tt1023490",
   "wikidata_id": "Q115385",
@@ -36592,7 +37017,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 75
   },
   "imdb_id": "tt0071359",
   "wikidata_id": "Q928800",
@@ -36765,7 +37191,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 85
   },
   "imdb_id": "tt4781612",
   "wikidata_id": "Q21527759",
@@ -36961,7 +37388,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 42,
+   "metacritic": 47
   },
   "imdb_id": "tt1390411",
   "wikidata_id": "Q15079316",
@@ -37060,7 +37489,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 84
   },
   "imdb_id": "tt0074102",
   "wikidata_id": "Q510181",
@@ -37279,7 +37709,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "rt": 87,
+   "metacritic": 74,
+   "imdb": 8.8
   },
   "imdb_id": "tt1375666",
   "wikidata_id": "Q25188",
@@ -37465,7 +37898,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "metacritic": 45,
+   "rt": 34
   },
   "imdb_id": "tt0107211",
   "wikidata_id": "Q603448",
@@ -37582,7 +38017,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 91
   },
   "imdb_id": "tt5259496",
   "wikidata_id": "Q26821450",
@@ -37769,7 +38205,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "metacritic": 69,
+   "rt": 89,
+   "imdb": 8.4
   },
   "imdb_id": "tt0361748",
   "wikidata_id": "Q153723",
@@ -37973,7 +38412,10 @@
   ],
   "collection": "Inside Out Collection",
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 94,
+   "imdb": 8.1,
+   "rt": 98
   },
   "imdb_id": "tt2096673",
   "wikidata_id": "Q6144664",
@@ -38179,7 +38621,9 @@
   ],
   "collection": "Inside Out Collection",
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "metacritic": 73,
+   "rt": 91
   },
   "imdb_id": "tt22022452",
   "wikidata_id": "Q113877606",
@@ -38345,7 +38789,9 @@
   ],
   "collection": "Divergent Collection",
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 29,
+   "metacritic": 42
   },
   "imdb_id": "tt2908446",
   "wikidata_id": "Q16997069",
@@ -38574,7 +39020,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.5
+   "tmdb": 8.5,
+   "metacritic": 74,
+   "rt": 73,
+   "imdb": 8.7
   },
   "imdb_id": "tt0816692",
   "wikidata_id": "Q13417189",
@@ -38755,7 +39204,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.8
+   "tmdb": 5.8,
+   "rt": 71,
+   "metacritic": 69
   },
   "imdb_id": "tt2180411",
   "wikidata_id": "Q14847067",
@@ -38843,7 +39294,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 100,
+   "metacritic": 89,
+   "imdb": 8.0
   },
   "imdb_id": "tt0065889",
   "wikidata_id": "Q1299410",
@@ -39023,7 +39477,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 47,
+   "metacritic": 53
   },
   "imdb_id": "tt3715320",
   "wikidata_id": "Q17417520",
@@ -39231,7 +39687,9 @@
   ],
   "collection": "It Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 85,
+   "metacritic": 69
   },
   "imdb_id": "tt1396484",
   "wikidata_id": "Q25136484",
@@ -39386,7 +39844,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 44,
+   "metacritic": 48
   },
   "imdb_id": "tt4645368",
   "wikidata_id": "Q19885882",
@@ -39695,7 +40155,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 55,
+   "metacritic": 57
   },
   "imdb_id": "tt1205537",
   "wikidata_id": "Q902672",
@@ -39866,7 +40328,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 88,
+   "metacritic": 81
   },
   "imdb_id": "tt1619029",
   "wikidata_id": "Q22350767",
@@ -40057,7 +40521,9 @@
   ],
   "collection": "Jennifer's Body Collection",
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 46,
+   "metacritic": 47
   },
   "imdb_id": "tt1131734",
   "wikidata_id": "Q861640",
@@ -40210,7 +40676,9 @@
   ],
   "collection": "Saw Collection",
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 32,
+   "metacritic": 39
   },
   "imdb_id": "tt3348730",
   "wikidata_id": "Q15712110",
@@ -40308,7 +40776,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 30,
+   "rt": 26
   },
   "imdb_id": "tt0251160",
   "wikidata_id": "Q1141457",
@@ -40496,7 +40966,9 @@
   ],
   "collection": "John Wick Collection",
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 86,
+   "metacritic": 68
   },
   "imdb_id": "tt2911666",
   "wikidata_id": "Q15732802",
@@ -40708,7 +41180,10 @@
   ],
   "collection": "Joker Collection",
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "metacritic": 59,
+   "rt": 68,
+   "imdb": 8.3
   },
   "imdb_id": "tt7286456",
   "wikidata_id": "Q42759035",
@@ -40884,7 +41359,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 60,
+   "metacritic": 56
   },
   "imdb_id": "tt2446980",
   "wikidata_id": "Q19320969",
@@ -41056,7 +41533,9 @@
   ],
   "collection": "Jumanji Collection",
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "metacritic": 58,
+   "rt": 77
   },
   "imdb_id": "tt2283362",
   "wikidata_id": "Q20762680",
@@ -41232,7 +41711,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.5
+   "tmdb": 5.5,
+   "rt": 27,
+   "metacritic": 40,
+   "imdb": 5.3
   },
   "imdb_id": "tt1617661",
   "wikidata_id": "Q12125299",
@@ -41444,7 +41926,9 @@
   ],
   "collection": "Jurassic Park Collection",
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "metacritic": 59,
+   "rt": 72
   },
   "imdb_id": "tt0369610",
   "wikidata_id": "Q3512046",
@@ -41643,7 +42127,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 39,
+   "metacritic": 45
   },
   "imdb_id": "tt0974015",
   "wikidata_id": "Q20501835",
@@ -41730,7 +42216,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.7
+   "tmdb": 5.7,
+   "rt": 42
   },
   "imdb_id": "tt0116743",
   "wikidata_id": "Q1624299",
@@ -41850,7 +42337,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 98,
+   "imdb": 7.8,
+   "metacritic": 85
   },
   "imdb_id": "tt0097814",
   "wikidata_id": "Q196602",
@@ -42019,7 +42509,9 @@
   ],
   "collection": "Kill Bill Collection",
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 85,
+   "metacritic": 69
   },
   "imdb_id": "tt0266697",
   "wikidata_id": "Q165325",
@@ -42194,7 +42686,10 @@
   ],
   "collection": "Kill Bill Collection",
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 84,
+   "metacritic": 83,
+   "imdb": 8.0
   },
   "imdb_id": "tt0378194",
   "wikidata_id": "Q928019",
@@ -42398,7 +42893,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 89,
+   "rt": 93,
+   "imdb": 7.5
   },
   "imdb_id": "tt5537002",
   "wikidata_id": "Q66316924",
@@ -42580,7 +43078,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 31,
+   "metacritic": 41
   },
   "imdb_id": "tt1972591",
   "wikidata_id": "Q19569225",
@@ -42764,7 +43264,9 @@
   ],
   "collection": "Kingsman Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 51,
+   "metacritic": 44
   },
   "imdb_id": "tt4649466",
   "wikidata_id": "Q23780457",
@@ -42946,7 +43448,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 86,
+   "metacritic": 73
   },
   "imdb_id": "tt0373469",
   "wikidata_id": "Q1423695",
@@ -43056,7 +43560,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 95,
+   "metacritic": 65
   },
   "imdb_id": "tt4729430",
   "wikidata_id": "Q67208596",
@@ -43223,7 +43729,9 @@
   ],
   "collection": "Knives Out Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "metacritic": 82,
+   "rt": 97
   },
   "imdb_id": "tt8946378",
   "wikidata_id": "Q57982486",
@@ -43420,7 +43928,10 @@
   ],
   "collection": "Godzilla x Kong Collection",
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 75,
+   "metacritic": 62,
+   "imdb": 6.7
   },
   "imdb_id": "tt3731562",
   "wikidata_id": "Q21203766",
@@ -43590,7 +44101,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 89,
+   "metacritic": 77,
+   "imdb": 7.8
   },
   "imdb_id": "tt0079417",
   "wikidata_id": "Q193577",
@@ -43828,7 +44342,9 @@
   ],
   "collection": "Kung Fu Panda Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 74,
+   "rt": 87
   },
   "imdb_id": "tt0441773",
   "wikidata_id": "Q129193",
@@ -44023,7 +44539,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 91,
+   "metacritic": 94,
+   "imdb": 8.0
   },
   "imdb_id": "tt3783958",
   "wikidata_id": "Q20856802",
@@ -44240,7 +44759,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "metacritic": 38,
+   "rt": 26
   },
   "imdb_id": "tt34611082",
   "wikidata_id": "Q131760054",
@@ -44425,7 +44946,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 6
   },
   "imdb_id": "tt5533370",
   "wikidata_id": "Q54020736",
@@ -44703,7 +45225,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 26,
+   "metacritic": 34
   },
   "imdb_id": "tt1197624",
   "wikidata_id": "Q951071",
@@ -44867,7 +45391,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "metacritic": 58,
+   "rt": 67
   },
   "imdb_id": "tt1212450",
   "wikidata_id": "Q253901",
@@ -45023,7 +45549,9 @@
   ],
   "collection": "Texas Chainsaw Massacre Collection",
   "ratings": {
-   "tmdb": 5.6
+   "tmdb": 5.6,
+   "rt": 30,
+   "metacritic": 40
   },
   "imdb_id": "tt2620590",
   "wikidata_id": "Q20026854",
@@ -45202,7 +45730,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "metacritic": 55,
+   "rt": 60
   },
   "imdb_id": "tt3569230",
   "wikidata_id": "Q17182571",
@@ -45384,7 +45914,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 59,
+   "metacritic": 45
   },
   "imdb_id": "tt0110322",
   "wikidata_id": "Q913324",
@@ -45544,7 +46076,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 87
   },
   "imdb_id": "tt0071746",
   "wikidata_id": "Q1623002",
@@ -45831,7 +46364,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 70,
+   "metacritic": 63
   },
   "imdb_id": "tt1707386",
   "wikidata_id": "Q28234",
@@ -46117,7 +46652,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 84
   },
   "imdb_id": "tt4621872",
   "wikidata_id": "Q22340123",
@@ -46294,7 +46830,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 90,
+   "metacritic": 87
   },
   "imdb_id": "tt0443272",
   "wikidata_id": "Q32433",
@@ -46490,7 +47028,9 @@
   ],
   "collection": "The Wolverine Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 93,
+   "metacritic": 77
   },
   "imdb_id": "tt3315342",
   "wikidata_id": "Q24053263",
@@ -46673,7 +47213,9 @@
   ],
   "collection": "Has Fallen Collection",
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 28,
+   "metacritic": 28
   },
   "imdb_id": "tt3300542",
   "wikidata_id": "Q18350210",
@@ -46793,7 +47335,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 63
   },
   "imdb_id": "tt14575898",
   "wikidata_id": "Q113446859",
@@ -46901,7 +47444,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 40,
+   "metacritic": 51
   },
   "imdb_id": "tt3774694",
   "wikidata_id": "Q19829024",
@@ -47058,7 +47603,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 49,
+   "metacritic": 55
   },
   "imdb_id": "tt0758752",
   "wikidata_id": "Q733722",
@@ -47246,7 +47793,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 64,
+   "metacritic": 55
   },
   "imdb_id": "tt0314331",
   "wikidata_id": "Q190588",
@@ -47359,7 +47908,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "metacritic": 62,
+   "rt": 79
   },
   "imdb_id": "tt34384900",
   "wikidata_id": "Q136428318",
@@ -47479,7 +48030,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 0
   },
   "imdb_id": "tt6306400",
   "wikidata_id": "Q29391273",
@@ -47586,7 +48138,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 52,
+   "metacritic": 53
   },
   "imdb_id": "tt0425210",
   "wikidata_id": "Q684470",
@@ -47741,7 +48295,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 66,
+   "metacritic": 62
   },
   "imdb_id": "tt2872732",
   "wikidata_id": "Q15624215",
@@ -47870,7 +48426,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 80,
+   "metacritic": 71
   },
   "imdb_id": "tt2884018",
   "wikidata_id": "Q15934383",
@@ -48059,7 +48617,10 @@
   ],
   "collection": "Mad Max Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 97,
+   "metacritic": 90,
+   "imdb": 8.1
   },
   "imdb_id": "tt1392190",
   "wikidata_id": "Q1757288",
@@ -48438,7 +48999,8 @@
   ],
   "collection": "Madagascar Collection",
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 64
   },
   "imdb_id": "tt0479952",
   "wikidata_id": "Q188474",
@@ -48623,7 +49185,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 52,
+   "metacritic": 54
   },
   "imdb_id": "tt2870756",
   "wikidata_id": "Q14511869",
@@ -48809,7 +49373,9 @@
   ],
   "collection": "Maleficent Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 54,
+   "metacritic": 56
   },
   "imdb_id": "tt1587310",
   "wikidata_id": "Q172271",
@@ -48974,7 +49540,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 39,
+   "metacritic": 47
   },
   "imdb_id": "tt0328107",
   "wikidata_id": "Q258009",
@@ -49245,7 +49813,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 96,
+   "metacritic": 96,
+   "imdb": 7.8
   },
   "imdb_id": "tt4034228",
   "wikidata_id": "Q19864603",
@@ -49436,7 +50007,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "metacritic": 76,
+   "rt": 87
   },
   "imdb_id": "tt1615147",
   "wikidata_id": "Q624614",
@@ -49593,7 +50166,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 81,
+   "metacritic": 66
   },
   "imdb_id": "tt5301662",
   "wikidata_id": "Q22078078",
@@ -49745,7 +50320,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 87,
+   "metacritic": 75
   },
   "imdb_id": "tt4516162",
   "wikidata_id": "Q65939784",
@@ -49936,7 +50513,9 @@
   ],
   "collection": "The Maze Runner Collection",
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 48,
+   "metacritic": 43
   },
   "imdb_id": "tt4046784",
   "wikidata_id": "Q18359358",
@@ -50198,7 +50777,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 80,
+   "metacritic": 60
   },
   "imdb_id": "tt2097298",
   "wikidata_id": "Q16253025",
@@ -50391,7 +50972,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 54,
+   "metacritic": 51
   },
   "imdb_id": "tt2674426",
   "wikidata_id": "Q20735644",
@@ -50566,7 +51149,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 48,
+   "metacritic": 43
   },
   "imdb_id": "tt0119643",
   "wikidata_id": "Q676513",
@@ -50727,7 +51312,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 84,
+   "metacritic": 70
   },
   "imdb_id": "tt3013610",
   "wikidata_id": "Q19800919",
@@ -50867,7 +51454,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 74
   },
   "imdb_id": "tt0790770",
   "wikidata_id": "Q17383292",
@@ -51034,7 +51622,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 64
   },
   "imdb_id": "tt1647668",
   "wikidata_id": "Q15043347",
@@ -51197,7 +51786,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 90,
+   "metacritic": 86
   },
   "imdb_id": "tt0405159",
   "wikidata_id": "Q184255",
@@ -51394,7 +51985,9 @@
   ],
   "collection": "Minions Collection",
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "metacritic": 56,
+   "rt": 55
   },
   "imdb_id": "tt2293640",
   "wikidata_id": "Q13619743",
@@ -51589,7 +52182,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 59
   },
   "imdb_id": "tt0110527",
   "wikidata_id": "Q258204",
@@ -51807,7 +52401,9 @@
   ],
   "collection": "Mission: Impossible Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 94,
+   "metacritic": 75
   },
   "imdb_id": "tt2381249",
   "wikidata_id": "Q17548046",
@@ -51997,7 +52593,10 @@
   ],
   "collection": "Moana Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 81,
+   "rt": 95,
+   "imdb": 7.6
   },
   "imdb_id": "tt3521164",
   "wikidata_id": "Q18647981",
@@ -52262,7 +52861,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 88,
+   "metacritic": 74
   },
   "imdb_id": "tt3612616",
   "wikidata_id": "Q16395232",
@@ -52450,7 +53051,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 94,
+   "metacritic": 87,
+   "imdb": 7.6
   },
   "imdb_id": "tt1210166",
   "wikidata_id": "Q221820",
@@ -52627,7 +53231,8 @@
   ],
   "collection": "Monster Family Collection",
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 10
   },
   "imdb_id": "tt6572702",
   "wikidata_id": "Q38888554",
@@ -52799,7 +53404,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 75,
+   "metacritic": 68
   },
   "imdb_id": "tt0385880",
   "wikidata_id": "Q725842",
@@ -52988,7 +53595,9 @@
   ],
   "collection": "Monsters, Inc. Collection",
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 79,
+   "rt": 96
   },
   "imdb_id": "tt0198781",
   "wikidata_id": "Q187726",
@@ -53182,7 +53791,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 97,
+   "metacritic": 76
   },
   "imdb_id": "tt1935179",
   "wikidata_id": "Q3266461",
@@ -53356,7 +53967,9 @@
   ],
   "collection": "Hercule Poirot (Kenneth Branagh) Collection",
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 60,
+   "metacritic": 52
   },
   "imdb_id": "tt3402236",
   "wikidata_id": "Q27689100",
@@ -53529,7 +54142,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "metacritic": 83,
+   "rt": 93
   },
   "imdb_id": "tt0082783",
   "wikidata_id": "Q1344940",
@@ -53647,7 +54262,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 78
   },
   "imdb_id": "tt6264954",
   "wikidata_id": "Q50280772",
@@ -53737,7 +54353,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 98,
+   "metacritic": 97,
+   "imdb": 7.8
   },
   "imdb_id": "tt0097937",
   "wikidata_id": "Q746574",
@@ -53923,7 +54542,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 99,
+   "metacritic": 85
   },
   "imdb_id": "tt2321405",
   "wikidata_id": "Q19608844",
@@ -54131,7 +54752,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 89
   },
   "imdb_id": "tt3319018",
   "wikidata_id": "Q19999690",
@@ -54351,7 +54973,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 93
   },
   "imdb_id": "tt4698584",
   "wikidata_id": "Q23924670",
@@ -54529,7 +55152,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 95,
+   "metacritic": 76
   },
   "imdb_id": "tt2872718",
   "wikidata_id": "Q15154975",
@@ -54734,7 +55359,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 93,
+   "metacritic": 92,
+   "imdb": 8.2
   },
   "imdb_id": "tt0477348",
   "wikidata_id": "Q183081",
@@ -54937,7 +55565,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.7
+   "tmdb": 5.7,
+   "rt": 75,
+   "metacritic": 68
   },
   "imdb_id": "tt1959490",
   "wikidata_id": "Q286868",
@@ -55112,7 +55742,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 74,
+   "metacritic": 67
   },
   "imdb_id": "tt4550098",
   "wikidata_id": "Q21527905",
@@ -55285,7 +55917,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 84,
+   "metacritic": 78
   },
   "imdb_id": "tt5040012",
   "wikidata_id": "Q116361132",
@@ -55467,7 +56101,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 84,
+   "metacritic": 68
   },
   "imdb_id": "tt0125439",
   "wikidata_id": "Q200672",
@@ -55654,7 +56290,9 @@
   ],
   "collection": "Now You See Me Collection",
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 61,
+   "metacritic": 50
   },
   "imdb_id": "tt4712810",
   "wikidata_id": "Q65146722",
@@ -55849,7 +56487,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 72,
+   "metacritic": 61
   },
   "imdb_id": "tt29567915",
   "wikidata_id": "Q124393313",
@@ -55992,7 +56632,8 @@
   ],
   "collection": "Nymphomaniac Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 76
   },
   "imdb_id": "tt1937390",
   "wikidata_id": "Q21468403",
@@ -56161,7 +56802,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "imdb": 7.8,
+   "metacritic": 77,
+   "rt": 93
   },
   "imdb_id": "tt37287335",
   "wikidata_id": "Q136163067",
@@ -56390,7 +57034,9 @@
   ],
   "collection": "Ocean's Collection",
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 55,
+   "metacritic": 58
   },
   "imdb_id": "tt0349903",
   "wikidata_id": "Q504053",
@@ -56712,7 +57358,9 @@
   ],
   "collection": "Once Upon a Time in... Hollywood Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 85,
+   "metacritic": 84
   },
   "imdb_id": "tt7131622",
   "wikidata_id": "Q47300912",
@@ -56920,7 +57568,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "imdb": 7.9,
+   "rt": 94,
+   "metacritic": 95
   },
   "imdb_id": "tt30144839",
   "wikidata_id": "Q117085614",
@@ -57073,7 +57724,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "rt": 93,
+   "metacritic": 84,
+   "imdb": 8.6
   },
   "imdb_id": "tt0073486",
   "wikidata_id": "Q171669",
@@ -57245,7 +57899,9 @@
   ],
   "collection": "101 Dalmatians (Animated) Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 83,
+   "rt": 98
   },
   "imdb_id": "tt0055254",
   "wikidata_id": "Q165512",
@@ -57652,7 +58308,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 54
   },
   "imdb_id": "tt0110737",
   "wikidata_id": "Q1540554",
@@ -57823,7 +58480,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "metacritic": 90,
+   "rt": 93,
+   "imdb": 8.2
   },
   "imdb_id": "tt15398776",
   "wikidata_id": "Q108839994",
@@ -58028,7 +58688,9 @@
   ],
   "collection": "Ouija Collection",
   "ratings": {
-   "tmdb": 5.1
+   "tmdb": 5.1,
+   "rt": 6,
+   "metacritic": 38
   },
   "imdb_id": "tt1204977",
   "wikidata_id": "Q16253888",
@@ -58137,7 +58799,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "imdb": 6.7,
+   "rt": 69,
+   "metacritic": 53
   },
   "imdb_id": "tt34685692",
   "wikidata_id": "Q131290710",
@@ -58437,7 +59102,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 26,
+   "metacritic": 36
   },
   "imdb_id": "tt3332064",
   "wikidata_id": "Q15713892",
@@ -58600,7 +59267,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 22,
+   "metacritic": 26
   },
   "imdb_id": "tt0129290",
   "wikidata_id": "Q782822",
@@ -58745,7 +59414,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 96,
+   "metacritic": 90,
+   "imdb": 7.3
   },
   "imdb_id": "tt5247022",
   "wikidata_id": "Q23817035",
@@ -58866,7 +59538,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 40,
+   "rt": 39
   },
   "imdb_id": "tt0223897",
   "wikidata_id": "Q467248",
@@ -59127,7 +59801,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 33,
+   "metacritic": 39
   },
   "imdb_id": "tt0995868",
   "wikidata_id": "Q15141749",
@@ -59329,7 +60005,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "metacritic": 53,
+   "rt": 74
   },
   "imdb_id": "tt1911658",
   "wikidata_id": "Q15616479",
@@ -59528,7 +60206,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 96,
+   "metacritic": 80
   },
   "imdb_id": "tt27503384",
   "wikidata_id": "Q117663112",
@@ -59705,7 +60385,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 79
   },
   "imdb_id": "tt4901306",
   "wikidata_id": "Q22078244",
@@ -59869,7 +60550,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 81,
+   "metacritic": 77,
+   "imdb": 6.1
   },
   "imdb_id": "tt4714782",
   "wikidata_id": "Q23823461",
@@ -60054,7 +60738,9 @@
   ],
   "collection": "Pirates of the Caribbean Collection",
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 30,
+   "metacritic": 39
   },
   "imdb_id": "tt1790809",
   "wikidata_id": "Q10350033",
@@ -60247,7 +60933,9 @@
   ],
   "collection": "Pirates of the Caribbean Collection",
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 33,
+   "metacritic": 45
   },
   "imdb_id": "tt1298650",
   "wikidata_id": "Q183555",
@@ -60443,7 +61131,9 @@
   ],
   "collection": "Pitch Perfect Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 81,
+   "metacritic": 66
   },
   "imdb_id": "tt1981677",
   "wikidata_id": "Q137584",
@@ -60576,7 +61266,8 @@
   ],
   "collection": "Pokémon (Alternate Continuity) Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 33
   },
   "imdb_id": "tt6595896",
   "wikidata_id": "Q28016163",
@@ -60753,7 +61444,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "rt": 97,
+   "metacritic": 95,
+   "imdb": 8.0
   },
   "imdb_id": "tt8613070",
   "wikidata_id": "Q63246568",
@@ -60939,7 +61633,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 66,
+   "metacritic": 51
   },
   "imdb_id": "tt0100405",
   "wikidata_id": "Q207954",
@@ -61109,7 +61805,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 92,
+   "metacritic": 79
   },
   "imdb_id": "tt3169706",
   "wikidata_id": "Q16937096",
@@ -61389,7 +62087,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 77,
+   "metacritic": 47,
+   "imdb": 7.7
   },
   "imdb_id": "tt0117381",
   "wikidata_id": "Q822057",
@@ -61521,7 +62222,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 50,
+   "metacritic": 58
   },
   "imdb_id": "tt0387514",
   "wikidata_id": "Q1123917",
@@ -61617,7 +62320,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "metacritic": 68,
+   "rt": 86
   },
   "imdb_id": "tt34206385",
   "wikidata_id": "Q133273688",
@@ -61769,7 +62474,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "rt": 81,
+   "metacritic": 70,
+   "imdb": 8.2
   },
   "imdb_id": "tt1392214",
   "wikidata_id": "Q3404003",
@@ -62067,7 +62775,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.5
+   "tmdb": 8.5,
+   "metacritic": 95,
+   "rt": 92,
+   "imdb": 8.8
   },
   "imdb_id": "tt0110912",
   "wikidata_id": "Q104123",
@@ -62194,7 +62905,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 74,
+   "metacritic": 61
   },
   "imdb_id": "tt0117438",
   "wikidata_id": "Q752362",
@@ -62385,7 +63098,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 96,
+   "imdb": 8.1,
+   "rt": 96
   },
   "imdb_id": "tt0382932",
   "wikidata_id": "Q170035",
@@ -62563,7 +63279,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 79,
+   "metacritic": 73
   },
   "imdb_id": "tt0350258",
   "wikidata_id": "Q797242",
@@ -62872,7 +63590,9 @@
   ],
   "collection": "The Hannibal Lecter Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 69,
+   "metacritic": 60
   },
   "imdb_id": "tt0289765",
   "wikidata_id": "Q9125658",
@@ -63030,7 +63750,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 26,
+   "metacritic": 40
   },
   "imdb_id": "tt1403981",
   "wikidata_id": "Q632680",
@@ -63194,7 +63916,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 48,
+   "rt": 71
   },
   "imdb_id": "tt0210945",
   "wikidata_id": "Q117696",
@@ -63337,7 +64061,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.6
+   "tmdb": 5.6,
+   "metacritic": 33,
+   "rt": 11
   },
   "imdb_id": "tt4106376",
   "wikidata_id": "Q19897965",
@@ -63433,7 +64159,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 14,
+   "metacritic": 23
   },
   "imdb_id": "tt2948790",
   "wikidata_id": "Q20022655",
@@ -63583,7 +64311,9 @@
   ],
   "collection": "Road House (Remake) Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 60,
+   "metacritic": 57
   },
   "imdb_id": "tt3359350",
   "wikidata_id": "Q113630174",
@@ -63698,7 +64428,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 92
   },
   "imdb_id": "tt3447590",
   "wikidata_id": "Q111950437",
@@ -63798,7 +64529,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "metacritic": 61
   },
   "imdb_id": "tt10740926",
   "wikidata_id": "Q120375703",
@@ -63980,7 +64712,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 57,
+   "rt": 57
   },
   "imdb_id": "tt0070608",
   "wikidata_id": "Q19090",
@@ -64138,7 +64872,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "metacritic": 52,
+   "rt": 50
   },
   "imdb_id": "tt1234721",
   "wikidata_id": "Q864518",
@@ -64300,7 +65036,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 84,
+   "metacritic": 65,
+   "imdb": 7.8
   },
   "imdb_id": "tt3748528",
   "wikidata_id": "Q19590955",
@@ -64476,7 +65215,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "metacritic": 67,
+   "rt": 70
   },
   "imdb_id": "tt0122690",
   "wikidata_id": "Q751401",
@@ -64658,7 +65399,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 87,
+   "metacritic": 66
   },
   "imdb_id": "tt4627382",
   "wikidata_id": "Q130742503",
@@ -64826,7 +65569,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 93,
+   "metacritic": 86
   },
   "imdb_id": "tt3170832",
   "wikidata_id": "Q18703032",
@@ -65007,7 +65752,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 88,
+   "metacritic": 67
   },
   "imdb_id": "tt8633478",
   "wikidata_id": "Q60737911",
@@ -65269,7 +66016,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 89,
+   "metacritic": 74
   },
   "imdb_id": "tt1979320",
   "wikidata_id": "Q1768437",
@@ -65412,7 +66161,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "metacritic": 41,
+   "rt": 37
   },
   "imdb_id": "tt0318649",
   "wikidata_id": "Q1331014",
@@ -65572,7 +66323,9 @@
   ],
   "collection": "Scary Movie Collection",
   "ratings": {
-   "tmdb": 5.5
+   "tmdb": 5.5,
+   "metacritic": 40,
+   "rt": 34
   },
   "imdb_id": "tt0362120",
   "wikidata_id": "Q1055299",
@@ -65736,7 +66489,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "metacritic": 57,
+   "rt": 82
   },
   "imdb_id": "tt0105323",
   "wikidata_id": "Q321561",
@@ -65950,7 +66705,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.6
+   "tmdb": 8.6,
+   "metacritic": 95,
+   "rt": 98,
+   "imdb": 9.0
   },
   "imdb_id": "tt0108052",
   "wikidata_id": "Q483941",
@@ -66174,7 +66932,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "rt": 84,
+   "metacritic": 65
   },
   "imdb_id": "tt0114369",
   "wikidata_id": "Q190908",
@@ -66332,7 +67092,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 77,
+   "metacritic": 63
   },
   "imdb_id": "tt0274812",
   "wikidata_id": "Q742195",
@@ -66506,7 +67268,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 27,
+   "metacritic": 36
   },
   "imdb_id": "tt0814314",
   "wikidata_id": "Q635924",
@@ -66785,7 +67549,9 @@
   ],
   "collection": "Shaft (Reboot) Collection",
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 67,
+   "metacritic": 50
   },
   "imdb_id": "tt0162650",
   "wikidata_id": "Q917312",
@@ -67099,7 +67865,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 58,
+   "metacritic": 46
   },
   "imdb_id": "tt0815236",
   "wikidata_id": "Q140009",
@@ -67300,7 +68068,9 @@
   ],
   "collection": "Sherlock Holmes Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 59,
+   "metacritic": 48
   },
   "imdb_id": "tt1515091",
   "wikidata_id": "Q243643",
@@ -67408,7 +68178,9 @@
   ],
   "collection": "Showgirls Collection",
   "ratings": {
-   "tmdb": 5.6
+   "tmdb": 5.6,
+   "rt": 23,
+   "metacritic": 25
   },
   "imdb_id": "tt0114436",
   "wikidata_id": "Q532264",
@@ -67633,7 +68405,9 @@
   ],
   "collection": "Shrek Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "metacritic": 84,
+   "rt": 89
   },
   "imdb_id": "tt0126029",
   "wikidata_id": "Q483815",
@@ -67865,7 +68639,9 @@
   ],
   "collection": "Shrek Collection",
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "metacritic": 58,
+   "rt": 41
   },
   "imdb_id": "tt0413267",
   "wikidata_id": "Q486588",
@@ -68040,7 +68816,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 68,
+   "metacritic": 63
   },
   "imdb_id": "tt1130884",
   "wikidata_id": "Q210364",
@@ -68208,7 +68986,10 @@
   ],
   "collection": "Sicario Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 92,
+   "metacritic": 82,
+   "imdb": 7.7
   },
   "imdb_id": "tt3397884",
   "wikidata_id": "Q17337292",
@@ -68392,7 +69173,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 92,
+   "metacritic": 81
   },
   "imdb_id": "tt1045658",
   "wikidata_id": "Q116845",
@@ -68598,7 +69381,9 @@
   ],
   "collection": "Sin City Collection",
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 43,
+   "metacritic": 46
   },
   "imdb_id": "tt0458481",
   "wikidata_id": "Q1653396",
@@ -68778,7 +69563,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "metacritic": 48,
+   "rt": 46
   },
   "imdb_id": "tt0165982",
   "wikidata_id": "Q1043425",
@@ -68926,7 +69713,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 95,
+   "metacritic": 79
   },
   "imdb_id": "tt3544112",
   "wikidata_id": "Q21819857",
@@ -69141,7 +69930,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "metacritic": 59,
+   "rt": 66
   },
   "imdb_id": "tt0120148",
   "wikidata_id": "Q470624",
@@ -69283,7 +70074,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 61,
+   "metacritic": 58
   },
   "imdb_id": "tt3774114",
   "wikidata_id": "Q19315473",
@@ -69455,7 +70248,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 94,
+   "metacritic": 84
   },
   "imdb_id": "tt1706620",
   "wikidata_id": "Q492908",
@@ -69611,7 +70406,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "metacritic": 83,
+   "rt": 95
   },
   "imdb_id": "tt2948372",
   "wikidata_id": "Q64744044",
@@ -69781,7 +70578,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 83,
+   "metacritic": 66
   },
   "imdb_id": "tt27534307",
   "wikidata_id": "Q119064873",
@@ -69968,7 +70767,10 @@
   ],
   "collection": "James Bond Collection",
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 63,
+   "metacritic": 60,
+   "imdb": 6.8
   },
   "imdb_id": "tt2379713",
   "wikidata_id": "Q18602670",
@@ -70227,7 +71029,9 @@
   ],
   "collection": "Spider-Man (MCU) Collection",
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "metacritic": 66,
+   "rt": 90
   },
   "imdb_id": "tt22084616",
   "wikidata_id": "Q113244935",
@@ -70417,7 +71221,9 @@
   ],
   "collection": "Spider-Man (MCU) Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 73,
+   "rt": 92
   },
   "imdb_id": "tt2250912",
   "wikidata_id": "Q23010088",
@@ -70609,7 +71415,9 @@
   ],
   "collection": "Spider-Man (MCU) Collection",
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 71,
+   "rt": 93
   },
   "imdb_id": "tt10872600",
   "wikidata_id": "Q68934496",
@@ -70775,7 +71583,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 84,
+   "metacritic": 73
   },
   "imdb_id": "tt33247023",
   "wikidata_id": "Q131004938",
@@ -70950,7 +71760,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 97,
+   "metacritic": 93,
+   "imdb": 8.1
   },
   "imdb_id": "tt1895587",
   "wikidata_id": "Q18154496",
@@ -71097,7 +71910,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 36,
+   "metacritic": 41
   },
   "imdb_id": "tt1389096",
   "wikidata_id": "Q891678",
@@ -71262,7 +72077,10 @@
   ],
   "collection": "Star Wars Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 80,
+   "imdb": 7.7,
+   "rt": 93
   },
   "imdb_id": "tt2488496",
   "wikidata_id": "Q6074",
@@ -71452,7 +72270,10 @@
   ],
   "collection": "Star Wars Collection",
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "imdb": 6.8,
+   "metacritic": 84,
+   "rt": 91
   },
   "imdb_id": "tt2527336",
   "wikidata_id": "Q18486021",
@@ -71604,7 +72425,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 85,
+   "metacritic": 72
   },
   "imdb_id": "tt3316960",
   "wikidata_id": "Q16354843",
@@ -71769,7 +72592,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.6
+   "tmdb": 5.6,
+   "rt": 13,
+   "metacritic": 37
   },
   "imdb_id": "tt0117765",
   "wikidata_id": "Q1141460",
@@ -71931,7 +72756,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 90,
+   "metacritic": 76
   },
   "imdb_id": "tt3881784",
   "wikidata_id": "Q25136465",
@@ -72087,7 +72914,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 28,
+   "metacritic": 42
   },
   "imdb_id": "tt0491175",
   "wikidata_id": "Q25646568",
@@ -72239,7 +73068,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 90
   },
   "imdb_id": "tt4025514",
   "wikidata_id": "Q21187930",
@@ -72690,7 +73520,9 @@
   ],
   "collection": "Suicide Squad Collection",
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 26,
+   "metacritic": 40
   },
   "imdb_id": "tt1386697",
   "wikidata_id": "Q18604504",
@@ -72884,7 +73716,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 74,
+   "rt": 85
   },
   "imdb_id": "tt3263904",
   "wikidata_id": "Q21062112",
@@ -73185,7 +74019,9 @@
   ],
   "collection": "Superman (DCU) Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 68,
+   "rt": 83
   },
   "imdb_id": "tt5950044",
   "wikidata_id": "Q116547790",
@@ -73302,7 +74138,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 79,
+   "metacritic": 66
   },
   "imdb_id": "tt13207508",
   "wikidata_id": "Q104860449",
@@ -73450,7 +74288,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 15,
+   "metacritic": 27
   },
   "imdb_id": "tt0230838",
   "wikidata_id": "Q325575",
@@ -73673,7 +74513,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 83,
+   "metacritic": 72
   },
   "imdb_id": "tt3278330",
   "wikidata_id": "Q19587078",
@@ -73862,7 +74704,9 @@
   ],
   "collection": "Teenage Mutant Ninja Turtles (Remake) Collection",
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "metacritic": 31,
+   "rt": 21
   },
   "imdb_id": "tt1291150",
   "wikidata_id": "Q9653404",
@@ -74095,7 +74939,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 69,
+   "metacritic": 69,
+   "imdb": 7.3
   },
   "imdb_id": "tt6723592",
   "wikidata_id": "Q63985561",
@@ -74291,7 +75138,9 @@
   ],
   "collection": "The Terminator Collection",
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 26,
+   "metacritic": 38
   },
   "imdb_id": "tt1340138",
   "wikidata_id": "Q15140437",
@@ -74394,7 +75243,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 71,
+   "rt": 86
   },
   "imdb_id": "tt0427944",
   "wikidata_id": "Q840872",
@@ -74713,7 +75564,9 @@
   ],
   "collection": "The Accountant Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 53,
+   "metacritic": 51
   },
   "imdb_id": "tt2140479",
   "wikidata_id": "Q18883455",
@@ -74975,7 +75828,9 @@
   ],
   "collection": "The Amazing Spider-Man Collection",
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 50,
+   "metacritic": 53
   },
   "imdb_id": "tt1872181",
   "wikidata_id": "Q4254026",
@@ -75105,7 +75960,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.6
+   "tmdb": 5.6,
+   "rt": 9,
+   "metacritic": 21
   },
   "imdb_id": "tt1294970",
   "wikidata_id": "Q7713813",
@@ -75256,7 +76113,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 80,
+   "metacritic": 82
   },
   "imdb_id": "tt3508840",
   "wikidata_id": "Q15831713",
@@ -75437,7 +76296,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "metacritic": 68,
+   "rt": 76
   },
   "imdb_id": "tt0443680",
   "wikidata_id": "Q388950",
@@ -75555,7 +76416,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.6
+   "tmdb": 5.6,
+   "rt": 33
   },
   "imdb_id": "tt5034474",
   "wikidata_id": "Q23939762",
@@ -75706,7 +76568,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 86,
+   "metacritic": 77
   },
   "imdb_id": "tt0338751",
   "wikidata_id": "Q201924",
@@ -75865,7 +76729,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 79,
+   "metacritic": 59
   },
   "imdb_id": "tt6285944",
   "wikidata_id": "Q60737560",
@@ -76075,7 +76941,9 @@
   ],
   "collection": "The Batman Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 72,
+   "rt": 85
   },
   "imdb_id": "tt1877830",
   "wikidata_id": "Q61117344",
@@ -76306,7 +77174,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 94,
+   "metacritic": 89,
+   "imdb": 8.4
   },
   "imdb_id": "tt0346336",
   "wikidata_id": "Q1217941",
@@ -76482,7 +77353,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "imdb": 7.2,
+   "rt": 74,
+   "metacritic": 66
   },
   "imdb_id": "tt3691740",
   "wikidata_id": "Q19689203",
@@ -76747,7 +77621,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "metacritic": 71,
+   "rt": 79
   },
   "imdb_id": "tt0118715",
   "wikidata_id": "Q337078",
@@ -76934,7 +77810,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 81,
+   "rt": 89,
+   "imdb": 7.8
   },
   "imdb_id": "tt1596363",
   "wikidata_id": "Q19850715",
@@ -77118,7 +77997,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 98,
+   "metacritic": 86
   },
   "imdb_id": "tt5462602",
   "wikidata_id": "Q24901880",
@@ -77251,7 +78132,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 73,
+   "metacritic": 57
   },
   "imdb_id": "tt0926380",
   "wikidata_id": "Q1680405",
@@ -77361,7 +78244,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 57,
+   "metacritic": 54
   },
   "imdb_id": "tt1856080",
   "wikidata_id": "Q111528279",
@@ -77643,7 +78528,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 25,
+   "metacritic": 39
   },
   "imdb_id": "tt1488555",
   "wikidata_id": "Q1574364",
@@ -77773,7 +78660,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 100,
+   "rt": 98,
+   "imdb": 7.9
   },
   "imdb_id": "tt0065571",
   "wikidata_id": "Q1198812",
@@ -78185,7 +79075,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 71,
+   "metacritic": 70
   },
   "imdb_id": "tt0421715",
   "wikidata_id": "Q183239",
@@ -78415,7 +79307,10 @@
   ],
   "collection": "The Dark Knight Collection",
   "ratings": {
-   "tmdb": 8.5
+   "tmdb": 8.5,
+   "metacritic": 85,
+   "imdb": 9.1,
+   "rt": 94
   },
   "imdb_id": "tt0468569",
   "wikidata_id": "Q163872",
@@ -78641,7 +79536,9 @@
   ],
   "collection": "The Dark Knight Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 87,
+   "metacritic": 78
   },
   "imdb_id": "tt1345836",
   "wikidata_id": "Q189330",
@@ -78756,7 +79653,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 65,
+   "metacritic": 55
   },
   "imdb_id": "tt7395114",
   "wikidata_id": "Q61927376",
@@ -78839,7 +79738,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "metacritic": 38,
+   "rt": 31
   },
   "imdb_id": "tt2401715",
   "wikidata_id": "Q14640729",
@@ -79039,7 +79940,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 56,
+   "metacritic": 58
   },
   "imdb_id": "tt1645170",
   "wikidata_id": "Q464964",
@@ -79175,7 +80078,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 100
   },
   "imdb_id": "tt4562518",
   "wikidata_id": "Q18674502",
@@ -79343,7 +80247,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 94,
+   "metacritic": 77
   },
   "imdb_id": "tt1878870",
   "wikidata_id": "Q21925075",
@@ -79530,7 +80436,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "rt": 92,
+   "metacritic": 78
   },
   "imdb_id": "tt0080678",
   "wikidata_id": "Q272860",
@@ -79720,7 +80628,10 @@
   ],
   "collection": "The Emperor's New Groove Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 86,
+   "metacritic": 70,
+   "imdb": 7.4
   },
   "imdb_id": "tt0120917",
   "wikidata_id": "Q223163",
@@ -79921,7 +80832,9 @@
   ],
   "collection": "The Equalizer Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 61,
+   "metacritic": 57
   },
   "imdb_id": "tt0455944",
   "wikidata_id": "Q13562643",
@@ -80113,7 +81026,9 @@
   ],
   "collection": "The Equalizer Collection",
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 52,
+   "metacritic": 50
   },
   "imdb_id": "tt3766354",
   "wikidata_id": "Q41493467",
@@ -80357,7 +81272,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 86,
+   "metacritic": 65
   },
   "imdb_id": "tt10676052",
   "wikidata_id": "Q105105219",
@@ -80568,7 +81485,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "rt": 98,
+   "metacritic": 88,
+   "imdb": 8.2
   },
   "imdb_id": "tt10272386",
   "wikidata_id": "Q65066669",
@@ -80714,7 +81634,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 91,
+   "metacritic": 79
   },
   "imdb_id": "tt0964517",
   "wikidata_id": "Q323472",
@@ -80929,7 +81851,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 76,
+   "metacritic": 58
   },
   "imdb_id": "tt0106918",
   "wikidata_id": "Q821692",
@@ -81094,7 +82018,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 67,
+   "rt": 84
   },
   "imdb_id": "tt0101889",
   "wikidata_id": "Q466297",
@@ -81184,7 +82110,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 50,
+   "metacritic": 49
   },
   "imdb_id": "tt0472268",
   "wikidata_id": "Q835563",
@@ -81346,7 +82274,9 @@
   ],
   "collection": "The Fox and the Hound Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 75,
+   "metacritic": 65
   },
   "imdb_id": "tt0082406",
   "wikidata_id": "Q40302",
@@ -81466,7 +82396,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 83
   },
   "imdb_id": "tt6690004",
   "wikidata_id": "Q55599169",
@@ -81638,7 +82569,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 44,
+   "metacritic": 55,
+   "imdb": 6.0
   },
   "imdb_id": "tt2039393",
   "wikidata_id": "Q15706898",
@@ -81814,7 +82748,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 51,
+   "rt": 75
   },
   "imdb_id": "tt8367814",
   "wikidata_id": "Q60614686",
@@ -82001,7 +82937,10 @@
   ],
   "collection": "The Godfather Collection",
   "ratings": {
-   "tmdb": 8.7
+   "tmdb": 8.7,
+   "rt": 97,
+   "metacritic": 100,
+   "imdb": 9.2
   },
   "imdb_id": "tt0068646",
   "wikidata_id": "Q47703",
@@ -82512,7 +83451,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 87,
+   "metacritic": 83,
+   "imdb": 8.0
   },
   "imdb_id": "tt0061722",
   "wikidata_id": "Q217627",
@@ -82703,7 +83645,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "metacritic": 88,
+   "rt": 92,
+   "imdb": 8.1
   },
   "imdb_id": "tt2278388",
   "wikidata_id": "Q3521099",
@@ -83008,7 +83953,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 91,
+   "metacritic": 86
   },
   "imdb_id": "tt2358891",
   "wikidata_id": "Q6379279",
@@ -83252,7 +84199,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 42,
+   "metacritic": 39
   },
   "imdb_id": "tt10268488",
   "wikidata_id": "Q108760444",
@@ -83409,7 +84358,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 63,
+   "metacritic": 55
   },
   "imdb_id": "tt0388980",
   "wikidata_id": "Q1171320",
@@ -83522,7 +84473,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 74,
+   "metacritic": 63
   },
   "imdb_id": "tt9421570",
   "wikidata_id": "Q101666960",
@@ -83628,7 +84581,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 83,
+   "metacritic": 76
   },
   "imdb_id": "tt12680684",
   "wikidata_id": "Q104856751",
@@ -83767,7 +84722,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "metacritic": 85,
+   "rt": 96
   },
   "imdb_id": "tt4016934",
   "wikidata_id": "Q20444585",
@@ -83983,7 +84940,10 @@
   ],
   "collection": "The Hangover Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 79,
+   "metacritic": 73,
+   "imdb": 7.7
   },
   "imdb_id": "tt1119646",
   "wikidata_id": "Q219315",
@@ -84147,7 +85107,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 74,
+   "metacritic": 68
   },
   "imdb_id": "tt3460252",
   "wikidata_id": "Q18225084",
@@ -84324,7 +85286,9 @@
   ],
   "collection": "The Hitman's Bodyguard Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 44,
+   "metacritic": 47
   },
   "imdb_id": "tt1959563",
   "wikidata_id": "Q23796644",
@@ -84537,7 +85501,10 @@
   ],
   "collection": "The Hobbit Collection",
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 59,
+   "rt": 59,
+   "imdb": 7.4
   },
   "imdb_id": "tt2310332",
   "wikidata_id": "Q919649",
@@ -84766,7 +85733,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 50,
+   "metacritic": 52
   },
   "imdb_id": "tt0457939",
   "wikidata_id": "Q478748",
@@ -84900,7 +85869,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 58
   },
   "imdb_id": "tt6866224",
   "wikidata_id": "Q49001848",
@@ -85084,7 +86054,9 @@
   ],
   "collection": "The Hunger Games Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 84,
+   "metacritic": 68
   },
   "imdb_id": "tt1392170",
   "wikidata_id": "Q212965",
@@ -85272,7 +86244,9 @@
   ],
   "collection": "The Hunger Games Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 90,
+   "metacritic": 76
   },
   "imdb_id": "tt1951264",
   "wikidata_id": "Q574583",
@@ -85448,7 +86422,9 @@
   ],
   "collection": "The Hunger Games Collection",
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 70,
+   "metacritic": 64
   },
   "imdb_id": "tt1951265",
   "wikidata_id": "Q4142083",
@@ -85619,7 +86595,9 @@
   ],
   "collection": "The Hunger Games Collection",
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 70,
+   "metacritic": 65
   },
   "imdb_id": "tt1951266",
   "wikidata_id": "Q10307713",
@@ -85715,7 +86693,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 64,
+   "metacritic": 65
   },
   "imdb_id": "tt1054606",
   "wikidata_id": "Q578344",
@@ -85901,7 +86881,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "metacritic": 71,
+   "rt": 90
   },
   "imdb_id": "tt2084970",
   "wikidata_id": "Q14918344",
@@ -86088,7 +87070,10 @@
   ],
   "collection": "The Incredibles Collection",
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 90,
+   "imdb": 8.0,
+   "rt": 97
   },
   "imdb_id": "tt0317705",
   "wikidata_id": "Q213326",
@@ -86237,7 +87222,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 72,
+   "metacritic": 66
   },
   "imdb_id": "tt1355631",
   "wikidata_id": "Q19874547",
@@ -86518,7 +87505,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 82,
+   "rt": 95
   },
   "imdb_id": "tt14173636",
   "wikidata_id": "Q134083296",
@@ -86705,7 +87694,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 48,
+   "rt": 49
   },
   "imdb_id": "tt1872194",
   "wikidata_id": "Q13573278",
@@ -86881,7 +87872,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "metacritic": 77,
+   "rt": 94
   },
   "imdb_id": "tt3040964",
   "wikidata_id": "Q16857406",
@@ -86975,7 +87968,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "metacritic": 76,
+   "rt": 91
   },
   "imdb_id": "tt0087553",
   "wikidata_id": "Q494582",
@@ -87191,7 +88186,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 65,
+   "metacritic": 55
   },
   "imdb_id": "tt0325710",
   "wikidata_id": "Q207130",
@@ -87314,7 +88311,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "rt": 56,
+   "metacritic": 58
   },
   "imdb_id": "tt0120731",
   "wikidata_id": "Q1146711",
@@ -87418,7 +88417,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "metacritic": 47,
+   "rt": 43
   },
   "imdb_id": "tt0146984",
   "wikidata_id": "Q1141877",
@@ -87607,7 +88608,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 35,
+   "metacritic": 44
   },
   "imdb_id": "tt0918940",
   "wikidata_id": "Q17361809",
@@ -87797,7 +88800,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "metacritic": 75,
+   "rt": 89
   },
   "imdb_id": "tt4116284",
   "wikidata_id": "Q23013169",
@@ -87997,7 +89002,9 @@
   ],
   "collection": "The Lego Movie Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 83,
+   "rt": 96
   },
   "imdb_id": "tt1490017",
   "wikidata_id": "Q2608065",
@@ -88153,7 +89160,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 19,
+   "metacritic": 31
   },
   "imdb_id": "tt0289992",
   "wikidata_id": "Q591175",
@@ -88293,7 +89302,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 70,
+   "rt": 92
   },
   "imdb_id": "tt1754656",
   "wikidata_id": "Q16386722",
@@ -88455,7 +89466,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 87,
+   "metacritic": 82,
+   "imdb": 7.1
   },
   "imdb_id": "tt3464902",
   "wikidata_id": "Q16996794",
@@ -88639,7 +89653,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 88,
+   "metacritic": 71
   },
   "imdb_id": "tt10374610",
   "wikidata_id": "Q126511469",
@@ -88949,7 +89965,10 @@
   ],
   "collection": "The Lord of the Rings Collection",
   "ratings": {
-   "tmdb": 8.5
+   "tmdb": 8.5,
+   "metacritic": 92,
+   "rt": 91,
+   "imdb": 8.9
   },
   "imdb_id": "tt0120737",
   "wikidata_id": "Q127367",
@@ -89128,7 +90147,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 64,
+   "metacritic": 54
   },
   "imdb_id": "tt2404435",
   "wikidata_id": "Q19983487",
@@ -89247,7 +90268,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 82
   },
   "imdb_id": "tt0104802",
   "wikidata_id": "Q1888182",
@@ -89438,7 +90460,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 68,
+   "metacritic": 56
   },
   "imdb_id": "tt1638355",
   "wikidata_id": "Q14488725",
@@ -89622,7 +90646,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 91,
+   "metacritic": 80
   },
   "imdb_id": "tt3659388",
   "wikidata_id": "Q18547944",
@@ -89816,7 +90842,9 @@
   ],
   "collection": "The Mask Collection",
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "metacritic": 59,
+   "rt": 83
   },
   "imdb_id": "tt0110475",
   "wikidata_id": "Q219421",
@@ -90042,7 +91070,10 @@
   ],
   "collection": "The Matrix Collection",
   "ratings": {
-   "tmdb": 8.3
+   "tmdb": 8.3,
+   "rt": 83,
+   "metacritic": 73,
+   "imdb": 8.7
   },
   "imdb_id": "tt0133093",
   "wikidata_id": "Q83495",
@@ -90245,7 +91276,9 @@
   ],
   "collection": "The Maze Runner Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 65,
+   "metacritic": 57
   },
   "imdb_id": "tt1790864",
   "wikidata_id": "Q13099455",
@@ -90367,7 +91400,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 66,
+   "metacritic": 55
   },
   "imdb_id": "tt0091530",
   "wikidata_id": "Q302490",
@@ -90520,7 +91555,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 34,
+   "metacritic": 46
   },
   "imdb_id": "tt0489237",
   "wikidata_id": "Q1346729",
@@ -90668,7 +91705,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 59,
+   "metacritic": 51
   },
   "imdb_id": "tt1974419",
   "wikidata_id": "Q19750881",
@@ -90819,7 +91858,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 91,
+   "metacritic": 70
   },
   "imdb_id": "tt3799694",
   "wikidata_id": "Q18415459",
@@ -90919,7 +91960,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "rt": 94,
+   "metacritic": 85
   },
   "imdb_id": "tt1684226",
   "wikidata_id": "Q15039861",
@@ -91106,7 +92149,9 @@
   ],
   "collection": "The Nut Job Collection",
   "ratings": {
-   "tmdb": 5.9
+   "tmdb": 5.9,
+   "rt": 12,
+   "imdb": 5.7
   },
   "imdb_id": "tt1821658",
   "wikidata_id": "Q7754519",
@@ -91555,7 +92600,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 95,
+   "metacritic": 70
   },
   "imdb_id": "tt4364194",
   "wikidata_id": "Q39047194",
@@ -91816,7 +92863,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 67,
+   "metacritic": 64
   },
   "imdb_id": "tt0454921",
   "wikidata_id": "Q220515",
@@ -92259,7 +93308,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "rt": 78,
+   "metacritic": 76
   },
   "imdb_id": "tt1663202",
   "wikidata_id": "Q18002795",
@@ -92358,7 +93409,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 88,
+   "metacritic": 74
   },
   "imdb_id": "tt27706593",
   "wikidata_id": "Q122585845",
@@ -92563,7 +93616,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 64,
+   "metacritic": 58
   },
   "imdb_id": "tt31973693",
   "wikidata_id": "Q126810973",
@@ -92726,7 +93781,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "rt": 95,
+   "metacritic": 83
   },
   "imdb_id": "tt3674140",
   "wikidata_id": "Q16736285",
@@ -92868,7 +93925,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 91,
+   "metacritic": 67
   },
   "imdb_id": "tt1673697",
   "wikidata_id": "Q2715076",
@@ -93099,7 +94158,9 @@
   ],
   "collection": "The Secret Life of Pets Collection",
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "metacritic": 61,
+   "rt": 71
   },
   "imdb_id": "tt2709768",
   "wikidata_id": "Q18844656",
@@ -93340,7 +94401,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 86,
+   "metacritic": 64
   },
   "imdb_id": "tt0167404",
   "wikidata_id": "Q183063",
@@ -93544,7 +94607,10 @@
   ],
   "collection": "The Social Network Collection",
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 96,
+   "metacritic": 95,
+   "imdb": 7.8
   },
   "imdb_id": "tt1285016",
   "wikidata_id": "Q185888",
@@ -93669,7 +94735,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 16,
+   "metacritic": 33
   },
   "imdb_id": "tt3922818",
   "wikidata_id": "Q21450478",
@@ -93755,7 +94823,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 94,
+   "metacritic": 81
   },
   "imdb_id": "tt0340377",
   "wikidata_id": "Q1653448",
@@ -93942,7 +95012,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 85,
+   "metacritic": 76
   },
   "imdb_id": "tt0134119",
   "wikidata_id": "Q390052",
@@ -94057,7 +95129,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 51,
+   "metacritic": 53
   },
   "imdb_id": "tt3108894",
   "wikidata_id": "Q105658212",
@@ -94235,7 +95309,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 80,
+   "metacritic": 71,
+   "imdb": 7.7
   },
   "imdb_id": "tt2980516",
   "wikidata_id": "Q15079318",
@@ -94328,7 +95405,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 50
   },
   "imdb_id": "tt0112389",
   "wikidata_id": "Q60662250",
@@ -94444,7 +95522,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "metacritic": 70,
+   "rt": 79
   },
   "imdb_id": "tt21187592",
   "wikidata_id": "Q124630194",
@@ -94614,7 +95694,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 38,
+   "metacritic": 47
   },
   "imdb_id": "tt0452694",
   "wikidata_id": "Q785406",
@@ -94710,7 +95792,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "metacritic": 91,
+   "rt": 94,
+   "imdb": 7.7
   },
   "imdb_id": "tt0286244",
   "wikidata_id": "Q779517",
@@ -94898,7 +95983,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.2
+   "tmdb": 8.2,
+   "metacritic": 90,
+   "rt": 94,
+   "imdb": 8.2
   },
   "imdb_id": "tt0120382",
   "wikidata_id": "Q214801",
@@ -95082,7 +96170,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "metacritic": 79,
+   "rt": 83,
+   "imdb": 7.8
   },
   "imdb_id": "tt0094226",
   "wikidata_id": "Q108525",
@@ -95250,7 +96341,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 68,
+   "metacritic": 55
   },
   "imdb_id": "tt3567288",
   "wikidata_id": "Q18386312",
@@ -95370,7 +96463,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 77
   },
   "imdb_id": "tt4255304",
   "wikidata_id": "Q29245784",
@@ -95607,7 +96701,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 66,
+   "metacritic": 67
   },
   "imdb_id": "tt0094332",
   "wikidata_id": "Q785087",
@@ -95723,7 +96819,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 73,
+   "metacritic": 67
   },
   "imdb_id": "tt1933667",
   "wikidata_id": "Q20950020",
@@ -95942,7 +97040,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "rt": 80,
+   "metacritic": 75,
+   "imdb": 8.2
   },
   "imdb_id": "tt0993846",
   "wikidata_id": "Q1392744",
@@ -96063,7 +97164,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 95,
+   "metacritic": 85
   },
   "imdb_id": "tt16968450",
   "wikidata_id": "Q110519496",
@@ -96188,7 +97291,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 96,
+   "metacritic": 76
   },
   "imdb_id": "tt3044244",
   "wikidata_id": "Q16448753",
@@ -96748,7 +97853,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 64,
+   "metacritic": 57
   },
   "imdb_id": "tt1730768",
   "wikidata_id": "Q21528262",
@@ -96920,7 +98027,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "imdb": 8.2,
+   "rt": 91,
+   "metacritic": 93
   },
   "imdb_id": "tt0469494",
   "wikidata_id": "Q244315",
@@ -97073,7 +98183,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 82
   },
   "imdb_id": "tt3775086",
   "wikidata_id": "Q21313531",
@@ -97233,7 +98344,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.3
+   "tmdb": 7.3,
+   "rt": 87,
+   "metacritic": 55
   },
   "imdb_id": "tt0096256",
   "wikidata_id": "Q72909",
@@ -97363,7 +98476,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 76,
+   "metacritic": 60
   },
   "imdb_id": "tt0108330",
   "wikidata_id": "Q956250",
@@ -97546,7 +98661,10 @@
   ],
   "collection": "Thor Collection",
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "imdb": 7.9,
+   "metacritic": 74,
+   "rt": 93
   },
   "imdb_id": "tt3501632",
   "wikidata_id": "Q22665878",
@@ -97730,7 +98848,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "metacritic": 88,
+   "rt": 90,
+   "imdb": 8.1
   },
   "imdb_id": "tt5027774",
   "wikidata_id": "Q24053277",
@@ -97961,7 +99082,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 88,
+   "metacritic": 74
   },
   "imdb_id": "tt8721424",
   "wikidata_id": "Q85323361",
@@ -98216,7 +99339,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 90,
+   "metacritic": 75
   },
   "imdb_id": "tt10944760",
   "wikidata_id": "Q105393862",
@@ -98312,7 +99437,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.6
+   "tmdb": 6.6,
+   "rt": 62,
+   "metacritic": 57
   },
   "imdb_id": "tt1658851",
   "wikidata_id": "Q730164",
@@ -98402,7 +99529,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.1
+   "tmdb": 8.1,
+   "rt": 92
   },
   "imdb_id": "tt5116302",
   "wikidata_id": "Q58814567",
@@ -98533,7 +99661,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "rt": 71
   },
   "imdb_id": "tt0105622",
   "wikidata_id": "Q1476266",
@@ -98719,7 +99848,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 51,
+   "metacritic": 48
   },
   "imdb_id": "tt3361792",
   "wikidata_id": "Q42689885",
@@ -98887,7 +100018,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 49,
+   "metacritic": 60
   },
   "imdb_id": "tt1964418",
   "wikidata_id": "Q7820305",
@@ -99043,7 +100176,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 93,
+   "metacritic": 93,
+   "imdb": 7.3
   },
   "imdb_id": "tt4048272",
   "wikidata_id": "Q23838395",
@@ -99208,7 +100344,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "metacritic": 75,
+   "rt": 93
   },
   "imdb_id": "tt33095251",
   "wikidata_id": "Q136311776",
@@ -99422,7 +100560,10 @@
   ],
   "collection": "Top Gun Collection",
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "metacritic": 50,
+   "rt": 59,
+   "imdb": 7.0
   },
   "imdb_id": "tt0092099",
   "wikidata_id": "Q110138",
@@ -99577,7 +100718,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "metacritic": 59,
+   "rt": 67
   },
   "imdb_id": "tt0471042",
   "wikidata_id": "Q778979",
@@ -99735,7 +100878,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 19,
+   "metacritic": 42
   },
   "imdb_id": "tt2209764",
   "wikidata_id": "Q10384115",
@@ -99932,7 +101077,9 @@
   ],
   "collection": "Transformers Collection",
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "metacritic": 32,
+   "rt": 18
   },
   "imdb_id": "tt2109248",
   "wikidata_id": "Q6151665",
@@ -100132,7 +101279,9 @@
   ],
   "collection": "Transformers Collection",
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "metacritic": 27,
+   "rt": 16
   },
   "imdb_id": "tt3371366",
   "wikidata_id": "Q24251026",
@@ -100420,7 +101569,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 72,
+   "metacritic": 63,
+   "imdb": 7.2
   },
   "imdb_id": "tt7322224",
   "wikidata_id": "Q97304180",
@@ -100588,7 +101740,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.0
+   "tmdb": 6.0,
+   "metacritic": 52,
+   "rt": 54
   },
   "imdb_id": "tt1712261",
   "wikidata_id": "Q17144452",
@@ -100803,7 +101957,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 82,
+   "metacritic": 71,
+   "imdb": 7.1
   },
   "imdb_id": "tt0942385",
   "wikidata_id": "Q380981",
@@ -100992,7 +102149,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "metacritic": 75,
+   "rt": 94
   },
   "imdb_id": "tt33296751",
   "wikidata_id": "Q130660452",
@@ -101175,7 +102334,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 96,
+   "metacritic": 89,
+   "imdb": 7.3
   },
   "imdb_id": "tt2737050",
   "wikidata_id": "Q15921236",
@@ -101363,7 +102525,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.4
+   "tmdb": 6.4,
+   "rt": 42,
+   "metacritic": 42
   },
   "imdb_id": "tt0313737",
   "wikidata_id": "Q719823",
@@ -101528,7 +102692,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 91,
+   "metacritic": 93,
+   "imdb": 7.4
   },
   "imdb_id": "tt14444726",
   "wikidata_id": "Q108649516",
@@ -101838,7 +103005,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "imdb": 7.2,
+   "metacritic": 62,
+   "rt": 70
   },
   "imdb_id": "tt0217869",
   "wikidata_id": "Q650613",
@@ -101983,7 +103153,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.3
+   "tmdb": 6.3,
+   "rt": 58,
+   "metacritic": 60
   },
   "imdb_id": "tt5691670",
   "wikidata_id": "Q27703232",
@@ -102122,7 +103294,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 84,
+   "metacritic": 82
   },
   "imdb_id": "tt1441395",
   "wikidata_id": "Q4366287",
@@ -102230,7 +103404,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "metacritic": 59,
+   "rt": 60
   },
   "imdb_id": "tt0108451",
   "wikidata_id": "Q2060121",
@@ -102520,7 +103696,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.0
+   "tmdb": 8.0,
+   "metacritic": 88,
+   "rt": 98
   },
   "imdb_id": "tt1049413",
   "wikidata_id": "Q174811",
@@ -102711,7 +103889,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 90,
+   "metacritic": 83,
+   "imdb": 7.4
   },
   "imdb_id": "tt1193138",
   "wikidata_id": "Q211429",
@@ -102913,7 +104094,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.9
+   "tmdb": 7.9,
+   "rt": 73,
+   "metacritic": 62,
+   "imdb": 8.1
   },
   "imdb_id": "tt0434409",
   "wikidata_id": "Q5890",
@@ -103086,7 +104270,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 47,
+   "metacritic": 51
   },
   "imdb_id": "tt2239822",
   "wikidata_id": "Q20926273",
@@ -103277,7 +104463,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.8
+   "tmdb": 6.8,
+   "rt": 43,
+   "metacritic": 45
   },
   "imdb_id": "tt0259711",
   "wikidata_id": "Q110278",
@@ -103448,7 +104636,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "rt": 65,
+   "metacritic": 58
   },
   "imdb_id": "tt5816682",
   "wikidata_id": "Q27701609",
@@ -103638,7 +104828,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.0
+   "tmdb": 7.0,
+   "rt": 61,
+   "metacritic": 57
   },
   "imdb_id": "tt2005151",
   "wikidata_id": "Q19872548",
@@ -103824,7 +105016,9 @@
   ],
   "collection": "Planet of the Apes (Reboot) Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 94,
+   "metacritic": 82
   },
   "imdb_id": "tt3450958",
   "wikidata_id": "Q19938437",
@@ -103987,7 +105181,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 84,
+   "metacritic": 71
   },
   "imdb_id": "tt1291584",
   "wikidata_id": "Q1415964",
@@ -104085,7 +105281,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.1
+   "tmdb": 7.1,
+   "rt": 82
   },
   "imdb_id": "tt4835086",
   "wikidata_id": "Q22674250",
@@ -104323,7 +105520,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.7
+   "tmdb": 7.7,
+   "metacritic": 73,
+   "rt": 90
   },
   "imdb_id": "tt0108550",
   "wikidata_id": "Q660894",
@@ -104497,7 +105696,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.4
+   "tmdb": 7.4,
+   "rt": 89,
+   "metacritic": 76
   },
   "imdb_id": "tt0098635",
   "wikidata_id": "Q471169",
@@ -104675,7 +105876,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.4
+   "tmdb": 8.4,
+   "rt": 94,
+   "metacritic": 89,
+   "imdb": 8.5
   },
   "imdb_id": "tt2582802",
   "wikidata_id": "Q15648198",
@@ -104767,7 +105971,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.8
+   "tmdb": 8.8,
+   "metacritic": 77,
+   "rt": 94
   },
   "imdb_id": "tt15799564",
   "wikidata_id": "Q133341572",
@@ -104923,7 +106129,10 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.2
+   "tmdb": 6.2,
+   "rt": 61,
+   "metacritic": 59,
+   "imdb": 6.4
   },
   "imdb_id": "tt0360201",
   "wikidata_id": "Q660699",
@@ -105065,7 +106274,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.7
+   "tmdb": 6.7,
+   "rt": 22
   },
   "imdb_id": "tt0111732",
   "wikidata_id": "Q1083372",
@@ -105211,7 +106421,8 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.1
+   "tmdb": 6.1,
+   "rt": 61
   },
   "imdb_id": "tt0111742",
   "wikidata_id": "Q930540",
@@ -105372,7 +106583,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.5
+   "tmdb": 6.5,
+   "rt": 67,
+   "metacritic": 60
   },
   "imdb_id": "tt14257582",
   "wikidata_id": "Q116470707",
@@ -105582,7 +106795,9 @@
   ],
   "collection": "Wonder Woman Collection",
   "ratings": {
-   "tmdb": 7.2
+   "tmdb": 7.2,
+   "rt": 93,
+   "metacritic": 76
   },
   "imdb_id": "tt0451279",
   "wikidata_id": "Q20502242",
@@ -105756,7 +106971,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.6
+   "tmdb": 7.6,
+   "rt": 67,
+   "metacritic": 57
   },
   "imdb_id": "tt11083552",
   "wikidata_id": "Q74190990",
@@ -105936,7 +107153,9 @@
   ],
   "collection": "X-Men Collection",
   "ratings": {
-   "tmdb": 7.5
+   "tmdb": 7.5,
+   "metacritic": 75,
+   "rt": 90
   },
   "imdb_id": "tt1877832",
   "wikidata_id": "Q4985891",
@@ -106028,7 +107247,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 8.3
+   "tmdb": 8.3,
+   "metacritic": 97,
+   "rt": 97
   },
   "imdb_id": "tt45368240",
   "wikidata_id": "Q141336617",
@@ -106209,7 +107430,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "rt": 88,
+   "metacritic": 62
   },
   "imdb_id": "tt5177114",
   "wikidata_id": "Q111982520",
@@ -106406,7 +107629,9 @@
   ],
   "collection": null,
   "ratings": {
-   "tmdb": 6.9
+   "tmdb": 6.9,
+   "metacritic": 64,
+   "rt": 72
   },
   "imdb_id": "tt3312830",
   "wikidata_id": "Q18703892",
@@ -106596,7 +107821,10 @@
   ],
   "collection": "Zootopia Collection",
   "ratings": {
-   "tmdb": 7.8
+   "tmdb": 7.8,
+   "imdb": 8.0,
+   "rt": 98,
+   "metacritic": 78
   },
   "imdb_id": "tt2948356",
   "wikidata_id": "Q15270647",

@@ -1,0 +1,392 @@
+[
+ {
+  "name": "Massimo Troisi",
+  "photo": "https://image.tmdb.org/t/p/w185/t3u1YkX8W5j95ZLnpREycgPu1x9.jpg",
+  "tmdb": "https://www.themoviedb.org/person/67792",
+  "films": [
+   {
+    "tmdb_id": 13386,
+    "title": "I'm Starting from Three",
+    "original_title": "Ricomincio da tre",
+    "year": 1981,
+    "poster": "https://image.tmdb.org/t/p/w185/lS0X9KScgkUbhiu6lOHBya8z9R2.jpg",
+    "roles": [
+     "directed",
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 296080,
+    "title": "Morto Troisi, viva Troisi!",
+    "original_title": "Morto Troisi, viva Troisi!",
+    "year": 1982,
+    "poster": "https://image.tmdb.org/t/p/w185/3Jwd8mM9rWvGzfLS4UmKPBHhIwa.jpg",
+    "roles": [
+     "directed",
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 62574,
+    "title": "No Thanks, Coffee Makes Me Nervous",
+    "original_title": "No grazie, il caffè mi rende nervoso",
+    "year": 1982,
+    "poster": "https://image.tmdb.org/t/p/w185/dKqYlCDcDqOgVlkpmnVEUn7ktdl.jpg",
+    "roles": [
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 56784,
+    "title": "Sorry for the Delay",
+    "original_title": "Scusate il ritardo",
+    "year": 1983,
+    "poster": "https://image.tmdb.org/t/p/w185/zfjaHGdhXEauoz8JFSZjN0li0I7.jpg",
+    "roles": [
+     "directed",
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 27670,
+    "title": "Nothing Left to Do But Cry",
+    "original_title": "Non ci resta che piangere",
+    "year": 1984,
+    "poster": "https://image.tmdb.org/t/p/w185/4CX5fwuwZBehGDt6PhSMr49aMT7.jpg",
+    "roles": [
+     "directed",
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 57970,
+    "title": "The Ways of the Lord are Finite",
+    "original_title": "Le vie del Signore sono finite",
+    "year": 1987,
+    "poster": "https://image.tmdb.org/t/p/w185/hdDWKSbC3aBsmgUCirpZWWUFLR3.jpg",
+    "roles": [
+     "directed",
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 58187,
+    "title": "What Time Is It?",
+    "original_title": "Che ora è",
+    "year": 1989,
+    "poster": "https://image.tmdb.org/t/p/w185/ySrAaDxglZN1D6PGFTbLmJqXZPU.jpg",
+    "roles": [
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 58526,
+    "title": "Splendor",
+    "original_title": "Splendor",
+    "year": 1989,
+    "poster": "https://image.tmdb.org/t/p/w185/83j7YRrgNQev6lexFX7hg8RmxRc.jpg",
+    "roles": [
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 63057,
+    "title": "The Voyage of Captain Fracassa",
+    "original_title": "Il viaggio di Capitan Fracassa",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w185/8ooQ3Oyw0uQhZmmkPiXMu1MYxSy.jpg",
+    "roles": [
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 56975,
+    "title": "I Thought It Was Love",
+    "original_title": "Pensavo fosse amore... invece era un calesse",
+    "year": 1991,
+    "poster": "https://image.tmdb.org/t/p/w185/53z9iakCACkdqTtpSIpgKaXg5xS.jpg",
+    "roles": [
+     "directed",
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 11010,
+    "title": "The Postman",
+    "original_title": "Il postino",
+    "year": 1994,
+    "poster": "https://image.tmdb.org/t/p/w185/cUaCpjVDefYShKyLmkcDsiPaBHn.jpg",
+    "roles": [
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 245769,
+    "title": "La Smorfia - Prima Parte",
+    "original_title": "La Smorfia - Prima Parte",
+    "year": 2009,
+    "poster": "https://image.tmdb.org/t/p/w185/4Pi0kBX89eee6xfIZCGfKUiD46K.jpg",
+    "roles": [
+     "acted"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Federico Fellini",
+  "photo": "https://image.tmdb.org/t/p/w185/r0GTpMWUrxgPRbMmv38mNggOBvA.jpg",
+  "tmdb": "https://www.themoviedb.org/person/4415",
+  "films": [
+   {
+    "tmdb_id": 43444,
+    "title": "L'Amore",
+    "original_title": "L'Amore",
+    "year": 1948,
+    "poster": "https://image.tmdb.org/t/p/w185/yhnoiJDFM39YYEoVqFnWv1x669e.jpg",
+    "roles": [
+     "acted"
+    ]
+   },
+   {
+    "tmdb_id": 43389,
+    "title": "Variety Lights",
+    "original_title": "Luci del varietà",
+    "year": 1950,
+    "poster": "https://image.tmdb.org/t/p/w185/YIjVHxmNetC15MrRPu97OYdIOW.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 43361,
+    "title": "The White Sheik",
+    "original_title": "Lo sceicco bianco",
+    "year": 1952,
+    "poster": "https://image.tmdb.org/t/p/w185/kyO9tTwiD4zsQKqMicP2AVxglww.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 31293,
+    "title": "Love in the City",
+    "original_title": "L'amore in città",
+    "year": 1953,
+    "poster": "https://image.tmdb.org/t/p/w185/hCCrolo9ovoL56gVm7urL0t1Qbr.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 12548,
+    "title": "I Vitelloni",
+    "original_title": "I vitelloni",
+    "year": 1953,
+    "poster": "https://image.tmdb.org/t/p/w185/boqcM6bhQICnNue4pkgmauj9JN3.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 405,
+    "title": "La Strada",
+    "original_title": "La strada",
+    "year": 1954,
+    "poster": "https://image.tmdb.org/t/p/w185/rwjbT0zlsUDMztaCcWjlWuxaEL1.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 36102,
+    "title": "The Swindle",
+    "original_title": "Il bidone",
+    "year": 1955,
+    "poster": "https://image.tmdb.org/t/p/w185/kpo4sZyeOX3dIY0l8uZ2f214mK8.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 19426,
+    "title": "Nights of Cabiria",
+    "original_title": "Le notti di Cabiria",
+    "year": 1957,
+    "poster": "https://image.tmdb.org/t/p/w185/xF4oCG3PLNbcrtPZbqB3BtkIbKg.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 439,
+    "title": "La Dolce Vita",
+    "original_title": "La dolce vita",
+    "year": 1960,
+    "poster": "https://image.tmdb.org/t/p/w185/2KU52apQyvyZuPsqEGMcWb4BKu2.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 45267,
+    "title": "Boccaccio '70",
+    "original_title": "Boccaccio '70",
+    "year": 1962,
+    "poster": "https://image.tmdb.org/t/p/w185/7ZkRvQr0HspqEDBDVBHs16noFxd.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 422,
+    "title": "8½",
+    "original_title": "8½",
+    "year": 1963,
+    "poster": "https://image.tmdb.org/t/p/w185/23VIf7zNxAgaXwIlvzd3IvOd9sY.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 19120,
+    "title": "Juliet of the Spirits",
+    "original_title": "Giulietta degli spiriti",
+    "year": 1965,
+    "poster": "https://image.tmdb.org/t/p/w185/NbN10moPWQiiIKDJsC7A3j4Mcy.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 41225,
+    "title": "Spirits of the Dead",
+    "original_title": "Histoires extraordinaires",
+    "year": 1968,
+    "poster": "https://image.tmdb.org/t/p/w185/4rskADMz6k5Z94riB8BDrgdYUfy.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 11163,
+    "title": "Satyricon",
+    "original_title": "Fellini – satyricon",
+    "year": 1969,
+    "poster": "https://image.tmdb.org/t/p/w185/83urUMl04GtwuuGIFpezqzi7n6m.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 42590,
+    "title": "The Clowns",
+    "original_title": "I Clowns",
+    "year": 1970,
+    "poster": "https://image.tmdb.org/t/p/w185/uS7GdwTpn5c1bcRkjL5bbE4m8Fl.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 11035,
+    "title": "Roma",
+    "original_title": "Roma",
+    "year": 1972,
+    "poster": "https://image.tmdb.org/t/p/w185/rqK75R3tTz2iWU0AQ6tLz3KMOU1.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 7857,
+    "title": "Amarcord",
+    "original_title": "Amarcord",
+    "year": 1973,
+    "poster": "https://image.tmdb.org/t/p/w185/kS7i093sQpkLTawUEdgf4HVOHSc.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 42236,
+    "title": "Fellini's Casanova",
+    "original_title": "Il Casanova di Federico Fellini",
+    "year": 1976,
+    "poster": "https://image.tmdb.org/t/p/w185/ygTsnjWEUY8fbXzFWIh07eEHf3w.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 47850,
+    "title": "Orchestra Rehearsal",
+    "original_title": "Prova d'orchestra",
+    "year": 1979,
+    "poster": "https://image.tmdb.org/t/p/w185/rtspkCHNKoDJxJnozzfoPY1qAct.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 11936,
+    "title": "City of Women",
+    "original_title": "La città delle donne",
+    "year": 1980,
+    "poster": "https://image.tmdb.org/t/p/w185/hSX2YnpQebGlw5ljNlr1jnNSt5q.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 5622,
+    "title": "And the Ship Sails On",
+    "original_title": "E la nave va",
+    "year": 1983,
+    "poster": "https://image.tmdb.org/t/p/w185/kAJEaXgZ5sO0tBaB9By260JZUQg.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 42021,
+    "title": "Ginger and Fred",
+    "original_title": "Ginger e Fred",
+    "year": 1986,
+    "poster": "https://image.tmdb.org/t/p/w185/nuhHvDVQLIDzpLpomBHilS1hliL.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 47715,
+    "title": "Intervista",
+    "original_title": "Intervista",
+    "year": 1987,
+    "poster": "https://image.tmdb.org/t/p/w185/laP2XdPEPrpTgv0ZjS8c9f47X2t.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 59050,
+    "title": "The Voice of the Moon",
+    "original_title": "La voce della luna",
+    "year": 1990,
+    "poster": "https://image.tmdb.org/t/p/w185/1E9bSjMK72pqYvpPioFuQd3IUBx.jpg",
+    "roles": [
+     "directed"
+    ]
+   },
+   {
+    "tmdb_id": 215741,
+    "title": "How Strange to be Named Federico",
+    "original_title": "Che strano chiamarsi Federico",
+    "year": 2013,
+    "poster": "https://image.tmdb.org/t/p/w185/48EFlkQqofm0Q6qDhOdov5Huc3c.jpg",
+    "roles": [
+     "acted"
+    ]
+   }
+  ]
+ }
+]
