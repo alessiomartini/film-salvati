@@ -121,6 +121,7 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
+- 2026-12-26: 9 film abbinati a mano a Kids-in-Mind (`data/kim-manual.json`), punteggi per 441 titoli
 - 2026-12-26: note dal sito portate nel ROADMAP e realizzate: filtri nudità/violenza per livello, più voti, sezione attori/registi
 - 2026-12-25: prime analisi nella scheda (15 film, 2-3 link ciascuno, nessun autore in più di 2 film, pagine aperte una per una; del podcast di The Dark Knight e del video di Barbie controllata solo la pagina, non l'audio/video).
 - 2026-12-25: filtro "Tonight": da vedere, durata massima e servizi propri scelti nel browser.

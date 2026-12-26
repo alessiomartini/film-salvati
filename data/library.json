@@ -27408,9 +27408,13 @@
    "mississippi"
   ],
   "content": {
+   "sex": 1,
+   "violence": 7,
+   "language": 3,
+   "url": "https://kids-in-mind.com/f/freestateofjones.htm",
+   "source": "kim",
    "sex_flag": false,
-   "violence_flag": false,
-   "source": "tmdb"
+   "violence_flag": true
   },
   "similar": [
    "Glory",
@@ -32255,9 +32259,13 @@
    "bullying"
   ],
   "content": {
+   "sex": 0,
+   "violence": 4,
+   "language": 2,
+   "url": "https://kids-in-mind.com/h/harry_potter_and_the_sorcerers_stone_2001.htm",
+   "source": "kim",
    "sex_flag": false,
-   "violence_flag": true,
-   "source": "tmdb"
+   "violence_flag": false
   },
   "similar": [
    "Harry Potter and the Half-Blood Prince",
@@ -33259,9 +33267,13 @@
    "duringcreditsstinger"
   ],
   "content": {
-   "sex_flag": false,
-   "violence_flag": false,
-   "source": "tmdb"
+   "sex": 5,
+   "violence": 7,
+   "language": 10,
+   "url": "https://kids-in-mind.com/h/hitmans-wifes-bodyguard-parents-guide-movie-review-rating.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
   },
   "similar": [
    "The Hitman's Bodyguard",
@@ -66918,9 +66930,13 @@
    "religion"
   ],
   "content": {
+   "sex": 4,
+   "violence": 9,
+   "language": 8,
+   "url": "https://kids-in-mind.com/s/seven_1995__498.htm",
+   "source": "kim",
    "sex_flag": false,
-   "violence_flag": true,
-   "source": "tmdb"
+   "violence_flag": true
   },
   "similar": [
    "The House That Jack Built",
@@ -77160,9 +77176,13 @@
    "years of lead"
   ],
   "content": {
-   "sex_flag": false,
-   "violence_flag": false,
-   "source": "tmdb"
+   "sex": 6,
+   "violence": 5,
+   "language": 5,
+   "url": "https://kids-in-mind.com/b/bestofyouth.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
   },
   "similar": [
    "Operation Mincemeat",
@@ -81258,9 +81278,13 @@
    "silver surfer"
   ],
   "content": {
+   "sex": 2,
+   "violence": 5,
+   "language": 3,
+   "url": "https://kids-in-mind.com/f/fantastic-four-first-steps-parents-guide-movie-review-rating.htm",
+   "source": "kim",
    "sex_flag": false,
-   "violence_flag": true,
-   "source": "tmdb"
+   "violence_flag": true
   },
   "similar": [
    "Eternals",
@@ -86679,9 +86703,13 @@
    "magic mirror"
   ],
   "content": {
-   "sex_flag": false,
-   "violence_flag": false,
-   "source": "tmdb"
+   "sex": 6,
+   "violence": 5,
+   "language": 5,
+   "url": "https://kids-in-mind.com/i/imaginariumofdrparnassus.htm",
+   "source": "kim",
+   "sex_flag": true,
+   "violence_flag": true
   },
   "similar": [
    "Doctor Strange in the Multiverse of Madness",
@@ -91541,9 +91569,13 @@
    "cruel"
   ],
   "content": {
+   "sex": 4,
+   "violence": 3,
+   "language": 5,
+   "url": "https://kids-in-mind.com/n/nannydiaries.htm",
+   "source": "kim",
    "sex_flag": false,
-   "violence_flag": false,
-   "source": "tmdb"
+   "violence_flag": false
   },
   "similar": [
    "I Could Never Be Your Woman",
@@ -105957,9 +105989,13 @@
    "easter island"
   ],
   "content": {
+   "sex": 1,
+   "violence": 6,
+   "language": 10,
+   "url": "https://kids-in-mind.com/w/wild-horse-nine-parents-guide-movie-review-rating.htm",
+   "source": "kim",
    "sex_flag": false,
-   "violence_flag": true,
-   "source": "tmdb"
+   "violence_flag": true
   },
   "similar": [
    "The International",
