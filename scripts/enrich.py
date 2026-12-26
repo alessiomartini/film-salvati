@@ -250,6 +250,60 @@ def details(kind, tid, refresh):
     }
 
 
+def add_ratings(lib):
+    """IMDb, Rotten Tomatoes (Tomatometer) e Metacritic da Wikidata (P444); con più voti vale il più recente."""
+    by_q = {f["wikidata_id"]: f for f in lib.values() if f.get("wikidata_id")}
+    qids = sorted(by_q)
+    for i in range(0, len(qids), 200):
+        values = " ".join("wd:" + q for q in qids[i:i + 200])
+        query = f"""SELECT ?item ?score ?key ?date WHERE {{
+          VALUES ?item {{ {values} }}
+          ?item p:P444 ?s. ?s ps:P444 ?score; wikibase:rank ?rank.
+          {{ ?s pq:P459 wd:Q108403393 BIND("rt" AS ?key) }} UNION {{ ?s pq:P459 wd:Q106515043 BIND("metacritic" AS ?key) }}
+          UNION {{ ?s pq:P447 wd:Q37312 BIND("imdb" AS ?key) }}
+          FILTER(?rank != wikibase:DeprecatedRank) OPTIONAL {{ ?s pq:P585 ?date }} }} ORDER BY ?date"""
+        url = "https://query.wikidata.org/sparql?" + urllib.parse.urlencode({"query": query})
+        req = urllib.request.Request(url, headers={"Accept": "application/sparql-results+json",
+                                                   "User-Agent": "film-catalogue/0.1 (personal catalogue)"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            rows = json.load(r)["results"]["bindings"]
+        for row in rows:
+            key = row["key"]["value"]
+            pattern = {"rt": r"(\d{1,3})\s*%", "metacritic": r"(\d{1,3})/100", "imdb": r"(\d{1,2}(?:\.\d)?)/10"}[key]
+            m = re.fullmatch(pattern, row["score"]["value"].strip())
+            if m and float(m[1]) <= (10 if key == "imdb" else 100):
+                by_q[row["item"]["value"].rsplit("/", 1)[-1]]["ratings"][key] = float(m[1]) if key == "imdb" else int(m[1])
+    print("Voti Wikidata:", {k: sum(1 for f in lib.values() if f["ratings"].get(k)) for k in ("imdb", "rt", "metacritic")})
+
+
+def people(refresh):
+    """data/favourite-people.json (nomi) -> data/people.json: foto e film principali da TMDB."""
+    with open(os.path.join(ROOT, "data", "favourite-people.json"), encoding="utf-8") as f:
+        names = json.load(f)
+    out = []
+    for name in names:
+        found = tmdb("/search/person", refresh, query=name)["results"]
+        if not found:
+            print("  persona non trovata:", name)
+            continue
+        credits = tmdb(f"/person/{found[0]['id']}/movie_credits", refresh)
+        films = {}
+        for role, rows in (("directed", [c for c in credits["crew"] if c["job"] == "Director"]),
+                           ("acted", [c for c in credits["cast"] if c.get("order", 99) < 5])):
+            for c in rows:
+                if c.get("poster_path") and c.get("release_date") and c["vote_count"] >= 20 and 99 not in c["genre_ids"]:
+                    film = films.setdefault(c["id"], {"tmdb_id": c["id"], "title": c["title"], "original_title": c["original_title"],
+                                                      "year": int(c["release_date"][:4]), "poster": IMG + "w185" + c["poster_path"], "roles": []})
+                    film["roles"].append(role)
+        photo = found[0].get("profile_path")
+        out.append({"name": found[0]["name"], "photo": photo and IMG + "w185" + photo,
+                    "tmdb": f"https://www.themoviedb.org/person/{found[0]['id']}",
+                    "films": sorted(films.values(), key=lambda x: x["year"])})
+    with open(os.path.join(ROOT, "data", "people.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    print("Persone:", {p["name"]: len(p["films"]) for p in out})
+
+
 def main():
     load_env()
     if not os.environ.get("TMDB_KEY"):
@@ -282,7 +336,9 @@ def main():
             film["links"]["letterboxd"] = item["letterboxd"]
 
     add_awards(lib)
+    add_ratings(lib)
     add_content(lib)
+    people(refresh)
     out = sorted(lib.values(), key=lambda t: (t["title"] or "").lower())
     with open(os.path.join(ROOT, "data", "library.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)

@@ -27,7 +27,10 @@ Unico file per il futuro e il passato del progetto, letto da Projects Overview
 - [ ] Alessio controlla i titoli dubbi rimasti (badge "?")
 
 ## Arricchimento completo
-- [ ] OMDb: voti IMDb, Rotten Tomatoes, Metacritic
+- [x] Voti IMDb (122), Rotten Tomatoes (574), Metacritic (531) da Wikidata, con ordinamento
+- [ ] IMDb per tutti i titoli (serve un'altra fonte: OMDb con chiave gratuita)
+- [x] Filtri separati nudità/sesso e violenza, anche per livello (6+ e 8+, Kids-in-Mind)
+- [x] Sezione "People": registi e attori preferiti (`data/favourite-people.json`) e i più presenti
 - [x] Wikidata: premi vinti e link Wikipedia (EN)
 - [ ] Wikidata: nomination, link a Rotten Tomatoes/Metacritic/MUBI/MYmovies
 - [x] Contenuti: bollini nudità/sesso e violenza (Kids-in-Mind, ripiego TMDB) e filtri
@@ -118,6 +121,7 @@ Post tolti dai salvati: il titolo resta nel catalogo (2026-12-23); per toglierlo
 
 ## Log
 
+- 2026-12-26: note dal sito portate nel ROADMAP e realizzate: filtri nudità/violenza per livello, più voti, sezione attori/registi
 - 2026-12-25: prime analisi nella scheda (15 film, 2-3 link ciascuno, nessun autore in più di 2 film, pagine aperte una per una; del podcast di The Dark Knight e del video di Barbie controllata solo la pagina, non l'audio/video).
 - 2026-12-25: filtro "Tonight": da vedere, durata massima e servizi propri scelti nel browser.
 - 2026-12-25: Alessio conferma The Assignment e Così parlò De Crescenzo; "Mission" di Prime Video è The Mission (1986). "belli" (lista 2014) resta dubbio.

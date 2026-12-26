@@ -6,7 +6,7 @@
   <title>Saved Films</title>
   <meta name="description" content="Alessio's library of films and series: watched, to watch, and where to stream them.">
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('film-salvati.theme') || ''; } catch { /* storage off */ }</script>
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=2026122601">
 </head>
 <body>
   <header class="top">
@@ -22,6 +22,7 @@
     <input type="search" name="q" placeholder="Search title, actor, director…" aria-label="Search">
     <button class="more" id="more" type="button" aria-expanded="false" aria-controls="filters">Filters</button>
     <button class="more tonight-btn" id="tonight" type="button" aria-pressed="false">Tonight</button>
+    <button class="more people-btn" id="people" type="button">People</button>
     <fieldset class="statuses" id="statuses" aria-label="Status">
       <label><input type="checkbox" name="status" value="to watch" checked>To watch</label>
       <label><input type="checkbox" name="status" value="maybe watched" checked>Maybe</label>
@@ -44,13 +45,17 @@
     <select name="awards" aria-label="Awards">
       <option value="">Any awards</option><option value="major">🏆 Major award winners</option><option value="oscar">🏆 Oscar winners</option>
     </select>
-    <select name="content" aria-label="Content">
-      <option value="">Any content</option><option value="no-sex">No 🔞 nudity/sex</option>
-      <option value="no-violence">No 🩸 violence</option><option value="none">Neither</option>
+    <select name="sex" aria-label="Nudity and sex">
+      <option value="">🔞 Nudity/sex: any</option><option value="no">🔞 None or little</option><option value="yes">🔞 With nudity/sex</option>
+      <option value="6">🔞 Level 6/10 or more</option><option value="8">🔞 Level 8/10 or more</option>
+    </select>
+    <select name="violence" aria-label="Violence">
+      <option value="">🩸 Violence: any</option><option value="no">🩸 None or little</option><option value="yes">🩸 Violent</option>
+      <option value="6">🩸 Level 6/10 or more</option><option value="8">🩸 Level 8/10 or more</option>
     </select>
     <select name="sort" aria-label="Sort">
       <option value="title">Sort: title</option><option value="year">Sort: newest</option>
-      <option value="rating">Sort: rating</option><option value="saves">Sort: most saved</option><option value="mine">Sort: my rating</option>
+      <option value="rating">Sort: TMDB rating</option><option value="imdb">Sort: IMDb rating</option><option value="rt">Sort: Rotten Tomatoes</option><option value="metacritic">Sort: Metacritic</option><option value="saves">Sort: most saved</option><option value="mine">Sort: my rating</option>
     </select>
   </form>
 
@@ -77,7 +82,7 @@
 
   <footer class="foot">
     Film and series data from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>,
-    awards from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>,
+    awards and IMDb, Rotten Tomatoes (RT) and Metacritic (MC) ratings from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>,
     content scores from <a href="https://kids-in-mind.com/" target="_blank" rel="noopener">Kids-in-Mind</a>,
     streaming availability from <a href="https://www.justwatch.com/" target="_blank" rel="noopener">JustWatch</a>.
     🏆 major award (Oscar, Cannes, Venice, Berlin, Golden Globe, BAFTA, César, David, Emmy) ·
@@ -86,6 +91,6 @@
   </footer>
 
   <script src="js/notes-widget.js?v=7" data-site="film-salvati"></script>
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>

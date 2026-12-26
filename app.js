@@ -79,6 +79,9 @@ function services(t, country) {
   return ['flatrate', 'free', 'ads'].flatMap((k) => (p[k] || []).map((x) => x.name));
 }
 
+// Filtro contenuti: no / yes dai bollini, un numero = punteggio minimo Kids-in-Mind (chi non ce l'ha è escluso).
+const level = (want, flag, points) => !want || (want === 'no' ? !flag : want === 'yes' ? flag : points >= +want);
+
 function filtered() {
   const f = Object.fromEntries(new FormData(form));
   const statuses = tonight ? ['to watch'] : new FormData(form).getAll('status'); // caselle combinabili; nessuna = tutte
@@ -95,12 +98,15 @@ function filtered() {
     (!f.decade || (t.year && Math.floor(t.year / 10) * 10 === +f.decade)) &&
     (!f.lang || t.original_language === f.lang) &&
     (!f.awards || (f.awards === 'oscar' ? t.major_awards?.Oscar : awardText(t))) &&
-    (!f.content || (f.content === 'no-sex' ? !hasSex(t) : f.content === 'no-violence' ? !hasViolence(t) : !hasSex(t) && !hasViolence(t))));
+    level(f.sex, hasSex(t), t.content?.sex) && level(f.violence, hasViolence(t), t.content?.violence));
   const by = {
     title: (a, b) => name(a).localeCompare(name(b)),
     year: (a, b) => (b.year || 0) - (a.year || 0),
     rating: (a, b) => (b.ratings.tmdb || 0) - (a.ratings.tmdb || 0),
     saves: (a, b) => (b.instagram?.length || 0) - (a.instagram?.length || 0),
+    imdb: (a, b) => (b.ratings.imdb || 0) - (a.ratings.imdb || 0),
+    rt: (a, b) => (b.ratings.rt || 0) - (a.ratings.rt || 0),
+    metacritic: (a, b) => (b.ratings.metacritic || 0) - (a.ratings.metacritic || 0),
     mine: (a, b) => (b.my_rating || 0) - (a.my_rating || 0) || (b.liked ? 1 : 0) - (a.liked ? 1 : 0),
   };
   return list.sort(by[f.sort]);
@@ -243,7 +249,7 @@ function render() {
       </div>
       <div class="name">${esc(name(t))}</div>
       ${english(t) ? `<div class="en">${esc(english(t))}</div>` : ''}
-      <div class="meta">${[t.year, hours(t.runtime), t.ratings.tmdb && `★ ${t.ratings.tmdb}`, t.my_rating && `me ${t.my_rating}/5`, t.liked && '♥'].filter(Boolean).join(' · ')}</div>
+      <div class="meta">${[t.year, hours(t.runtime), t.ratings.tmdb && `★ ${t.ratings.tmdb}`, t.ratings.imdb && `IMDb ${t.ratings.imdb}`, t.ratings.rt && `RT ${t.ratings.rt}%`, t.ratings.metacritic && `MC ${t.ratings.metacritic}`, t.my_rating && `me ${t.my_rating}/5`, t.liked && '♥'].filter(Boolean).join(' · ')}</div>
     </button>
     ${token ? statusButtons(t) : ''}
     </div>`).join('');
@@ -296,7 +302,8 @@ function openSheet(t) {
   const links = [
     ['Wikipedia', t.links.wikipedia], ['IMDb', t.links.imdb], ['Letterboxd', t.links.letterboxd], ['TMDB', t.links.tmdb],
   ].filter(([, u]) => u).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join(' · ');
-  const ratings = Object.entries(t.ratings).filter(([, v]) => v).map(([k, v]) => `${k.toUpperCase()} ${v}`);
+  const r = t.ratings;
+  const ratings = [r.imdb && `IMDb ${r.imdb}/10`, r.rt && `Rotten Tomatoes ${r.rt}%`, r.metacritic && `Metacritic ${r.metacritic}/100`, r.tmdb && `TMDB ${r.tmdb}/10`].filter(Boolean);
 
   $('#sheet-body').innerHTML = `
     <button class="close" type="button" aria-label="Close">×</button>
@@ -336,7 +343,56 @@ function openSheet(t) {
   sheet.scrollTop = 0;
 }
 
+// Persone: i preferiti (data/people.json) con i loro film, poi chi compare di più nella libreria.
+let people = [];
+function openPeople() {
+  const top = (field, min) => {
+    const n = {};
+    for (const t of all) for (const p of t[field]) n[p] = (n[p] || 0) + 1;
+    return Object.entries(n).filter(([, c]) => c >= min).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 30)
+      .map(([p, c]) => `<button type="button" class="person" data-person="${esc(p)}">${esc(p)} <span>${c}</span></button>`).join('');
+  };
+  const film = (f) => {
+    const have = all.find((t) => t.type === 'movie' && t.tmdb_id === f.tmdb_id) || findTitle(all, { ...f, type: 'movie' });
+    const url = have ? `#/t/${encodeURIComponent(have.id)}` : `https://www.themoviedb.org/movie/${f.tmdb_id}`;
+    return `<li class="${have ? 'have' : ''}"><a href="${url}"${have ? '' : ' target="_blank" rel="noopener"'}>
+      <img src="${esc(f.poster)}" alt="" loading="lazy">${esc(f.original_title)}</a>
+      <small>${f.year} · ${f.roles.includes('directed') ? 'director' : 'actor'}</small>
+      ${have ? `<small>${have.status === 'watched' ? '✓ Watched' : 'In the library'}</small>` : token ? `<button type="button" data-add="${f.tmdb_id}">+ To watch</button>` : ''}</li>`;
+  };
+  $('#sheet-body').innerHTML = `
+    <button class="close" type="button" aria-label="Close">×</button>
+    <section class="people"><h2>People</h2>
+    ${people.map((p) => `<h3 class="fav">${p.photo ? `<img src="${esc(p.photo)}" alt="">` : ''}<a href="${esc(p.tmdb)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
+      <ul class="films">${p.films.map(film).join('')}</ul>`).join('')}
+    <h3>Directors most present in the library</h3><div class="persons">${top('directors', 3)}</div>
+    <h3>Actors most present in the library</h3><div class="persons">${top('cast', 5)}</div></section>`;
+  $('#sheet-body .close').onclick = () => sheet.close();
+  if (!sheet.open) sheet.showModal();
+}
+$('#people').addEventListener('click', () => { location.hash = '#/people'; });
+sheet.addEventListener('click', (e) => {
+  const person = e.target.closest('[data-person]');
+  const add = e.target.closest('[data-add]');
+  if (person) {
+    form.elements.q.value = person.dataset.person;
+    sheet.close();
+    render();
+  } else if (add) {
+    const f = people.flatMap((p) => p.films).find((x) => x.tmdb_id === +add.dataset.add);
+    addTitle({ title: f.title, year: f.year, type: 'movie', status: 'to watch', tmdb_id: f.tmdb_id });
+    const y = sheet.scrollTop;
+    openPeople();
+    sheet.scrollTop = y;
+  }
+});
+
 function route() {
+  if (location.hash === '#/people') {
+    openPeople();
+    sheet.scrollTop = 0;
+    return;
+  }
   const id = decodeURIComponent(location.hash.match(/^#\/t\/(.+)/)?.[1] || '');
   const t = all.find((x) => x.id === id);
   if (t) openSheet(t);
@@ -437,8 +493,9 @@ form.elements.country.addEventListener('change', () => {
 });
 window.addEventListener('hashchange', route);
 
-load().then((data) => {
+load().then(async (data) => {
   all = data;
+  people = await fetch('data/people.json', { cache: 'no-cache' }).then((x) => (x.ok ? x.json() : [])).catch(() => []);
   fillSelect('genre', all.flatMap((t) => t.genres));
   fillSelect('service', all.flatMap((t) => services(t, form.elements.country.value)));
   fillSelect('decade', all.map((t) => t.year && Math.floor(t.year / 10) * 10), (d) => `${d}s`);
