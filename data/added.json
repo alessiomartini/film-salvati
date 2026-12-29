@@ -4,5 +4,11 @@
   "year": 2002,
   "type": "movie",
   "status": "to watch"
+ },
+ {
+  "title": "Tomboy",
+  "year": 2011,
+  "type": "movie",
+  "status": "watched"
  }
 ]
