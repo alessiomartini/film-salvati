@@ -57,5 +57,11 @@
   "year": 2014,
   "type": "movie",
   "status": "to watch"
+ },
+ {
+  "title": "Valeria",
+  "year": 2020,
+  "type": "tv",
+  "status": "to watch"
  }
 ]
