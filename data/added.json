@@ -69,5 +69,11 @@
   "year": 2013,
   "type": "movie",
   "status": "to watch"
+ },
+ {
+  "title": "Curiosa",
+  "year": 2019,
+  "type": "movie",
+  "status": "to watch"
  }
 ]
