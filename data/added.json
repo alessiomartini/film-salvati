@@ -28,5 +28,11 @@
   "year": 2023,
   "type": "movie",
   "status": "to watch"
+ },
+ {
+  "title": "Unfaithful",
+  "year": 2002,
+  "type": "movie",
+  "status": "to watch"
  }
 ]
