@@ -40,5 +40,10 @@
   "year": 1999,
   "type": "movie",
   "status": "to watch"
+ },
+ {
+  "title": "Vis a vis",
+  "type": "tv",
+  "status": "watched"
  }
 ]
