@@ -93,5 +93,11 @@
   "year": 2009,
   "type": "movie",
   "status": "to watch"
+ },
+ {
+  "title": "Shakespeare In Love",
+  "year": 1998,
+  "type": "movie",
+  "status": "to watch"
  }
 ]
