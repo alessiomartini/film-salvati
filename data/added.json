@@ -99,5 +99,11 @@
   "year": 1998,
   "type": "movie",
   "status": "to watch"
+ },
+ {
+  "title": "Fake profile",
+  "year": 2023,
+  "type": "tv",
+  "status": "to watch"
  }
 ]
